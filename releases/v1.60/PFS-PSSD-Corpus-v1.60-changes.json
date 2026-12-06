@@ -1,0 +1,295 @@
+{
+ "version": "1.60",
+ "previous_version": "1.59",
+ "created": "2026-12-06",
+ "summary": {
+  "added": 4,
+  "updated": 2,
+  "removed": 0
+ },
+ "note": "Four papers as curator additions (CUR-166 to CUR-169), all on the SSRI side, and a citation added to two interventions records. CUR-166 is the randomized version of the on-treatment baseline the library holds in CUR-130: a meta-analysis of randomized placebo-controlled trials putting orgasmic dysfunction at a risk ratio of 3.28 with high GRADE certainty, over a median follow-up of about eight weeks, which is why it says nothing about persistence. CUR-167 and CUR-168 are consolidations, one naming the persistent syndrome in its title and listing six unconfirmed mechanisms, the other covering management during treatment only. CUR-169 is a mechanism lead: humanin restoring dopamine in the rat nucleus accumbens and medial preoptic area against paroxetine, with both drugs given together throughout, so it tests prevention during treatment and not reversal after stopping. IVN-003 and IVN-005 cite CUR-168 for the premise each rests on; IVN-004 does not, because that review covers no phosphodiesterase inhibitor. No record is re-worded beyond those two fields, nothing is removed and no evidence grade moves.",
+ "added": [
+  {
+   "item_id": "CUR-166",
+   "collection_tag": "curator-additions",
+   "source_type": "peer-reviewed systematic review and meta-analysis",
+   "title": "Sexual dysfunction associated with selective serotonin reuptake inhibitors in adults with depression: a systematic review and meta-analysis",
+   "authors": [
+    "Sarah Dagostin Ferraz",
+    "Leonardo Kuyunga",
+    "Peterson Rech",
+    "Maria Laura Rodrigues Uggioni",
+    "Ana Claudia Rodrigues Candido",
+    "Valdemira Santina Dagostin",
+    "Fabio Rosa Silva",
+    "Tamy Colonetti",
+    "Antonio José Grande",
+    "Maria Inês da Rosa"
+   ],
+   "journal_or_site": "European Journal of Clinical Pharmacology",
+   "year_or_date": "2026",
+   "date_iso": "2026-02-21",
+   "volume": "82",
+   "issue": "3",
+   "pages": "82",
+   "doi": "10.1007/s00228-026-04011-z",
+   "url": "https://doi.org/10.1007/s00228-026-04011-z",
+   "pmid": "41721013",
+   "pmcid": "PMC12923408",
+   "fulltext_url": "https://europepmc.org/articles/PMC12923408",
+   "oa_status": "hybrid",
+   "oa_license": "cc-by",
+   "fulltext_source": "open access, cc-by (version of record, read at Europe PMC)",
+   "study_type": "systematic review and meta-analysis of randomized controlled trials",
+   "sample_size": "13 randomized trials in the qualitative synthesis, 6 of them pooled",
+   "abstract_or_summary": "Ten researchers in Brazil asked what the randomized evidence says about SSRIs and sexual function in adults with depression. They searched PubMed/MEDLINE, LILACS, Embase and the Cochrane Library for randomized controlled trials published up to June 2025, with no language restriction, followed PRISMA 2020, registered the protocol with PROSPERO beforehand, and had two reviewers rate each trial independently with the Cochrane risk-of-bias tool and the body of evidence with GRADE. Thirteen trials met the criteria and six could be pooled. Against placebo, SSRIs raised the risk of orgasmic dysfunction more than threefold (risk ratio 3.28, 95% confidence interval 2.33 to 4.60) with almost no heterogeneity between trials, and raised the risk of reduced sexual satisfaction by about a fifth (risk ratio 1.21, 95% confidence interval 1.11 to 1.32). Reduced sexual desire moved the same way without reaching significance (risk ratio 1.40, 95% confidence interval 0.92 to 2.12), and total scores on the Changes in Sexual Functioning Questionnaire did not separate from placebo. GRADE certainty was high for orgasmic dysfunction and moderate for the rest, held down in each case by risk of bias rather than by inconsistency. The authors read the orgasmic effect as serotonin inhibiting the spinal reflexes directly and suppressing dopamine in the nucleus accumbens and hypothalamus. Nothing here follows anyone after stopping: the authors write that longer follow-up is needed to understand whether these effects persist or reverse, and name growing awareness of post-SSRI sexual dysfunction as the reason.",
+   "keywords": [
+    "SSRI",
+    "sexual dysfunction",
+    "depression",
+    "orgasmic dysfunction",
+    "anorgasmia",
+    "meta-analysis",
+    "randomized controlled trials",
+    "GRADE",
+    "PRISMA"
+   ],
+   "relevance": "The randomized version of the on-treatment baseline the library keeps quoting persistence against. CUR-130 supplies that baseline now, from trials of every design pooled in 2009 for a prevalence range of 25.8% to 80.3%; this one restricts itself to randomized placebo-controlled trials and reports risk ratios with a certainty rating on each, so it updates CUR-130 rather than replacing it, and the two are worth reading together. Its own limits are what make it useful here: a median follow-up of about eight weeks, and trials conducted between 1990 and 2014. An effect measured at eight weeks in trials that ended a decade before anyone was looking for persistence cannot speak to persistence, and the authors say as much.",
+   "note": "Full text read at Europe PMC on 2026-12-06, open access under CC BY. Competing interests: the authors declare none. Funding: the article processing charge was paid by CAPES, Brazil; the authors state the research received no specific grant. Limits, all of them the authors' own: heterogeneous assessment instruments kept 7 of the 13 trials out of the pooled analyses; many trials collected sexual dysfunction from spontaneous adverse-event reports rather than a validated questionnaire, which the authors expect undercounts it; median follow-up was about eight weeks; the trials ran between 1990 and 2014, so none reflects current assessment practice; most excluded patients with other illnesses; several reported no results split by sex, which blocked the planned subgroup analyses; and publication bias cannot be ruled out. The desire estimate also carries moderate heterogeneity between trials. The protocol is PROSPERO CRD42023448691. No measurement after discontinuation appears anywhere in the paper, and it makes no claim about post-SSRI sexual dysfunction beyond naming it as the open question.",
+   "verification_status": "verified: DOI, title, authors, venue, volume and date resolved in Crossref and Europe PMC 2026-12-06 (PMID 41721013, PMC12923408); the full text read at Europe PMC the same day",
+   "curated_note": "Found 2026-12-06 in the reference list of CUR-167 while that record was being fact-checked; drafted from the full text the same day",
+   "_source_file": "curator_additions",
+   "library_context": "The randomized version of a baseline the library already had. CUR-130 pooled trials of every design in 2009 for a prevalence range; this one takes only randomized placebo-controlled trials and puts a certainty rating on each estimate, so the two answer the same question at different levels of rigor. Its median follow-up of about eight weeks is also where it stops. LIT-025 carries the same question past discontinuation, and PSSD-013 argues that the incidence of the persistent form cannot be quantified from the sources available, which is the gap this paper names and leaves open.",
+   "library_context_cites": {
+    "CUR-130": "context",
+    "LIT-025": "context",
+    "PSSD-013": "qualifies"
+   },
+   "library_context_written": "1.60",
+   "record_type": "journal-article",
+   "study_design": "systematic-review",
+   "verification_class": "verified-bibliographic",
+   "verification_sources": [
+    "crossref",
+    "europepmc"
+   ]
+  },
+  {
+   "item_id": "CUR-167",
+   "collection_tag": "curator-additions",
+   "source_type": "peer-reviewed review",
+   "title": "Sexual Dysfunction Associated with Selective Serotonin Reuptake Inhibitors: Mechanisms, Clinical Manifestations, Management Strategies, and Post-SSRI Sexual Dysfunction. A Narrative Review",
+   "authors": [
+    "Magdalena Mortka",
+    "Hubert Bednarz",
+    "Gabriela Piotrowska",
+    "Agnieszka Anna Gaczoł",
+    "Paulina Kopcińska",
+    "Michał Kawa",
+    "Kamil Idzik",
+    "Dominika Grzybowska",
+    "Aleksander Urbaś",
+    "Tomasz Kilian",
+    "Michał Kurnik",
+    "Weronika Grzyb-Kurnik",
+    "Maja Kopyto"
+   ],
+   "journal_or_site": "Quality in Sport",
+   "year_or_date": "2026",
+   "date_iso": "2026-09-06",
+   "volume": "71",
+   "pages": "74784",
+   "doi": "10.12775/qs.2026.71.74784",
+   "url": "https://doi.org/10.12775/qs.2026.71.74784",
+   "fulltext_url": "https://apcz.umk.pl/QS/article/download/74784/47564",
+   "oa_status": "gold",
+   "oa_license": "cc-by-nc-sa",
+   "fulltext_source": "open access, gold, cc-by-nc-sa (publisher PDF, 28 pages)",
+   "study_type": "narrative review",
+   "sample_size": "n/a (32 references, no new data)",
+   "abstract_or_summary": "Thirteen junior clinicians at Polish hospitals and the Medical University of Lublin review SSRI-associated sexual dysfunction, with a section on the persistent form. They searched PubMed and Google Scholar for English-language work from 2020 to 2026, with landmark earlier papers added, and cite 32 sources. The review walks through sexual physiology and then through what SSRIs do to desire, arousal, erection, ejaculation, orgasm and satisfaction, noting that prevalence estimates vary with the population studied and the way the question is asked. Symptoms usually improve when the dose is lowered or the drug stopped, they write, but may persist as post-SSRI sexual dysfunction. The proposed mechanisms they list are serotonergic dysregulation, altered dopaminergic and neuroendocrine signaling, epigenetic changes, dysfunction of TRP ion channels, neurotoxicity and disturbances of the gut-brain axis, and they state that none of them has been confirmed. For management they give dose reduction, switching to an antidepressant with a lower risk of sexual side effects, adding a second drug, and selected non-pharmacological options. On the persistent form they are explicit that no evidence-based treatment has been established, and they end by calling for agreed diagnostic criteria and prospective studies.",
+   "keywords": [
+    "post-SSRI sexual dysfunction",
+    "PSSD",
+    "SSRI",
+    "sexual dysfunction",
+    "epigenetic changes",
+    "TRP ion channels",
+    "gut-brain axis",
+    "dopaminergic signaling",
+    "narrative review",
+    "Poland"
+   ],
+   "relevance": "One citable open-access paper that names the persistent syndrome in its title and puts all six proposed mechanisms in a single list, each labeled as unconfirmed. It is a consolidation, not a contribution: eight of its 32 references are already records here, and PSSD-003 is a fuller review of the same ground, which this paper cites. What it adds is a 2026 teaching-level overview that moves from the on-treatment picture to the persistent one in one piece of prose, with the statement that no evidence-based treatment for the persistent form exists. Where it bears on the library's own pages, the mechanism list maps onto the strands the pathway maps and the mechanism matrix already carry.",
+   "note": "Full PDF read on 2026-12-06, 28 pages, open access under CC BY-NC-SA. Conflicts: the authors declare none. Funding: stated as not applicable, and separately that the research received no external funding. The venue is the weak point and the article's own first page says why: Quality in Sport is peer-reviewed and published by Nicolaus Copernicus University, and the disciplines assigned to it in the Polish ministerial evaluation printed there are Economics and Finance, and Management and Quality Sciences, both in the field of social sciences. The journal's own description lists Medical Sciences and Health Sciences among its sections, so it is not solely a sports-science journal, but this is a clinical review in a journal rated for social science. The timeline is fast: received 31 July 2026, revised and accepted the same day, 2 September 2026, published 6 September 2026. All thirteen authors give Gmail addresses rather than institutional ones. The paper is not indexed in PubMed, has no PMID and deposits no references to Crossref, which is why the library's Europe PMC sweeps did not see it. It reports no new data.",
+   "verification_status": "verified: DOI, title, all thirteen authors, venue, volume and date resolved in Crossref 2026-12-06; the publisher PDF read in full at apcz.umk.pl the same day",
+   "curated_note": "Found 2026-12-05 by a non-PubMed catch-up search; drafted the same day, fact-checked against the full text 2026-12-06 and three claims corrected before intake",
+   "_source_file": "curator_additions",
+   "library_context": "A consolidation rather than a contribution. Eight of its 32 references are already records here, and PSSD-003 reviews the same ground more fully, which this paper cites. Its mechanism list is drawn from sources the library holds: CUR-076 for the bioelectric and TRP-channel account, PSSD-002 for biological plausibility and the presumed risk factors. CUR-055 did this job for an Australian clinical audience in 2020, which makes this the 2026 restatement rather than a new reading. What it adds is one place that says none of the six proposed mechanisms has been confirmed and no evidence-based treatment for the persistent form exists.",
+   "library_context_cites": {
+    "PSSD-003": "context",
+    "CUR-076": "context",
+    "PSSD-002": "context",
+    "CUR-055": "context"
+   },
+   "library_context_written": "1.60",
+   "record_type": "journal-article",
+   "study_design": "narrative-review",
+   "verification_class": "verified-bibliographic",
+   "verification_sources": [
+    "crossref",
+    "source-page"
+   ]
+  },
+  {
+   "item_id": "CUR-168",
+   "collection_tag": "curator-additions",
+   "source_type": "peer-reviewed review",
+   "title": "Management of Antidepressant-Induced Sexual Dysfunction: A Literature Review",
+   "authors": [
+    "Faith D Tran",
+    "Gregory H Bichai",
+    "Zachary Kravetz",
+    "Zina Meriden"
+   ],
+   "journal_or_site": "Cureus",
+   "year_or_date": "2025",
+   "date_iso": "2025-08-15",
+   "volume": "17",
+   "issue": "8",
+   "pages": "e90170",
+   "doi": "10.7759/cureus.90170",
+   "url": "https://doi.org/10.7759/cureus.90170",
+   "pmid": "40955264",
+   "pmcid": "PMC12433685",
+   "fulltext_url": "https://europepmc.org/articles/PMC12433685",
+   "oa_status": "gold",
+   "oa_license": "cc-by",
+   "fulltext_source": "open access, gold, cc-by (read at Europe PMC)",
+   "study_type": "narrative review",
+   "sample_size": "n/a (no pooled analysis)",
+   "abstract_or_summary": "Four authors review what has been tried for sexual dysfunction caused by antidepressants in patients who are still taking them, searching PubMed for full-text English articles published between 1996 and 2023. They separate the drug-caused dysfunction from the low desire that belongs to untreated depression, and then take two strategies in turn. The first is switching to an antidepressant with a more favorable sexual side-effect profile, where they name mirtazapine, nefazodone and vortioxetine, and note that this makes most sense when the first drug was not controlling the illness well either. The second is adding something alongside the antidepressant. Of the additions, they place bupropion and saffron as the most promising, call the evidence for switching to vilazodone conflicting, and say the same of Ginkgo biloba. A table gives each agent's proposed mechanism, including maca root and mianserin. Their conclusion is that the evidence on managing this is growing but still thin, and that the mechanism is not understood well enough to choose between the options. Nothing in the review concerns anyone who has stopped the drug: persistence after discontinuation is not among the questions it asks.",
+   "keywords": [
+    "antidepressant-induced sexual dysfunction",
+    "SSRI",
+    "bupropion",
+    "saffron",
+    "vortioxetine",
+    "vilazodone",
+    "Ginkgo biloba",
+    "mirtazapine",
+    "narrative review"
+   ],
+   "relevance": "A current source for the on-treatment half of the interventions layer, which is where two of its records already rest their premise. IVN-005 says bupropion is the drug most often used to counter this dysfunction during treatment, a different situation from persistence after stopping, and had only CUR-055 and CUR-130 behind that; IVN-003 makes the same kind of claim for vortioxetine. This review is the 2025 statement of both. It also names four candidates the interventions seed list does not hold, each with a proposed mechanism: saffron, Ginkgo biloba, maca root and mianserin. Like CUR-130 it is an on-drug record, kept for the baseline it supplies and not as evidence about the persistent syndromes.",
+   "note": "Full text read at Europe PMC on 2026-12-06, open access under CC BY. Disclosures: the ICMJE form records no financial support and no competing interests. Limits: a narrative review with no pooled analysis and no risk-of-bias assessment, searching one database in one language, with literature ending in 2023. The authors' own limitations paragraph says the underlying studies, especially those on herbal supplements, are few, small, short, variable in dose, often without a control group, and often with the subjects on different antidepressants from each other; they also say they did not examine non-pharmacological options such as counseling. Cureus peer-reviews but does not referee to the standard of the journals most of the library's reviews come from. The review covers no phosphodiesterase type 5 inhibitor: sildenafil and tadalafil are not in it, so it does not bear on IVN-004.",
+   "verification_status": "verified: DOI, title, authors, venue and date resolved in Crossref and Europe PMC 2026-12-06 (PMID 40955264, PMC12433685); the full text read at Europe PMC the same day",
+   "curated_note": "Found 2026-12-06 in the reference list of CUR-167 while that record was being fact-checked; drafted from the full text the same day",
+   "_source_file": "curator_additions",
+   "library_context": "Kept for the on-treatment baseline, on the footing CUR-130 already holds: a record with no persistence content, in the library because claims about persistence are quoted against on-drug rates. Its direct use is in the interventions layer. IVN-005 rests its premise on bupropion being the drug most often used against this dysfunction during treatment, and IVN-003 makes a comparable claim for vortioxetine; this is the 2025 review that states both, with its own warning that the underlying studies are few, small and short. It covers no phosphodiesterase inhibitor, so it does not reach IVN-004.",
+   "library_context_cites": {
+    "CUR-130": "supports",
+    "IVN-005": "context",
+    "IVN-003": "context",
+    "IVN-004": "context"
+   },
+   "library_context_written": "1.60",
+   "record_type": "journal-article",
+   "study_design": "narrative-review",
+   "verification_class": "verified-bibliographic",
+   "verification_sources": [
+    "crossref",
+    "europepmc"
+   ]
+  },
+  {
+   "item_id": "CUR-169",
+   "collection_tag": "curator-additions",
+   "source_type": "peer-reviewed paper",
+   "title": "Humanin peptide ameliorates reproductive dysfunction and restores neuroendocrine mechanisms in SSRI-treated male rats",
+   "authors": [
+    "Rümeysa Esra Köm Akipek",
+    "Eda Çoban Ercan",
+    "Mehmet Emre Akipek",
+    "Ahmet Tuluhan Atmaca",
+    "Mehmet Rıdvan Özdede",
+    "Gaffari Türk",
+    "Canan Akdeniz İncili",
+    "Aydın Çevik",
+    "Sinan Canpolat"
+   ],
+   "journal_or_site": "Reproductive Biology",
+   "year_or_date": "2026",
+   "date_iso": "2026-07-21",
+   "volume": "26",
+   "issue": "4",
+   "pages": "101254",
+   "doi": "10.1016/j.repbio.2026.101254",
+   "url": "https://doi.org/10.1016/j.repbio.2026.101254",
+   "pmid": "42480246",
+   "oa_status": "closed",
+   "fulltext_source": "paywalled (Elsevier; the only license Crossref carries is text-and-data-mining, so no readable open copy exists). Abstract read at Europe PMC",
+   "study_type": "animal experiment (rat)",
+   "sample_size": "50 rats in phase 1 (10 per group) and 8 healthy rats in phase 2",
+   "abstract_or_summary": "Nine researchers in Turkey asked whether humanin, a short peptide encoded in mitochondrial DNA, protects male rats from the sexual and reproductive effects of paroxetine. In the first phase, fifty male Sprague-Dawley rats were split into five groups of ten: control, sham, paroxetine at 20 mg/kg a day by oral gavage, humanin at 1 mg/kg a day by subcutaneous infusion, and both together. Paroxetine alone impaired sexual motivation and performance, lowered sperm motility, concentration and mitochondrial membrane potential, raised prolactin, and lowered testosterone, luteinizing hormone and dopamine in both the nucleus accumbens and the medial preoptic area. Giving humanin alongside it reversed those effects, restoring ejaculatory frequency, copulatory efficiency, sperm measures and the hormone pattern, and undoing the fall in dopamine in both regions. The second phase measured extracellular dopamine and its metabolites in the nucleus accumbens by microdialysis in a separate group of eight rats that were healthy and given no paroxetine, where humanin produced an upward trend in dopamine turnover under resting conditions that the authors describe as supportive rather than conclusive. They present humanin as a candidate for protecting male reproductive function during SSRI treatment. Both drugs were given at the same time throughout, and no animal was followed after either was stopped.",
+   "keywords": [
+    "SSRI",
+    "paroxetine",
+    "sexual dysfunction",
+    "humanin",
+    "mitochondria",
+    "dopamine",
+    "nucleus accumbens",
+    "medial preoptic area",
+    "neuroendocrine",
+    "rat"
+   ],
+   "relevance": "A mitochondrial peptide reversing the dopamine suppression that the library's own paroxetine series measures, which puts a candidate mechanism beside findings the library already holds rather than adding evidence about the syndromes. DISC-015 reports dopamine falling in the rat nucleus accumbens both during paroxetine and a month after it was stopped, and PSSD-012 reads the transcriptome of the same two regions on the same schedule; this paper works in those regions and shows the fall is preventable while the drug is still being given. That is its value and also its limit: humanin and paroxetine were given together throughout, so the design tests prevention during treatment, which is a different question from whether anything reverses the state that remains after the drug is stopped. Filed as a mechanism lead, not as evidence about post-SSRI sexual dysfunction.",
+   "note": "Abstract read at Europe PMC on 2026-12-06; the full text is paywalled at Elsevier and Crossref carries only a text-and-data-mining license, so no readable open copy was found and the record rests on the abstract. Limits: an animal study with ten rats per group; humanin and paroxetine given concurrently, so there is no post-discontinuation arm and nothing about persistence or reversal after stopping; humanin given by subcutaneous infusion, which is not a route anyone uses clinically; and the paroxetine dose of 20 mg/kg a day is double the 10 mg/kg a day used across the library's existing rat series (PSSD-009, PSSD-012, DISC-015), so the degree of suppression is not directly comparable with theirs. The second phase used healthy rats given no paroxetine, so its microdialysis result describes humanin's effect on a normal animal and not a rescue; the authors call it a trend. Published online 21 July 2026 and carried in the December 2026 issue, which is why Crossref and Europe PMC give different dates.",
+   "verification_status": "verified: DOI, title, authors, venue, volume and date resolved in Crossref and Europe PMC 2026-12-06 (PMID 42480246); abstract only, the full text being paywalled",
+   "curated_note": "Found 2026-12-05 by a non-PubMed catch-up search; drafted the same day, and the date, the phase 2 cohort and a priority claim corrected on review 2026-12-06 before intake",
+   "_source_file": "curator_additions",
+   "library_context": "The library's paroxetine series measured the fall this paper prevents. DISC-015 found dopamine reduced in the rat nucleus accumbens both during paroxetine and a month after it was stopped, and PSSD-012 read the transcriptome of that region and the hypothalamus on the same schedule; this study works in the nucleus accumbens and the medial preoptic area and shows the fall is preventable while the drug is still being given. CUR-141 places another antidepressant's reproductive damage in the mitochondria, which is where this peptide is encoded. PSSD-009 is the design this one lacks: treatment and withdrawal measured apart.",
+   "library_context_cites": {
+    "DISC-015": "supports",
+    "PSSD-012": "context",
+    "CUR-141": "supports",
+    "PSSD-009": "qualifies"
+   },
+   "library_context_written": "1.60",
+   "record_type": "journal-article",
+   "study_design": "animal",
+   "verification_class": "verified-bibliographic",
+   "verification_sources": [
+    "crossref",
+    "europepmc"
+   ]
+  }
+ ],
+ "updated": [
+  {
+   "item_id": "IVN-005",
+   "changed_fields": {
+    "human_evidence": "Established antidepressant, and the one most often used specifically to counter antidepressant-induced sexual dysfunction during treatment, which is a different clinical situation from persistence after discontinuation. The premise behind that use is now sourced in the library: a meta-analysis of treatment-emergent sexual dysfunction found bupropion indistinguishable from placebo, alongside mirtazapine, agomelatine, moclobemide, amineptine and nefazodone, while every serotonergic agent tested was significantly worse (CUR-130). A 2025 review of what has been tried for this during treatment reaches the same place, placing bupropion among the two most promising additions alongside saffron, on evidence it describes as few, small and short (CUR-168).",
+    "human_evidence_refs": [
+     "CUR-055",
+     "CUR-130",
+     "CUR-168"
+    ]
+   }
+  },
+  {
+   "item_id": "IVN-003",
+   "changed_fields": {
+    "human_evidence": "Established as an antidepressant with a comparatively low on-treatment sexual-dysfunction rate. Vortioxetine is also named in the regulatory wording covering persistent sexual dysfunction after serotonergic antidepressants (CUR-048, CUR-049), so it sits on both sides of the question. A 2025 review of management during treatment names it among the antidepressants worth switching to for a lower sexual side-effect burden, while reporting the evidence for switching to vilazodone as conflicting (CUR-168).",
+    "human_evidence_refs": [
+     "CUR-048",
+     "CUR-049",
+     "LIT-023",
+     "LIT-025",
+     "CUR-168"
+    ]
+   }
+  }
+ ],
+ "removed": []
+}
