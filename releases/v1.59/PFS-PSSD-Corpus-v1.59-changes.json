@@ -1,0 +1,108 @@
+{
+ "version": "1.59",
+ "previous_version": "1.58",
+ "created": "2026-12-06",
+ "summary": {
+  "added": 1,
+  "updated": 1,
+  "removed": 0
+ },
+ "note": "Two glossary terms, no records touched. PAM is used across the library as a bare abbreviation (two pathway maps label edges \"GABA-A PAM\", the steroid-levels chart's action column reads \"GABA-A PAM\" and \"GABA-A NAM\", and eighteen records use the concept in their own text), but the Positive allosteric modulator term carried no abbreviation among its aliases, so neither search nor the running-text marker ever matched the form a reader meets. It gains PAM, PAMs and \"positive modulator\" as aliases, four explained keywords, a powers_note for Dr Powers' use of modulator load as a quantity (PRH-1590), and two further strands in its definition: that the effect depends on the receptor's subunit make-up as well as the amount of modulator, and that CUR-108 shows the same modulation working outside the brain. Negative allosteric modulator is added as the mirror term. The glossary's \"Terms by category\" block is also repaired: since v1.37 each of its sixteen lines has carried the next category's count and terms, losing the 23 biomarker terms and leaving the last line empty. The alphabetical index is rebuilt with the new term, which also brings six stale \"Appears in N entries\" counts back into line with the terms' own used_in.",
+ "added": [
+  {
+   "term": "Negative allosteric modulator",
+   "category": "receptor",
+   "definition": "A substance that binds a receptor away from the site its natural messenger uses and reduces the receptor's response to that messenger, without occupying the messenger's own site. It is the mirror of a positive allosteric modulator, and like one it usually does little when the messenger is absent. At GABA-A receptors the sulfated neurosteroids act this way: pregnenolone sulfate and DHEA sulfate dampen the receptor, broadly opposing allopregnanolone. In the library, PSSD-009 reports more pregnenolone sulfate in the rat hippocampus a month after paroxetine was withdrawn, and none of the three studies that measured neuroactive steroids in men after finasteride (PFS-004, PFS-005, DISC-013) measured the sulfates at all.",
+   "aliases": [
+    "negative allosteric modulators",
+    "NAM",
+    "NAMs",
+    "negative modulator",
+    "negative modulators"
+   ],
+   "explains": [
+    "negative allosteric modulation",
+    "GABA-A NAM"
+   ],
+   "references": [
+    {
+     "source": "Christopoulos et al. 2014",
+     "id": "doi:10.1124/pr.114.008862",
+     "label": "International Union of Basic and Clinical Pharmacology. XC. Multisite Pharmacology: Recommendations for the Nomenclature of Receptor Allosterism and Allosteric Ligands",
+     "url": "https://doi.org/10.1124/pr.114.008862"
+    },
+    {
+     "source": "MeSH",
+     "id": "D000494",
+     "label": "Allosteric Regulation",
+     "url": "https://meshb.nlm.nih.gov/record/ui?ui=D000494",
+     "broader": true
+    }
+   ],
+   "used_in": [
+    "PSSD-009",
+    "PFS-004",
+    "PFS-005",
+    "DISC-013",
+    "PRH-1557"
+   ],
+   "related_terms": [
+    "Positive allosteric modulator",
+    "GABA-A receptor",
+    "Pregnenolone and pregnenolone sulfate",
+    "DHEA and DHEA-S",
+    "Neurosteroids (neuroactive steroids)"
+   ],
+   "_source_file": "glossary",
+   "collection_tag": "core",
+   "source_note": "Added in v1.59 (the allosteric modulator class): a general definition, written from standard sources and the library's records, with a standard reference.",
+   "record_type": "glossary-term"
+  }
+ ],
+ "updated": [
+  {
+   "key": "GL-positive-allosteric-modulator",
+   "changed_fields": {
+    "definition": "A substance that binds a receptor at a site separate from where its natural messenger binds and increases the receptor's response to that messenger. It typically does little by itself and instead amplifies the signal when the natural messenger is present. Benzodiazepines, barbiturates and neurosteroids such as allopregnanolone are positive allosteric modulators of GABA-A receptors, each at its own site. How much a given modulator does depends on the receptor it meets as well as how much of it is present: GABA-A receptors built from different subunits respond differently to the same steroid, and prolonged exposure can change that make-up. In the library, MECH-048 describes androsterone as a positive allosteric modulator of GABA-A receptors with anticonvulsant activity in mice, DISC-002 reviews forty years of work on where these steroids bind, and CUR-047 uses SGE-516, a synthetic one related to allopregnanolone. CUR-108 reports a modulator built from the benzodiazepine scaffold that does not meaningfully enter the brain (LI-633), which reduced excitability in isolated human sensory neurons, so the same modulation is available outside the central nervous system.",
+    "aliases": [
+     "positive allosteric modulators",
+     "PAM",
+     "PAMs",
+     "positive modulator",
+     "positive modulators"
+    ],
+    "explains": [
+     "allosteric modulation",
+     "allosteric site",
+     "PAM load",
+     "GABA-A PAM"
+    ],
+    "powers_note": "Dr Powers treats the load of positive allosteric modulators on GABA-A receptors as a quantity to be managed across the whole class, not the level of any single steroid. He describes his usual approach as reducing their production by inhibiting enzymes or clearing metabolites, and has floated the inverse: giving someone who already carries too many of them still more GABA signaling, enough that the networks downregulate, which he calls counterintuitive and says he has not had the nerve to try (PRH-1590).",
+    "used_in": [
+     "MECH-048",
+     "DISC-002",
+     "CUR-047",
+     "CUR-108",
+     "PRH-0051",
+     "PRH-0039",
+     "PRH-1546",
+     "PRH-1549",
+     "PRH-1554",
+     "PRH-1557",
+     "CUR-140",
+     "PRH-1590"
+    ],
+    "related_terms": [
+     "GABA-A receptor",
+     "Extrasynaptic GABA-A receptors",
+     "Allopregnanolone",
+     "Neurosteroids (neuroactive steroids)",
+     "Androsterone",
+     "Brexanolone",
+     "Negative allosteric modulator"
+    ]
+   }
+  }
+ ],
+ "removed": []
+}
