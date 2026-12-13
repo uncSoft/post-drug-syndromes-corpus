@@ -1,0 +1,14 @@
+{
+ "version": "1.61",
+ "previous_version": "1.60",
+ "created": "2026-12-13",
+ "summary": {
+  "added": 0,
+  "updated": 0,
+  "removed": 0
+ },
+ "note": "Sixteen gene pages, and no record changes. The gene library grows from 577 to 593 pages with the genes on Semel's 581-gene sequencing panel that had no page: ACTL6A, ACTL6B, AGO1, AGO2, AGO3, AGO4, CYP2C9, CYP7A1, CYP7B1, FGFR2, NR2C2, NSD1, NSD2, NSD3, SF1 and TAFAZZIN. Each is built from NCBI Gene, Ensembl and UniProt, joins an existing family and takes that family's wording, so the pages make no new claim. One record already names CYP2C9; none names the other fifteen. SF1 is splicing factor 1, and its page points to NR5A1 for steroidogenic factor 1, which is often written SF-1. No record is added, re-worded or removed and no evidence grade moves.",
+ "added": [],
+ "updated": [],
+ "removed": []
+}

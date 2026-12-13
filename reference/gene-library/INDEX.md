@@ -5,7 +5,7 @@
 > Pages also carry protein annotation from UniProtKB/Swiss-Prot (CC BY 4.0), labeled "(UniProt)": the protein's normal biology, not evidence about post-drug syndromes.
 > Research use only, not medical advice. Powers' gene claims are his unpublished theories.
 
-**577 genes** · 38 named by Powers · 27 in the prior 28-gene library · 0 unresolved
+**593 genes** · 38 named by Powers · 27 in the prior 28-gene library · 0 unresolved
 
 - [ABCB1](ABCB1.md): ATP binding cassette subfamily B member 1 · drug/xenobiotic transporter
 - [ABCB11](ABCB11.md): ATP binding cassette subfamily B member 11 · drug/xenobiotic transporter
@@ -29,6 +29,12 @@
 - [ABCG2](ABCG2.md): ATP binding cassette subfamily G member 2 (JR blood group) · drug/xenobiotic transporter
 - [ABCG4](ABCG4.md): ATP binding cassette subfamily G member 4 · drug/xenobiotic transporter
 - [ACE](ACE.md): angiotensin I converting enzyme · general physiology
+- [ACTL6A](ACTL6A.md): actin like 6A · epigenetic regulation
+- [ACTL6B](ACTL6B.md): actin like 6B · epigenetic regulation
+- [AGO1](AGO1.md): argonaute RISC component 1 · rna processing and mirna biogenesis
+- [AGO2](AGO2.md): argonaute RISC catalytic component 2 · rna processing and mirna biogenesis
+- [AGO3](AGO3.md): argonaute RISC catalytic component 3 · rna processing and mirna biogenesis
+- [AGO4](AGO4.md): argonaute RISC component 4 · rna processing and mirna biogenesis
 - [AHCY](AHCY.md): adenosylhomocysteinase · methylation/one-carbon metabolism
 - [AKR1B1](AKR1B1.md): aldo-keto reductase family 1 member B · drug-metabolizing enzyme
 - [AKR1B10](AKR1B10.md): aldo-keto reductase family 1 member B10 · drug-metabolizing enzyme
@@ -108,6 +114,7 @@
 - [CYP26B1](CYP26B1.md): cytochrome P450 family 26 subfamily B member 1 · retinoid signaling
 - [CYP2C19](CYP2C19.md): cytochrome P450 family 2 subfamily C member 19 · drug-metabolizing enzyme
 - [CYP2C8](CYP2C8.md): cytochrome P450 family 2 subfamily C member 8 · retinoid signaling
+- [CYP2C9](CYP2C9.md): cytochrome P450 family 2 subfamily C member 9 · drug metabolism (phase i)
 - [CYP2D6](CYP2D6.md): cytochrome P450 family 2 subfamily D member 6 (gene/pseudogene) · drug-metabolizing enzyme
 - [CYP2E1](CYP2E1.md): cytochrome P450 family 2 subfamily E member 1 · drug-metabolizing enzyme
 - [CYP2J2](CYP2J2.md): cytochrome P450 family 2 subfamily J member 2 · drug-metabolizing enzyme
@@ -117,6 +124,8 @@
 - [CYP3A7](CYP3A7.md): cytochrome P450 family 3 subfamily A member 7 · drug-metabolizing enzyme
 - [CYP4F11](CYP4F11.md): cytochrome P450 family 4 subfamily F member 11 · drug-metabolizing enzyme
 - [CYP4F8](CYP4F8.md): cytochrome P450 family 4 subfamily F member 8 · drug-metabolizing enzyme
+- [CYP7A1](CYP7A1.md): cytochrome P450 family 7 subfamily A member 1 · lipid and cholesterol homeostasis
+- [CYP7B1](CYP7B1.md): cytochrome P450 family 7 subfamily B member 1 · lipid and cholesterol homeostasis
 - [DBH](DBH.md): dopamine beta-hydroxylase · neurotransmission
 - [DDC](DDC.md): dopa decarboxylase · neurotransmission
 - [DGAT1](DGAT1.md): diacylglycerol O-acyltransferase 1 · lipid/cholesterol homeostasis
@@ -151,6 +160,7 @@
 - [FABP4](FABP4.md): fatty acid binding protein 4 · lipid/cholesterol homeostasis
 - [FABP5](FABP5.md): fatty acid binding protein 5 · lipid/cholesterol homeostasis
 - [FABP7](FABP7.md): fatty acid binding protein 7 · lipid/cholesterol homeostasis
+- [FGFR2](FGFR2.md): fibroblast growth factor receptor 2 · cell signaling and transcription factors
 - [FKBP4](FKBP4.md): FKBP prolyl isomerase 4 · steroid receptor chaperone
 - [FKBP5](FKBP5.md): FKBP prolyl isomerase 5 · steroid receptor chaperone
 - [FKBP6](FKBP6.md): FKBP prolyl isomerase family member 6 (inactive) · steroid receptor chaperone
@@ -352,10 +362,14 @@
 - [NR1H3](NR1H3.md): nuclear receptor subfamily 1 group H member 3 · nuclear hormone receptor
 - [NR1H4](NR1H4.md): nuclear receptor subfamily 1 group H member 4 · nuclear hormone receptor
 - [NR1I3](NR1I3.md): nuclear receptor subfamily 1 group I member 3 · nuclear hormone receptor
+- [NR2C2](NR2C2.md): nuclear receptor subfamily 2 group C member 2 · steroid and nuclear hormone receptors
 - [NR3C1](NR3C1.md): nuclear receptor subfamily 3 group C member 1 · nuclear hormone receptor
 - [NR3C2](NR3C2.md): nuclear receptor subfamily 3 group C member 2 · nuclear hormone receptor
 - [NR5A1](NR5A1.md): nuclear receptor subfamily 5 group A member 1 · nuclear hormone receptor
 - [NR5A2](NR5A2.md): nuclear receptor subfamily 5 group A member 2 · nuclear hormone receptor
+- [NSD1](NSD1.md): nuclear receptor binding SET domain protein 1 · epigenetic regulation
+- [NSD2](NSD2.md): nuclear receptor binding SET domain protein 2 · epigenetic regulation
+- [NSD3](NSD3.md): nuclear receptor binding SET domain protein 3 · epigenetic regulation
 - [NTRK2](NTRK2.md): neurotrophic receptor tyrosine kinase 2 · neurotransmission
 - [OPA1](OPA1.md): OPA1 mitochondrial dynamin like GTPase · mitochondrial/energy metabolism
 - [OXTR](OXTR.md): oxytocin receptor · neuroendocrine signaling
@@ -426,6 +440,7 @@
 - [SETD2](SETD2.md): SET domain containing 2, histone lysine methyltransferase · epigenetic regulator
 - [SETDB1](SETDB1.md): SET domain bifurcated histone lysine methyltransferase 1 · epigenetic regulator
 - [SETDB2](SETDB2.md): SET domain bifurcated histone lysine methyltransferase 2 · epigenetic regulator
+- [SF1](SF1.md): splicing factor 1 · rna processing and mirna biogenesis
 - [SHBG](SHBG.md): sex hormone binding globulin · HPG/gonadal axis
 - [SIGMAR1](SIGMAR1.md): sigma receptor chaperone 1 · neurotransmission
 - [SIRT1](SIRT1.md): sirtuin 1 · epigenetic regulator
@@ -540,6 +555,7 @@
 - [TAF6](TAF6.md): TATA-box binding protein associated factor 6 · basal transcription machinery
 - [TAF7](TAF7.md): TATA-box binding protein associated factor 7 · basal transcription machinery
 - [TAF9](TAF9.md): TATA-box binding protein associated factor 9 · basal transcription machinery
+- [TAFAZZIN](TAFAZZIN.md): tafazzin, phospholipid-lysophospholipid transacylase · mitochondrial function and energy
 - [TARBP2](TARBP2.md): TARBP2 subunit of RISC loading complex · RNA processing/miRNA biogenesis
 - [TBP](TBP.md): TATA-box binding protein · basal transcription machinery
 - [TDG](TDG.md): thymine DNA glycosylase · epigenetic regulator

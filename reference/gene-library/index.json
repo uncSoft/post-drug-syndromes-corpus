@@ -294,6 +294,84 @@
   "page": "ACE.md"
  },
  {
+  "symbol": "ACTL6A",
+  "full_name": "actin like 6A",
+  "ncbi_gene_id": "86",
+  "chromosome": "3",
+  "families": [
+   "epigenetic-regulation"
+  ],
+  "powers_named": false,
+  "in_prior_library": false,
+  "verification_status": "verified",
+  "page": "ACTL6A.md"
+ },
+ {
+  "symbol": "ACTL6B",
+  "full_name": "actin like 6B",
+  "ncbi_gene_id": "51412",
+  "chromosome": "7",
+  "families": [
+   "epigenetic-regulation"
+  ],
+  "powers_named": false,
+  "in_prior_library": false,
+  "verification_status": "verified",
+  "page": "ACTL6B.md"
+ },
+ {
+  "symbol": "AGO1",
+  "full_name": "argonaute RISC component 1",
+  "ncbi_gene_id": "26523",
+  "chromosome": "1",
+  "families": [
+   "rna-processing"
+  ],
+  "powers_named": false,
+  "in_prior_library": false,
+  "verification_status": "verified",
+  "page": "AGO1.md"
+ },
+ {
+  "symbol": "AGO2",
+  "full_name": "argonaute RISC catalytic component 2",
+  "ncbi_gene_id": "27161",
+  "chromosome": "8",
+  "families": [
+   "rna-processing"
+  ],
+  "powers_named": false,
+  "in_prior_library": false,
+  "verification_status": "verified",
+  "page": "AGO2.md"
+ },
+ {
+  "symbol": "AGO3",
+  "full_name": "argonaute RISC catalytic component 3",
+  "ncbi_gene_id": "192669",
+  "chromosome": "1",
+  "families": [
+   "rna-processing"
+  ],
+  "powers_named": false,
+  "in_prior_library": false,
+  "verification_status": "verified",
+  "page": "AGO3.md"
+ },
+ {
+  "symbol": "AGO4",
+  "full_name": "argonaute RISC component 4",
+  "ncbi_gene_id": "192670",
+  "chromosome": "1",
+  "families": [
+   "rna-processing"
+  ],
+  "powers_named": false,
+  "in_prior_library": false,
+  "verification_status": "verified",
+  "page": "AGO4.md"
+ },
+ {
   "symbol": "AHCY",
   "full_name": "adenosylhomocysteinase",
   "ncbi_gene_id": "191",
@@ -1330,6 +1408,19 @@
   "page": "CYP2C8.md"
  },
  {
+  "symbol": "CYP2C9",
+  "full_name": "cytochrome P450 family 2 subfamily C member 9",
+  "ncbi_gene_id": "1559",
+  "chromosome": "10",
+  "families": [
+   "drug-metabolism"
+  ],
+  "powers_named": false,
+  "in_prior_library": false,
+  "verification_status": "verified",
+  "page": "CYP2C9.md"
+ },
+ {
   "symbol": "CYP2D6",
   "full_name": "cytochrome P450 family 2 subfamily D member 6 (gene/pseudogene)",
   "ncbi_gene_id": "1565",
@@ -1445,6 +1536,32 @@
   "in_prior_library": false,
   "verification_status": "verified",
   "page": "CYP4F8.md"
+ },
+ {
+  "symbol": "CYP7A1",
+  "full_name": "cytochrome P450 family 7 subfamily A member 1",
+  "ncbi_gene_id": "1581",
+  "chromosome": "8",
+  "families": [
+   "lipid-steroid-homeostasis"
+  ],
+  "powers_named": false,
+  "in_prior_library": false,
+  "verification_status": "verified",
+  "page": "CYP7A1.md"
+ },
+ {
+  "symbol": "CYP7B1",
+  "full_name": "cytochrome P450 family 7 subfamily B member 1",
+  "ncbi_gene_id": "9420",
+  "chromosome": "8",
+  "families": [
+   "lipid-steroid-homeostasis"
+  ],
+  "powers_named": false,
+  "in_prior_library": false,
+  "verification_status": "verified",
+  "page": "CYP7B1.md"
  },
  {
   "symbol": "DBH",
@@ -1887,6 +2004,19 @@
   "in_prior_library": false,
   "verification_status": "verified",
   "page": "FABP7.md"
+ },
+ {
+  "symbol": "FGFR2",
+  "full_name": "fibroblast growth factor receptor 2",
+  "ncbi_gene_id": "2263",
+  "chromosome": "10",
+  "families": [
+   "signaling-transcription"
+  ],
+  "powers_named": false,
+  "in_prior_library": false,
+  "verification_status": "verified",
+  "page": "FGFR2.md"
  },
  {
   "symbol": "FKBP4",
@@ -4508,6 +4638,19 @@
   "page": "NR1I3.md"
  },
  {
+  "symbol": "NR2C2",
+  "full_name": "nuclear receptor subfamily 2 group C member 2",
+  "ncbi_gene_id": "7182",
+  "chromosome": "3",
+  "families": [
+   "steroid-nuclear-receptors"
+  ],
+  "powers_named": false,
+  "in_prior_library": false,
+  "verification_status": "verified",
+  "page": "NR2C2.md"
+ },
+ {
   "symbol": "NR3C1",
   "full_name": "nuclear receptor subfamily 3 group C member 1",
   "ncbi_gene_id": "2908",
@@ -4558,6 +4701,45 @@
   "in_prior_library": false,
   "verification_status": "verified",
   "page": "NR5A2.md"
+ },
+ {
+  "symbol": "NSD1",
+  "full_name": "nuclear receptor binding SET domain protein 1",
+  "ncbi_gene_id": "64324",
+  "chromosome": "5",
+  "families": [
+   "epigenetic-regulation"
+  ],
+  "powers_named": false,
+  "in_prior_library": false,
+  "verification_status": "verified",
+  "page": "NSD1.md"
+ },
+ {
+  "symbol": "NSD2",
+  "full_name": "nuclear receptor binding SET domain protein 2",
+  "ncbi_gene_id": "7468",
+  "chromosome": "4",
+  "families": [
+   "epigenetic-regulation"
+  ],
+  "powers_named": false,
+  "in_prior_library": false,
+  "verification_status": "verified",
+  "page": "NSD2.md"
+ },
+ {
+  "symbol": "NSD3",
+  "full_name": "nuclear receptor binding SET domain protein 3",
+  "ncbi_gene_id": "54904",
+  "chromosome": "8",
+  "families": [
+   "epigenetic-regulation"
+  ],
+  "powers_named": false,
+  "in_prior_library": false,
+  "verification_status": "verified",
+  "page": "NSD3.md"
  },
  {
   "symbol": "NTRK2",
@@ -5476,6 +5658,19 @@
   "in_prior_library": false,
   "verification_status": "verified",
   "page": "SETDB2.md"
+ },
+ {
+  "symbol": "SF1",
+  "full_name": "splicing factor 1",
+  "ncbi_gene_id": "7536",
+  "chromosome": "11",
+  "families": [
+   "rna-processing"
+  ],
+  "powers_named": false,
+  "in_prior_library": false,
+  "verification_status": "verified",
+  "page": "SF1.md"
  },
  {
   "symbol": "SHBG",
@@ -6961,6 +7156,19 @@
   "in_prior_library": false,
   "verification_status": "verified",
   "page": "TAF9.md"
+ },
+ {
+  "symbol": "TAFAZZIN",
+  "full_name": "tafazzin, phospholipid-lysophospholipid transacylase",
+  "ncbi_gene_id": "6901",
+  "chromosome": "X",
+  "families": [
+   "mitochondrial-energy"
+  ],
+  "powers_named": false,
+  "in_prior_library": false,
+  "verification_status": "verified",
+  "page": "TAFAZZIN.md"
  },
  {
   "symbol": "TARBP2",
