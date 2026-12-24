@@ -21,7 +21,7 @@ uniprot_retrieved: "2026-10-10"
 
 A protein-coding gene on chromosome 10 (drug and xenobiotic transporters). Enables carnitine transmembrane transporter activity and creatine transmembrane transporter activity. Involved in carnitine transmembrane transport; creatine transmembrane transport; and urate metabolic process.
 
-**Corpus relevance:** Transporters set systemic exposure to finasteride/SSRIs and clear conjugated steroid metabolites, directly relevant to both drug pharmacokinetics and Powers' clearance-centered PFS mechanism.
+**Corpus relevance:** Transporters set systemic exposure to finasteride/SSRIs and clear conjugated steroid metabolites, directly relevant to both drug pharmacokinetics and an unpublished, clearance-centered clinical hypothesis about PFS.
 
 **Protein (UniProt):** Monocarboxylate transporter 9 ([Q7RTY1](https://www.uniprot.org/uniprotkb/Q7RTY1/entry), reviewed)
 

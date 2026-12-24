@@ -21,7 +21,7 @@ uniprot_retrieved: "2026-10-10"
 
 A protein-coding gene on chromosome X (drug and xenobiotic transporters). The membrane-associated protein encoded by this gene is a member of the superfamily of ATP-binding cassette (ABC) transporters. ABC proteins transport various molecules across extra- and intra-cellular membranes.
 
-**Corpus relevance:** Transporters set systemic exposure to finasteride/SSRIs and clear conjugated steroid metabolites, directly relevant to both drug pharmacokinetics and Powers' clearance-centered PFS mechanism.
+**Corpus relevance:** Transporters set systemic exposure to finasteride/SSRIs and clear conjugated steroid metabolites, directly relevant to both drug pharmacokinetics and an unpublished, clearance-centered clinical hypothesis about PFS.
 
 **Protein (UniProt):** Iron-sulfur clusters transporter ABCB7, mitochondrial ([O75027](https://www.uniprot.org/uniprotkb/O75027/entry), reviewed)
 

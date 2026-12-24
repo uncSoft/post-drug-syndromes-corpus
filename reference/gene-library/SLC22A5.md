@@ -21,7 +21,7 @@ uniprot_retrieved: "2026-10-10"
 
 A protein-coding gene on chromosome 5 (drug and xenobiotic transporters). Polyspecific organic cation transporters in the liver, kidney, intestine, and other organs are critical for elimination of many endogenous small organic cations as well as a wide array of drugs and environmental toxins. The protein is a plasma integral membrane protein which functions both as an organic cation transporter and as a sodium-dependent high affinity carnitine transporter.
 
-**Corpus relevance:** Transporters set systemic exposure to finasteride/SSRIs and clear conjugated steroid metabolites, directly relevant to both drug pharmacokinetics and Powers' clearance-centered PFS mechanism.
+**Corpus relevance:** Transporters set systemic exposure to finasteride/SSRIs and clear conjugated steroid metabolites, directly relevant to both drug pharmacokinetics and an unpublished, clearance-centered clinical hypothesis about PFS.
 
 **Protein (UniProt):** Organic cation/carnitine transporter 2 ([O76082](https://www.uniprot.org/uniprotkb/O76082/entry), reviewed)
 

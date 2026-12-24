@@ -21,7 +21,7 @@ uniprot_retrieved: "2026-10-10"
 
 A protein-coding gene on chromosome 7 (drug and xenobiotic transporters). ABCB5 belongs to the ATP-binding cassette (ABC) transporter superfamily of integral membrane proteins. These proteins participate in ATP-dependent transmembrane transport of structurally diverse molecules ranging from small ions, sugars, and peptides to more complex organic molecules (Chen et al., 2005 ).
 
-**Corpus relevance:** Transporters set systemic exposure to finasteride/SSRIs and clear conjugated steroid metabolites, directly relevant to both drug pharmacokinetics and Powers' clearance-centered PFS mechanism.
+**Corpus relevance:** Transporters set systemic exposure to finasteride/SSRIs and clear conjugated steroid metabolites, directly relevant to both drug pharmacokinetics and an unpublished, clearance-centered clinical hypothesis about PFS.
 
 **Protein (UniProt):** ATP-binding cassette sub-family B member 5 ([Q2M3G0](https://www.uniprot.org/uniprotkb/Q2M3G0/entry), reviewed)
 

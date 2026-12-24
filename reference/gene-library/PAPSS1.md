@@ -21,7 +21,7 @@ uniprot_retrieved: "2026-10-10"
 
 A protein-coding gene on chromosome 4 (steroid conjugation and clearance). Three-prime-phosphoadenosine 5-prime-phosphosulfate (PAPS) is the sulfate donor cosubstrate for all sulfotransferase (SULT) enzymes (Xu et al., 2000 ). SULTs catalyze the sulfate conjugation of many endogenous and exogenous compounds, including drugs and other xenobiotics.
 
-**Corpus relevance:** Steroid clearance is the exit route for androgens and their metabolites, the pathway at the center of Powers' PFS model (defective glucuronidation/sulfation trapping androgens intracellularly). Gut bacterial enzymes can undo this clearance, linking it to the microbiome thread.
+**Corpus relevance:** Steroid clearance is the exit route for androgens and their metabolites, the pathway at the center of an unpublished clinical hypothesis about PFS (defective glucuronidation or sulfation trapping androgens intracellularly). Gut bacterial enzymes can undo this clearance, linking it to the microbiome thread.
 
 **Protein (UniProt):** Bifunctional 3'-phosphoadenosine 5'-phosphosulfate synthase 1 ([O43252](https://www.uniprot.org/uniprotkb/O43252/entry), reviewed)
 

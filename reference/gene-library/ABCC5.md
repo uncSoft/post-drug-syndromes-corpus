@@ -21,9 +21,9 @@ uniprot_retrieved: "2026-10-10"
 
 A protein-coding gene on chromosome 3 (drug and xenobiotic transporters). The protein encoded by this gene is a member of the superfamily of ATP-binding cassette (ABC) transporters. ABC proteins transport various molecules across extra- and intra-cellular membranes.
 
-**Corpus relevance:** Transporters set systemic exposure to finasteride/SSRIs and clear conjugated steroid metabolites, directly relevant to both drug pharmacokinetics and Powers' clearance-centered PFS mechanism.
+**Corpus relevance:** Transporters set systemic exposure to finasteride/SSRIs and clear conjugated steroid metabolites, directly relevant to both drug pharmacokinetics and an unpublished, clearance-centered clinical hypothesis about PFS.
 
-**Powers note (his unpublished theorizing, research only, not medical advice):** Powers named the ABCC transporter family (2026 summit interview, unpublished) as intracellular transporter genes implicated in metabolite clearance in his experimentally verifiable mechanism. He names ABCC5 itself as the cAMP exporter in that same illustration of transporter overload (PRH-1363).
+**Candidate gene note (unpublished clinician commentary, research only, not medical advice):** Unpublished clinician commentary (2026 summit interview) names the ABCC transporter family as intracellular transporter genes implicated in metabolite clearance in a mechanism described as experimentally verifiable. ABCC5 itself is named as the cAMP exporter in that same illustration of transporter overload (PRH-1363).
 
 **Protein (UniProt):** ATP-binding cassette sub-family C member 5 ([O15440](https://www.uniprot.org/uniprotkb/O15440/entry), reviewed)
 

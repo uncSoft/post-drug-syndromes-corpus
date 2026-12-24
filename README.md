@@ -12,37 +12,42 @@ releases those pages are built from.
 
 ## What a release contains
 
-`releases/v1.61/` is the current release. Each one holds five files:
+`releases/v1.63/` is the current release. Each one holds five files:
 
 | File | What it is |
 |---|---|
-| `PFS-PSSD-Corpus-v1.61.json` | every record, with full structure |
-| `PFS-PSSD-Corpus-v1.61.csv` | the same records, flattened, one row each |
-| `PFS-PSSD-Post-Drug-Syndromes-Corpus-v1.61.md` | a readable edition |
-| `PFS-PSSD-Corpus-v1.61-changes.json` | what changed since the previous release |
-| `PFS-PSSD-Methodology-and-Schema-v1.61.md` | **read this first** |
+| `PFS-PSSD-Corpus-v1.63.json` | every record, with full structure |
+| `PFS-PSSD-Corpus-v1.63.csv` | the same records, flattened, one row each |
+| `PFS-PSSD-Post-Drug-Syndromes-Corpus-v1.63.md` | a readable edition |
+| `PFS-PSSD-Corpus-v1.63-changes.json` | what changed since the previous release |
+| `PFS-PSSD-Methodology-and-Schema-v1.63.md` | **read this first** |
 
 **Start with the methodology and schema document.** It is generated from the release itself, so it cannot
-drift from what the files hold. It covers the nine routes records entered the library by, what each
-verification status means, the claim graph and its four stances, all 192 fields with how many records carry
+drift from what the files hold. It covers the eight routes records entered the library by, what each
+verification status means, the claim graph and its four stances, all 175 fields with how many records carry
 each, and how to cite a single record.
 
-v1.61 holds **1,009 records**: peer-reviewed papers, preprints and conference abstracts, regulatory documents,
-attributed clinician commentary, videos and transcripts, patient-authored accounts, a 300-term glossary, a
-59-event timeline, a mechanism matrix rated separately for each syndrome, a body-systems review, medication
-and ICD-code tables, dataset and registry listings, and a list of open questions.
+v1.63 holds **808 records**: peer-reviewed papers, preprints and conference abstracts, regulatory documents,
+videos and transcripts, patient-authored accounts, a 286-term glossary, a 57-event timeline, a mechanism
+matrix rated separately for each syndrome, a body-systems review, medication and ICD-code tables, dataset and
+registry listings, and a list of open questions.
+
+Since v1.63 a release holds published and documentary sources only. Unpublished clinician commentary, 227
+records that earlier releases carried, is kept in a separate supplement on the site and is not part of a
+release or of the Zenodo deposit. Every record keeps the catalog number it had in v1.62, and the changes file
+lists what moved. v1.62 was cut but never deposited, so it has no folder here.
 
 ## The claim graph
 
-The part that makes this a library rather than a bibliography is `library_context_cites`: **2,548
-hand-written links across 534 records**, each saying how one record bears on another.
+The part that makes this a library rather than a bibliography is `library_context_cites`: **1,773
+hand-written links across 376 records**, each saying how one record bears on another.
 
 | Stance | Links | Means |
 |---|---:|---|
-| `supports` | 995 | reports evidence consistent with the claim |
-| `context` | 867 | background or precedent, not evidence either way |
-| `qualifies` | 556 | narrows or complicates the claim without overturning it |
-| `contradicts` | 130 | reports evidence against the claim |
+| `supports` | 696 | reports evidence consistent with the claim |
+| `context` | 580 | background or precedent, not evidence either way |
+| `qualifies` | 389 | narrows or complicates the claim without overturning it |
+| `contradicts` | 108 | reports evidence against the claim |
 
 Each is a judgment written as a record's "In the library" note is written, which is why the definitions are
 published with every release and mapped onto the
@@ -60,7 +65,7 @@ Zenodo deposit. The gene pages quote UniProt (CC BY 4.0) and NCBI Gene, attribut
 Releases are immutable and versioned. Cite the one you used:
 
 > Taverna, J. (2026). *Post-Drug Syndromes Research Library: a curated corpus on PFS, PSSD and post-retinoid
-> syndrome (v1.61)* (Version 1.61) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.25148392
+> syndrome (v1.63)* (Version 1.63) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.25613077
 
 `10.5281/zenodo.24142337` is the concept DOI and always resolves to the newest release, so cite it when the
 version does not matter. Records keep their identifier across releases, so a single record can be cited as
@@ -72,8 +77,7 @@ tracks recent releases; Zenodo is the archive of record.
 ## Usernames in the community records
 
 Some records quote public forum threads. **Private individuals' usernames are replaced with
-`[username removed]`.** Dr Will Powers' own handle is kept, because his commentary is attributed to him
-throughout the library. Permalinks still resolve to the original threads, which carry their authors.
+`[username removed]`.** Permalinks still resolve to the original threads, which carry their authors.
 
 ## License
 

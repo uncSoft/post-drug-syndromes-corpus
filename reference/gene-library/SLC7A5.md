@@ -21,7 +21,7 @@ uniprot_retrieved: "2026-10-10"
 
 A protein-coding gene on chromosome 16 (drug and xenobiotic transporters). Enables transmembrane transporter activity. Involved in carboxylic acid transport; thyroid hormone transport; and xenobiotic transport.
 
-**Corpus relevance:** Transporters set systemic exposure to finasteride/SSRIs and clear conjugated steroid metabolites, directly relevant to both drug pharmacokinetics and Powers' clearance-centered PFS mechanism.
+**Corpus relevance:** Transporters set systemic exposure to finasteride/SSRIs and clear conjugated steroid metabolites, directly relevant to both drug pharmacokinetics and an unpublished, clearance-centered clinical hypothesis about PFS.
 
 **Protein (UniProt):** Large neutral amino acids transporter small subunit 1 ([Q01650](https://www.uniprot.org/uniprotkb/Q01650/entry), reviewed)
 

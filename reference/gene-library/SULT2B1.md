@@ -21,7 +21,7 @@ uniprot_retrieved: "2026-10-10"
 
 A protein-coding gene on chromosome 19 (steroid conjugation and clearance). Sulfotransferase enzymes catalyze the sulfate conjugation of many hormones, neurotransmitters, drugs, and xenobiotic compounds. These cytosolic enzymes are different in their tissue distributions and substrate specificities.
 
-**Corpus relevance:** Steroid clearance is the exit route for androgens and their metabolites, the pathway at the center of Powers' PFS model (defective glucuronidation/sulfation trapping androgens intracellularly). Gut bacterial enzymes can undo this clearance, linking it to the microbiome thread.
+**Corpus relevance:** Steroid clearance is the exit route for androgens and their metabolites, the pathway at the center of an unpublished clinical hypothesis about PFS (defective glucuronidation or sulfation trapping androgens intracellularly). Gut bacterial enzymes can undo this clearance, linking it to the microbiome thread.
 
 **Protein (UniProt):** Sulfotransferase 2B1 ([O00204](https://www.uniprot.org/uniprotkb/O00204/entry), reviewed)
 

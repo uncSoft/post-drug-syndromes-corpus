@@ -22,9 +22,9 @@ uniprot_retrieved: "2026-10-10"
 
 A protein-coding gene on chromosome 10 (steroid hormone synthesis, steroid conjugation and clearance). Encodes a member of the aldo/keto reductase superfamily, which consists of more than 40 known enzymes and proteins. These enzymes catalyze the conversion of aldehydes and ketones to their corresponding alcohols by utilizing NADH and/or NADPH as cofactors.
 
-**Corpus relevance:** Steroid-synthesis enzymes sit directly on the pathways perturbed by 5-alpha-reductase inhibitors and SSRIs; inherited variation here is a candidate susceptibility factor for persistent post-drug phenotypes. Steroid clearance is the exit route for androgens and their metabolites, the pathway at the center of Powers' PFS model (defective glucuronidation/sulfation trapping androgens intracellularly). Gut bacterial enzymes can undo this clearance, linking it to the microbiome thread.
+**Corpus relevance:** Steroid-synthesis enzymes sit directly on the pathways perturbed by 5-alpha-reductase inhibitors and SSRIs; inherited variation here is a candidate susceptibility factor for persistent post-drug phenotypes. Steroid clearance is the exit route for androgens and their metabolites, the pathway at the center of an unpublished clinical hypothesis about PFS (defective glucuronidation or sulfation trapping androgens intracellularly). Gut bacterial enzymes can undo this clearance, linking it to the microbiome thread.
 
-**Powers note (his unpublished theorizing, research only, not medical advice):** Named by Powers (DWP-002 2026 model; DWP-003, unpublished): upregulated 3α-HSD (AKR1C2/AKR1C4) is his proposed enzymatic bridge overproducing downstream metabolites and cerebral THDOC in the 2026 neurosteroid-excess model.
+**Candidate gene note (unpublished clinician commentary, research only, not medical advice):** Named in unpublished clinician commentary (DWP-002, 2026 model; DWP-003): upregulated 3α-HSD (AKR1C2/AKR1C4) is the proposed enzymatic bridge overproducing downstream metabolites and cerebral THDOC in the 2026 neurosteroid-excess model.
 
 **Protein (UniProt):** Aldo-keto reductase family 1 member C4 ([P17516](https://www.uniprot.org/uniprotkb/P17516/entry), reviewed)
 

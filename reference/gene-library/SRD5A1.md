@@ -23,7 +23,7 @@ A protein-coding gene on chromosome 5 (steroid hormone synthesis). Steroid 5-alp
 
 **Corpus relevance:** Steroid-synthesis enzymes sit directly on the pathways perturbed by 5-alpha-reductase inhibitors and SSRIs; inherited variation here is a candidate susceptibility factor for persistent post-drug phenotypes.
 
-**Powers note (his unpublished theorizing, research only, not medical advice):** Named by Powers (DWP-003, unpublished): described as epigenetically silenceable, with silencing reportedly reversible by valproic acid (an HDAC inhibitor) in his patients over months. Unpublished clinical theorizing, not medical advice.
+**Candidate gene note (unpublished clinician commentary, research only, not medical advice):** Named in unpublished clinician commentary (DWP-003): described as epigenetically silenceable, with silencing reportedly reversible by valproic acid (an HDAC inhibitor) in the commentator's patients over months. Unpublished clinical theorizing, not medical advice.
 
 **Protein (UniProt):** 3-oxo-5-alpha-steroid 4-dehydrogenase 1 ([P18405](https://www.uniprot.org/uniprotkb/P18405/entry), reviewed)
 

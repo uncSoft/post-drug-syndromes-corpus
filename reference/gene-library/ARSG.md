@@ -21,7 +21,7 @@ uniprot_retrieved: "2026-10-10"
 
 A protein-coding gene on chromosome 17 (steroid conjugation and clearance). The protein encoded by this gene belongs to the sulfatase enzyme family. Sulfatases hydrolyze sulfate esters from sulfated steroids, carbohydrates, proteoglycans, and glycolipids.
 
-**Corpus relevance:** Steroid clearance is the exit route for androgens and their metabolites, the pathway at the center of Powers' PFS model (defective glucuronidation/sulfation trapping androgens intracellularly). Gut bacterial enzymes can undo this clearance, linking it to the microbiome thread.
+**Corpus relevance:** Steroid clearance is the exit route for androgens and their metabolites, the pathway at the center of an unpublished clinical hypothesis about PFS (defective glucuronidation or sulfation trapping androgens intracellularly). Gut bacterial enzymes can undo this clearance, linking it to the microbiome thread.
 
 **Protein (UniProt):** Arylsulfatase G ([Q96EG1](https://www.uniprot.org/uniprotkb/Q96EG1/entry), reviewed)
 

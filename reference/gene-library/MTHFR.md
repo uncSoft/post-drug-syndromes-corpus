@@ -23,7 +23,7 @@ A protein-coding gene on chromosome 1 (methylation and one-carbon metabolism). T
 
 **Corpus relevance:** One-carbon metabolism supplies methyl groups for DNA/histone methylation, the epigenetic layer implicated in persistent post-drug changes.
 
-**Powers note (his unpublished theorizing, research only, not medical advice):** Named by Powers in adjacent (non-PFS) work (unpublished): reported high rates of MTHFR variants in his patient population and himself (“two bad copies”); hypothesized methylation defects amplify mild steroid-synthesis enzyme defects.
+**Candidate gene note (unpublished clinician commentary, research only, not medical advice):** Named in unpublished clinician commentary in adjacent (non-PFS) work: reported high rates of MTHFR variants in the commentator's patient population and in the commentator (“two bad copies”); hypothesized methylation defects amplify mild steroid-synthesis enzyme defects.
 
 **Protein (UniProt):** Methylenetetrahydrofolate reductase (NADPH) ([P42898](https://www.uniprot.org/uniprotkb/P42898/entry), reviewed)
 

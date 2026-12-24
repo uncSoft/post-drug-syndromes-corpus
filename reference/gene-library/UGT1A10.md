@@ -22,9 +22,9 @@ uniprot_retrieved: "2026-10-10"
 
 A protein-coding gene on chromosome 2 (steroid conjugation and clearance). Encodes a UDP-glucuronosyltransferase, an enzyme of the glucuronidation pathway that transforms small lipophilic molecules, such as steroids, bilirubin, hormones, and drugs, into water-soluble, excretable metabolites. This gene is part of a complex locus that encodes several UDP-glucuronosyltransferases.
 
-**Corpus relevance:** Steroid clearance is the exit route for androgens and their metabolites, the pathway at the center of Powers' PFS model (defective glucuronidation/sulfation trapping androgens intracellularly). Gut bacterial enzymes can undo this clearance, linking it to the microbiome thread.
+**Corpus relevance:** Steroid clearance is the exit route for androgens and their metabolites, the pathway at the center of an unpublished clinical hypothesis about PFS (defective glucuronidation or sulfation trapping androgens intracellularly). Gut bacterial enzymes can undo this clearance, linking it to the microbiome thread.
 
-**Powers note (his unpublished theorizing, research only, not medical advice):** Covered by Powers' general claim (DWP-002, unpublished) that defective glucuronidation underlies his PFS phenotype (>50% of his PFS patients show ~zero urinary androgens on DUTCH testing); not individually named by him.
+**Candidate gene note (unpublished clinician commentary, research only, not medical advice):** Covered by a general claim in unpublished clinician commentary (DWP-002) that defective glucuronidation underlies the proposed PFS phenotype (>50% of one clinic's PFS patients show ~zero urinary androgens on DUTCH testing); not individually named there.
 
 **Protein (UniProt):** UDP-glucuronosyltransferase 1A10 ([Q9HAW8](https://www.uniprot.org/uniprotkb/Q9HAW8/entry), reviewed)
 

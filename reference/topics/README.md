@@ -22,7 +22,7 @@ pharmacogenomics, attaches to each region holding at least 20% of its records, u
 | `in_short` | 3 to 5 bullets, each citing records |
 | `shows` | 3 to 6 paragraphs, `{lead, text}`: what the library's evidence shows, most direct first |
 | `disagrees` | 2 to 4 paragraphs, `{lead, text}`: counter-evidence, small or uncontrolled studies, findings from one lab |
-| `powers` | Optional `{lead, text}`: Dr Powers' view, attributed to him, citing his records |
+| `powers` | Optional `{lead, text}`: Dr Powers' view, attributed to him, citing his records. The only part of a summary that names him or cites his PRH and DWP records |
 | `untested`, `tests` | Bullets: what no record has tested, and designs that would test it |
 
 Records are cited as IDs in parentheses at the end of a claim, for example "(PFS-005, DISC-013)". The library links
@@ -40,7 +40,8 @@ Each summary is written from the library's own record pages for one release, and
 cited to a record whose text states it. A second pass checks every citation against the record. The rules:
 
 - Research only. Evidence and mechanisms, never what anyone should take. Treatments appear only as what a study found.
-- Every hypothesis is attributed. Dr Powers' views go in `powers`, never in `shows`.
+- Every hypothesis is attributed. Dr Powers' view goes, attributed, in the `powers` block and nowhere else; other fields that weigh
+  published evidence against an idea of his call it "an unpublished clinical hypothesis".
 - American spelling, as on the library's editorial pages.
 
 Rewrite a summary for a later release when its region on the map has gained records, and update `written_for` and

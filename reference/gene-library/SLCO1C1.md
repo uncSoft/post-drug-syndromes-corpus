@@ -21,7 +21,7 @@ uniprot_retrieved: "2026-10-10"
 
 A protein-coding gene on chromosome 12 (drug and xenobiotic transporters). Encodes a member of the organic anion transporter family. The protein is a transmembrane receptor that mediates the sodium-independent uptake of thyroid hormones in brain tissues.
 
-**Corpus relevance:** Transporters set systemic exposure to finasteride/SSRIs and clear conjugated steroid metabolites, directly relevant to both drug pharmacokinetics and Powers' clearance-centered PFS mechanism.
+**Corpus relevance:** Transporters set systemic exposure to finasteride/SSRIs and clear conjugated steroid metabolites, directly relevant to both drug pharmacokinetics and an unpublished, clearance-centered clinical hypothesis about PFS.
 
 **Protein (UniProt):** Solute carrier organic anion transporter family member 1C1 ([Q9NYB5](https://www.uniprot.org/uniprotkb/Q9NYB5/entry), reviewed)
 

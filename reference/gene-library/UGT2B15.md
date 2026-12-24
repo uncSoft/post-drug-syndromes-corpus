@@ -21,9 +21,9 @@ uniprot_retrieved: "2026-10-10"
 
 A protein-coding gene on chromosome 4 (steroid conjugation and clearance). Encodes a glycosyltransferase that is invovled in the metabolism and elimination of toxic compounts, both endogenous and of xenobiotic origin. This gene plays a role in the regulation of estrogens and androgens.
 
-**Corpus relevance:** Steroid clearance is the exit route for androgens and their metabolites, the pathway at the center of Powers' PFS model (defective glucuronidation/sulfation trapping androgens intracellularly). Gut bacterial enzymes can undo this clearance, linking it to the microbiome thread.
+**Corpus relevance:** Steroid clearance is the exit route for androgens and their metabolites, the pathway at the center of an unpublished clinical hypothesis about PFS (defective glucuronidation or sulfation trapping androgens intracellularly). Gut bacterial enzymes can undo this clearance, linking it to the microbiome thread.
 
-**Powers note (his unpublished theorizing, research only, not medical advice):** Named by Powers (DWP-003, unpublished) as a secondary (“minor”) glucuronidation exit whose defects can compound a UGT2B17 defect.
+**Candidate gene note (unpublished clinician commentary, research only, not medical advice):** Named in unpublished clinician commentary (DWP-003) as a secondary (“minor”) glucuronidation exit whose defects can compound a UGT2B17 defect.
 
 **Protein (UniProt):** UDP-glucuronosyltransferase 2B15 ([P54855](https://www.uniprot.org/uniprotkb/P54855/entry), reviewed)
 

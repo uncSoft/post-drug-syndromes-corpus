@@ -23,7 +23,7 @@ A protein-coding gene on chromosome 6 (steroid hormone synthesis). Encodes a mem
 
 **Corpus relevance:** Steroid-synthesis enzymes sit directly on the pathways perturbed by 5-alpha-reductase inhibitors and SSRIs; inherited variation here is a candidate susceptibility factor for persistent post-drug phenotypes.
 
-**Powers note (his unpublished theorizing, research only, not medical advice):** Named by Powers in adjacent (non-PFS) work (unpublished): hypothesized reduced functional CYP21A2 copies causing a subclinical adrenal-insufficiency picture with stress-induced androgen byproducts.
+**Candidate gene note (unpublished clinician commentary, research only, not medical advice):** Named in unpublished clinician commentary in adjacent (non-PFS) work: hypothesized reduced functional CYP21A2 copies causing a subclinical adrenal-insufficiency picture with stress-induced androgen byproducts.
 
 **Protein (UniProt):** Steroid 21-hydroxylase ([P08686](https://www.uniprot.org/uniprotkb/P08686/entry), reviewed)
 

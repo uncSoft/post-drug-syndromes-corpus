@@ -21,7 +21,7 @@ uniprot_retrieved: "2026-10-10"
 
 A protein-coding gene on chromosome 3 (drug and xenobiotic transporters). Predicted to enable protein heterodimerization activity; protein homodimerization activity; and transmembrane transporter activity. Involved in bile acid secretion.
 
-**Corpus relevance:** Transporters set systemic exposure to finasteride/SSRIs and clear conjugated steroid metabolites, directly relevant to both drug pharmacokinetics and Powers' clearance-centered PFS mechanism.
+**Corpus relevance:** Transporters set systemic exposure to finasteride/SSRIs and clear conjugated steroid metabolites, directly relevant to both drug pharmacokinetics and an unpublished, clearance-centered clinical hypothesis about PFS.
 
 **Protein (UniProt):** Organic solute transporter subunit alpha ([Q86UW1](https://www.uniprot.org/uniprotkb/Q86UW1/entry), reviewed)
 

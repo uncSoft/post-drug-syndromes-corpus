@@ -21,7 +21,7 @@ uniprot_retrieved: "2026-10-10"
 
 A protein-coding gene on chromosome 5 (drug and xenobiotic transporters). Predicted to be involved in sodium-independent organic anion transport. Predicted to be located in sperm principal piece.
 
-**Corpus relevance:** Transporters set systemic exposure to finasteride/SSRIs and clear conjugated steroid metabolites, directly relevant to both drug pharmacokinetics and Powers' clearance-centered PFS mechanism.
+**Corpus relevance:** Transporters set systemic exposure to finasteride/SSRIs and clear conjugated steroid metabolites, directly relevant to both drug pharmacokinetics and an unpublished, clearance-centered clinical hypothesis about PFS.
 
 **Protein (UniProt):** Solute carrier organic anion transporter family member 6A1 ([Q86UG4](https://www.uniprot.org/uniprotkb/Q86UG4/entry), reviewed)
 

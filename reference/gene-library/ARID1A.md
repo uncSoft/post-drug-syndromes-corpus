@@ -23,7 +23,7 @@ A protein-coding gene on chromosome 1 (epigenetic regulation). Encodes a member 
 
 **Corpus relevance:** Epigenetic persistence is one proposed explanation for why post-drug syndromes endure after the drug is gone, and no study in the library shows an epigenetic change outlasting the drug that caused it; chromatin regulators are candidates for a mechanism that is still unproven.
 
-**Powers note (his unpublished theorizing, research only, not medical advice):** Named by Powers (2026 summit interview, unpublished): among epigenetic-monitoring genes showing recurring “glitches” in whole-genome sequencing of ~100 PFS patients, more often than expected; he theorizes failed removal of epigenetic flags after drug discontinuation.
+**Candidate gene note (unpublished clinician commentary, research only, not medical advice):** Named in unpublished clinician commentary (2026 summit interview): among epigenetic-monitoring genes showing recurring “glitches” in whole-genome sequencing of ~100 PFS patients, more often than expected; the commentary theorizes failed removal of epigenetic flags after drug discontinuation.
 
 **Protein (UniProt):** AT-rich interactive domain-containing protein 1A ([O14497](https://www.uniprot.org/uniprotkb/O14497/entry), reviewed)
 

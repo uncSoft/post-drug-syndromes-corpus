@@ -21,9 +21,9 @@ uniprot_retrieved: "2026-10-10"
 
 A protein-coding gene on chromosome 19 (steroid conjugation and clearance). Encodes a member of the sulfotransferase family. Sulfotransferases aid in the metabolism of drugs and endogenous compounds by converting these substances into more hydrophilic water-soluble sulfate conjugates that can be easily excreted.
 
-**Corpus relevance:** Steroid clearance is the exit route for androgens and their metabolites, the pathway at the center of Powers' PFS model (defective glucuronidation/sulfation trapping androgens intracellularly). Gut bacterial enzymes can undo this clearance, linking it to the microbiome thread.
+**Corpus relevance:** Steroid clearance is the exit route for androgens and their metabolites, the pathway at the center of an unpublished clinical hypothesis about PFS (defective glucuronidation or sulfation trapping androgens intracellularly). Gut bacterial enzymes can undo this clearance, linking it to the microbiome thread.
 
-**Powers note (his unpublished theorizing, research only, not medical advice):** Named by Powers (DWP-003, unpublished): weakening mutations impair the sulfation exit route for testosterone, amplifying the glucuronidation defect.
+**Candidate gene note (unpublished clinician commentary, research only, not medical advice):** Named in unpublished clinician commentary (DWP-003): weakening mutations impair the sulfation exit route for testosterone, amplifying the glucuronidation defect.
 
 **Protein (UniProt):** Sulfotransferase 2A1 ([Q06520](https://www.uniprot.org/uniprotkb/Q06520/entry), reviewed)
 

@@ -3,9 +3,9 @@
 > Per-gene reference pages for the PFS/PSSD post-drug-syndrome research corpus. Every gene has a stable page (`SYMBOL.md`): these filenames are the hotlink targets for website pages, so links like `gene-library/UGT2B17.md` will not break as the library grows.
 > These pages extend the narrative 28-gene `gene-library.md` (left intact); where both cover a gene, the per-gene page carries the NCBI-verified record.
 > Pages also carry protein annotation from UniProtKB/Swiss-Prot (CC BY 4.0), labeled "(UniProt)": the protein's normal biology, not evidence about post-drug syndromes.
-> Research use only, not medical advice. Powers' gene claims are his unpublished theories.
+> Research use only, not medical advice. Candidate genes come from unpublished clinician commentary.
 
-**593 genes** · 38 named by Powers · 27 in the prior 28-gene library · 0 unresolved
+**593 genes** · 38 candidate genes · 27 in the prior 28-gene library · 0 unresolved
 
 - [ABCB1](ABCB1.md): ATP binding cassette subfamily B member 1 · drug/xenobiotic transporter
 - [ABCB11](ABCB11.md): ATP binding cassette subfamily B member 11 · drug/xenobiotic transporter

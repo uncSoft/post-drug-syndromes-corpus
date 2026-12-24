@@ -23,7 +23,7 @@ A protein-coding gene on chromosome 15 (steroid hormone synthesis). Encodes a me
 
 **Corpus relevance:** Steroid-synthesis enzymes sit directly on the pathways perturbed by 5-alpha-reductase inhibitors and SSRIs; inherited variation here is a candidate susceptibility factor for persistent post-drug phenotypes.
 
-**Powers note (his unpublished theorizing, research only, not medical advice):** Named by Powers in adjacent (non-PFS) work (unpublished): a patient's pathogenic CYP11A1 frameshift (rs757299093) presented as an alternative route to the same adrenal phenotype.
+**Candidate gene note (unpublished clinician commentary, research only, not medical advice):** Named in unpublished clinician commentary in adjacent (non-PFS) work: a patient's pathogenic CYP11A1 frameshift (rs757299093) presented as an alternative route to the same adrenal phenotype.
 
 **Protein (UniProt):** Cholesterol side-chain cleavage enzyme, mitochondrial ([P05108](https://www.uniprot.org/uniprotkb/P05108/entry), reviewed)
 

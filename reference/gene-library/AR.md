@@ -23,7 +23,7 @@ A protein-coding gene on chromosome X (steroid and nuclear hormone receptors). T
 
 **Corpus relevance:** Nuclear receptors transduce steroid signals into lasting gene-expression programs; persistent receptor-level remodeling (or silencing) is a leading hypothesis for symptoms that outlast drug exposure.
 
-**Powers note (his unpublished theorizing, research only, not medical advice):** Named by Powers (2026 summit interview + DWP-003, unpublished): citing published work (Khera) reporting ~1.7x androgen-receptor upregulation in PFS cells, he theorizes weak-metabolite crowding blocks potent androgens from binding and that extreme cases epigenetically silence AR expression: near-zero androgenic signaling despite normal blood levels.
+**Candidate gene note (unpublished clinician commentary, research only, not medical advice):** Named in unpublished clinician commentary (2026 summit interview + DWP-003): citing published work (Khera) reporting ~1.7x androgen-receptor upregulation in PFS cells, the commentary theorizes weak-metabolite crowding blocks potent androgens from binding and that extreme cases epigenetically silence AR expression: near-zero androgenic signaling despite normal blood levels.
 
 **Protein (UniProt):** Androgen receptor ([P10275](https://www.uniprot.org/uniprotkb/P10275/entry), reviewed)
 

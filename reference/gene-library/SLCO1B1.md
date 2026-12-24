@@ -21,9 +21,9 @@ uniprot_retrieved: "2026-10-10"
 
 A protein-coding gene on chromosome 12 (drug and xenobiotic transporters). Encodes a liver-specific member of the organic anion transporter family. The protein is a transmembrane receptor that mediates the sodium-independent uptake of numerous endogenous compounds including bilirubin, 17-beta-glucuronosyl estradiol and leukotriene C4.
 
-**Corpus relevance:** Transporters set systemic exposure to finasteride/SSRIs and clear conjugated steroid metabolites, directly relevant to both drug pharmacokinetics and Powers' clearance-centered PFS mechanism.
+**Corpus relevance:** Transporters set systemic exposure to finasteride/SSRIs and clear conjugated steroid metabolites, directly relevant to both drug pharmacokinetics and an unpublished, clearance-centered clinical hypothesis about PFS.
 
-**Powers note (his unpublished theorizing, research only, not medical advice):** Named by Powers (Jan 2026 edit to DWP-003, unpublished): a PFS patient's genome showed a likely-pathogenic SLCO1B1 splice variant (rs200994482, Rotor-syndrome carrier); he theorizes impaired recycling/recovery of glucuronidated steroids produces the same phenotype through a different mutation.
+**Candidate gene note (unpublished clinician commentary, research only, not medical advice):** Named in unpublished clinician commentary (Jan 2026 edit to DWP-003): a PFS patient's genome showed a likely-pathogenic SLCO1B1 splice variant (rs200994482, Rotor-syndrome carrier); the commentary theorizes impaired recycling/recovery of glucuronidated steroids produces the same phenotype through a different mutation.
 
 **Protein (UniProt):** Solute carrier organic anion transporter family member 1B1 ([Q9Y6L6](https://www.uniprot.org/uniprotkb/Q9Y6L6/entry), reviewed)
 

@@ -21,7 +21,7 @@ uniprot_retrieved: "2026-10-10"
 
 A protein-coding gene on chromosome 7 (drug and xenobiotic transporters). This nuclear gene encodes a multi-pass membrane protein that is targeted to the mitochondrial inner membrane. The protein is an ATP-dependent transporter that may mediate the passage of organic and inorganic molecules out of the mitochondria.
 
-**Corpus relevance:** Transporters set systemic exposure to finasteride/SSRIs and clear conjugated steroid metabolites, directly relevant to both drug pharmacokinetics and Powers' clearance-centered PFS mechanism.
+**Corpus relevance:** Transporters set systemic exposure to finasteride/SSRIs and clear conjugated steroid metabolites, directly relevant to both drug pharmacokinetics and an unpublished, clearance-centered clinical hypothesis about PFS.
 
 **Protein (UniProt):** Mitochondrial potassium channel ATP-binding subunit ([Q9NUT2](https://www.uniprot.org/uniprotkb/Q9NUT2/entry), reviewed)
 

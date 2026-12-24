@@ -21,7 +21,7 @@ uniprot_retrieved: "2026-10-10"
 
 A protein-coding gene on chromosome 11 (drug and xenobiotic transporters). Encodes a protein involved in the sodium-independent transport and excretion of organic anions, some of which are potentially toxic. The protein is an integral membrane protein and appears to be localized to the basolateral membrane of the kidney.
 
-**Corpus relevance:** Transporters set systemic exposure to finasteride/SSRIs and clear conjugated steroid metabolites, directly relevant to both drug pharmacokinetics and Powers' clearance-centered PFS mechanism.
+**Corpus relevance:** Transporters set systemic exposure to finasteride/SSRIs and clear conjugated steroid metabolites, directly relevant to both drug pharmacokinetics and an unpublished, clearance-centered clinical hypothesis about PFS.
 
 **Protein (UniProt):** Organic anion transporter 3 ([Q8TCC7](https://www.uniprot.org/uniprotkb/Q8TCC7/entry), reviewed)
 

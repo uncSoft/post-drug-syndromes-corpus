@@ -22,7 +22,7 @@ uniprot_retrieved: "2026-10-10"
 
 A protein-coding gene on chromosome 17 (drug and xenobiotic transporters, neurotransmission). Encodes an integral membrane protein that transports the neurotransmitter serotonin from synaptic spaces into presynaptic neurons. The protein terminates the action of serotonin and recycles it in a sodium-dependent manner.
 
-**Corpus relevance:** Transporters set systemic exposure to finasteride/SSRIs and clear conjugated steroid metabolites, directly relevant to both drug pharmacokinetics and Powers' clearance-centered PFS mechanism. Monoamine, GABA, glutamate, and cholinergic systems are the direct pharmacologic targets of SSRIs/SNRIs (PSSD) and the downstream effectors of neurosteroid signaling (PFS).
+**Corpus relevance:** Transporters set systemic exposure to finasteride/SSRIs and clear conjugated steroid metabolites, directly relevant to both drug pharmacokinetics and an unpublished, clearance-centered clinical hypothesis about PFS. Monoamine, GABA, glutamate, and cholinergic systems are the direct pharmacologic targets of SSRIs/SNRIs (PSSD) and the downstream effectors of neurosteroid signaling (PFS).
 
 **Protein (UniProt):** Sodium-dependent serotonin transporter ([P31645](https://www.uniprot.org/uniprotkb/P31645/entry), reviewed)
 

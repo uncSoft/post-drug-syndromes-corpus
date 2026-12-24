@@ -23,7 +23,7 @@ A protein-coding gene on chromosome 16 (steroid hormone synthesis). Enables estr
 
 **Corpus relevance:** Steroid-synthesis enzymes sit directly on the pathways perturbed by 5-alpha-reductase inhibitors and SSRIs; inherited variation here is a candidate susceptibility factor for persistent post-drug phenotypes.
 
-**Powers note (his unpublished theorizing, research only, not medical advice):** Named by Powers (DWP-003, unpublished): a defective HSD17B2 impairs testosterone-to-androstenedione conversion, worsening androgen backup (androstenedione still needs glucuronidation, sulfation, or aromatization for exit).
+**Candidate gene note (unpublished clinician commentary, research only, not medical advice):** Named in unpublished clinician commentary (DWP-003): a defective HSD17B2 impairs testosterone-to-androstenedione conversion, worsening androgen backup (androstenedione still needs glucuronidation, sulfation, or aromatization for exit).
 
 **Protein (UniProt):** 17-beta-hydroxysteroid dehydrogenase type 2 ([P37059](https://www.uniprot.org/uniprotkb/P37059/entry), reviewed)
 

@@ -21,7 +21,7 @@ uniprot_retrieved: "2026-10-10"
 
 A protein-coding gene on chromosome 11 (drug and xenobiotic transporters). This locus encodes a member of the organic anion-transporting polypeptide family of membrane proteins. The protein encoded by this locus may function in regulation of placental uptake of sulfated steroids.
 
-**Corpus relevance:** Transporters set systemic exposure to finasteride/SSRIs and clear conjugated steroid metabolites, directly relevant to both drug pharmacokinetics and Powers' clearance-centered PFS mechanism.
+**Corpus relevance:** Transporters set systemic exposure to finasteride/SSRIs and clear conjugated steroid metabolites, directly relevant to both drug pharmacokinetics and an unpublished, clearance-centered clinical hypothesis about PFS.
 
 **Protein (UniProt):** Solute carrier organic anion transporter family member 2B1 ([O94956](https://www.uniprot.org/uniprotkb/O94956/entry), reviewed)
 

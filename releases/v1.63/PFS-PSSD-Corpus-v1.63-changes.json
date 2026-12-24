@@ -1,0 +1,3090 @@
+{
+ "version": "1.63",
+ "previous_version": "1.62",
+ "created": "2026-12-24",
+ "summary": {
+  "added": 0,
+  "updated": 172,
+  "removed": 0,
+  "moved_to_supplement": 227
+ },
+ "note": "The dataset is split: 227 records of clinician commentary move to a supplement published on the library's site, and this dataset keeps the rest, including the peer-reviewed and regulatory sources and the library's own reference layers. 172 records that stay are edited so that their text does not name the commentator or point to a moved record. Catalog numbers and ids are unchanged, nothing is added to or deleted from the library, and earlier deposited versions still contain the moved records.",
+ "added": [],
+ "updated": [
+  {
+   "catalog_number": 3,
+   "item_id": "PFS-003",
+   "changed_fields": {
+    "library_context": "Clinical records support the overlap: a 300-case series found genital anesthesia, pleasureless orgasm, loss of libido and impotence after all three drug classes, though some features occurred only after antidepressants (CROSS-001), and an online survey of 827 affected people found non-sexual symptoms about as common in each group, from self-selected respondents (CUR-030). Rat work supports a shared steroid and gut route: paroxetine altered neurosteroid synthesis (PSSD-009) and colonic steroid synthesis and microbiota (PSSD-011). A test-tube study qualifies the convergence: fluoxetine left 5α-reductase unchanged while SSRIs made the next, 3α-reduction step more efficient (CUR-032).",
+    "library_context_cites": {
+     "CROSS-001": "supports",
+     "CUR-030": "supports",
+     "PSSD-009": "supports",
+     "PSSD-011": "supports",
+     "CUR-032": "qualifies"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 5,
+   "item_id": "PFS-005",
+   "changed_fields": {
+    "relevance": "The second and larger of the Milan group's CSF studies (7 patients against 12 surgical controls, which replaced the 2013 bank controls), showing lower progesterone metabolites and DHT with higher testosterone in CSF after finasteride was stopped, human data behind the neurosteroid depletion row (MECH-01). An unpublished clinical hypothesis about intracellular steroid trapping also draws on them. Small, and several differences are against levels too low to measure."
+   }
+  },
+  {
+   "catalog_number": 12,
+   "item_id": "PSSD-002",
+   "changed_fields": {
+    "library_context": "Evidence on its presumed genetic risk comes mostly from studies of side effects during treatment: HTR2A (MECH-037) and ABCB1 variants (MECH-036) have been tied to SSRI sexual side effects, which supports a genetic contribution without showing one to persistence after stopping. In a survey of possible PSSD cases, female sex and depression predicted current severity while dose did not (PSSD-006). A systematic review qualifies the plausibility case, finding too little evidence to establish cause and effect and noting that persisting dysfunction may be linked to relapse of depression or anxiety (LIT-025).",
+    "library_context_cites": {
+     "MECH-037": "supports",
+     "MECH-036": "supports",
+     "PSSD-006": "supports",
+     "LIT-025": "qualifies"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 49,
+   "key": "YT-17MNS2Z6kV0",
+   "changed_fields": {
+    "speaker": "unidentified presenter (Wellness By Design Project)",
+    "verification_note": "Presenter not identified; label accordingly"
+   }
+  },
+  {
+   "catalog_number": 86,
+   "key": "GL-allopregnanolone",
+   "changed_fields": {
+    "definition": "A progesterone-derived neurosteroid (made via 5-alpha-reductase and 3-alpha-HSD) that positively modulates GABA-A receptors, producing calming, anti-anxiety and antidepressant effects. The library records two conflicting accounts of its role. Melcangi's CSF studies found lower 5-alpha-reduced progesterone metabolites after finasteride (PFS-004, PFS-005), in line with a deficiency (MECH-01), while an unpublished clinical hypothesis proposes a neurosteroid excess in an anhedonic PFS/PSSD subtype (MECH-02). The question is unresolved (OQ-001), so check which model a source means.",
+    "powers_note": null,
+    "used_in": [
+     "PFS-004",
+     "PFS-005",
+     "PFS-011",
+     "PFS-012",
+     "PSSD-003",
+     "MED-001",
+     "MED-002"
+    ]
+   }
+  },
+  {
+   "catalog_number": 87,
+   "key": "GL-thdoc",
+   "changed_fields": {
+    "definition": "A GABA-A-active neurosteroid derived from deoxycorticosterone. In rats, finasteride blocks its formation during acute stress (DISC-020). An unpublished clinical hypothesis of neurosteroid excess (MECH-02) proposes that it is overproduced in an anhedonic, low-libido PFS/PSSD subtype, remodeling neural networks much as chronic benzodiazepine exposure does; no study in the library has measured it in these patients.",
+    "used_in": []
+   }
+  },
+  {
+   "catalog_number": 88,
+   "key": "GL-androsterone",
+   "changed_fields": {
+    "definition": "A 5-alpha-reduced androgen metabolite that also modulates GABA-A receptors. As a positive allosteric modulator it has anticonvulsant activity in mouse seizure models (MECH-048). An unpublished clinical hypothesis of neurosteroid excess (MECH-02) names it alongside THDOC as a possible driver of an anhedonic PFS/PSSD subtype.",
+    "powers_note": null,
+    "used_in": []
+   }
+  },
+  {
+   "catalog_number": 89,
+   "key": "GL-dihydroprogesterone",
+   "changed_fields": {
+    "used_in": [
+     "PFS-004",
+     "PFS-005"
+    ]
+   }
+  },
+  {
+   "catalog_number": 91,
+   "key": "GL-pregnanolone",
+   "changed_fields": {
+    "powers_note": null,
+    "used_in": [
+     "PFS-011",
+     "PSSD-003"
+    ]
+   }
+  },
+  {
+   "catalog_number": 93,
+   "key": "GL-3-alpha-androstanediol",
+   "changed_fields": {
+    "definition": "A DHT metabolite found higher in men with persistent symptoms after finasteride, in studies where 5α-reduced progesterone metabolites were lower. It was higher in plasma in both early Milan studies (PFS-004, PFS-005) and higher in cerebrospinal fluid in two studies (PFS-005, DISC-013); controls were at or below the detection limit, so the size of the rise cannot be measured. An unpublished clinical hypothesis reads the rise as a backlog of metabolites behind a blocked or rerouted clearance route (compare MECH-11 on excretion defects); this is unproven.",
+    "powers_note": null,
+    "used_in": [
+     "PFS-004",
+     "PFS-005",
+     "DISC-013"
+    ]
+   }
+  },
+  {
+   "catalog_number": 94,
+   "key": "GL-brexanolone",
+   "changed_fields": {
+    "definition": "An intravenous synthetic formulation of allopregnanolone approved for postpartum depression. An unpublished clinical hypothesis cites the resemblance between PFS symptoms and severe postpartum depression, which responds to brexanolone, in support of allopregnanolone deficiency in PFS (MECH-01).",
+    "used_in": []
+   }
+  },
+  {
+   "catalog_number": 95,
+   "key": "GL-5-alpha-reductase",
+   "changed_fields": {
+    "used_in": [
+     "PFS-001",
+     "PFS-002",
+     "PFS-011",
+     "PFS-012",
+     "PSSD-003",
+     "MED-001",
+     "MED-002"
+    ]
+   }
+  },
+  {
+   "catalog_number": 99,
+   "key": "GL-3-alpha-hsd",
+   "changed_fields": {
+    "definition": "Enzyme family interconverting DHT with androstanediol and DHP with allopregnanolone: the on/off switch for GABA-active neurosteroids. An unpublished clinical hypothesis proposes that its upregulation contributes to a neurosteroid excess (MECH-02).",
+    "used_in": []
+   }
+  },
+  {
+   "catalog_number": 100,
+   "key": "GL-akr1c-family",
+   "changed_fields": {
+    "definition": "Aldo-keto reductase enzymes that include 3-alpha-HSD isoforms and act downstream of 5-alpha-reductase in neurosteroid synthesis. An unpublished clinical hypothesis proposes that only people carrying decreased-function AKR1C variants develop PFS when 5-alpha-reductase is blocked, which would explain the syndrome's rarity; no study in the library tests this.",
+    "used_in": []
+   }
+  },
+  {
+   "catalog_number": 101,
+   "key": "GL-ugt",
+   "changed_fields": {
+    "definition": "Enzymes that attach glucuronic acid to androgens and other steroids so they can be excreted. An unpublished clinical hypothesis proposes that impaired glucuronidation and excretion, with variants in UGT and ABCC transporter genes, is a core defect in PFS that leaves weak androgen metabolites to accumulate (MECH-11).",
+    "used_in": []
+   }
+  },
+  {
+   "catalog_number": 102,
+   "key": "GL-glucuronidation",
+   "changed_fields": {
+    "definition": "The conjugation pathway that tags androgens for urinary/biliary excretion. It is one of several routes by which testosterone and its metabolites leave the body. An unpublished clinical hypothesis proposes that defects in it contribute to PFS (MECH-11); no peer-reviewed study in the library has confirmed this.",
+    "powers_note": null,
+    "used_in": [
+     "DS-005"
+    ]
+   }
+  },
+  {
+   "catalog_number": 103,
+   "key": "GL-5-beta-reductase",
+   "changed_fields": {
+    "powers_note": null,
+    "used_in": []
+   }
+  },
+  {
+   "catalog_number": 104,
+   "key": "GL-aromatase",
+   "changed_fields": {
+    "powers_note": null,
+    "used_in": [
+     "PFS-004",
+     "PFS-005",
+     "DISC-013"
+    ]
+   }
+  },
+  {
+   "catalog_number": 105,
+   "key": "GL-beta-glucuronidase",
+   "changed_fields": {
+    "definition": "An enzyme that removes glucuronic acid tags from conjugated molecules; humans make one (GUSB, in lysosomes) and gut bacteria make many. The bacterial enzymes can recycle androgens and estrogens excreted in bile back into circulation instead of letting them be excreted. An unpublished clinical hypothesis implicates gut activity of the enzyme in disrupted androgen excretion in PFS and proposes inhibiting it, for example with calcium D-glucarate, whose active metabolite inhibits beta-glucuronidase (MECH-018); no study in the library tests this in PFS.",
+    "used_in": []
+   }
+  },
+  {
+   "catalog_number": 107,
+   "key": "GL-androgen-receptor",
+   "changed_fields": {
+    "definition": "The nuclear receptor through which testosterone and DHT drive gene expression. The library reports it as OVEREXPRESSED in PFS penile skin (SIDE-009), which also found two serum markers of receptor activity unchanged, and links AR gene CAG/GGN repeat variants to symptom patterns (PFS-007); against both, a three-group study of 25 men with persistent symptoms found no explanatory AR or SRD5A variants (SIDE-010).",
+    "used_in": [
+     "PFS-007",
+     "SIDE-009",
+     "DS-010",
+     "SIDE-010"
+    ]
+   }
+  },
+  {
+   "catalog_number": 108,
+   "key": "GL-gaba-a-receptor",
+   "changed_fields": {
+    "definition": "The brain's main inhibitory receptor, positively modulated (activated) by allopregnanolone, THDOC and androsterone. It figures in two competing accounts in the library: neurosteroid depletion, drawn from Melcangi's findings (MECH-01), and an untested neurosteroid excess (MECH-02) that overactivates the receptor and remodels brain networks, likened within that idea to chronic benzodiazepine exposure. Which of the two applies is an open question (OQ-001).",
+    "used_in": []
+   }
+  },
+  {
+   "catalog_number": 115,
+   "key": "GL-hdac",
+   "changed_fields": {
+    "definition": "Enzymes that remove acetyl groups from histones, typically silencing genes. In the library they come up within the wider epigenetic mechanism (MECH-05) and in a review of histone regulation in depression (EPI-012). Beta-hydroxybutyrate, which rises during fasting, acts as an HDAC inhibitor, but no study in the library tests fasting in these syndromes.",
+    "used_in": []
+   }
+  },
+  {
+   "catalog_number": 116,
+   "key": "GL-ar-overexpression",
+   "changed_fields": {
+    "definition": "Abnormally high androgen-receptor levels found in PFS penile-skin tissue versus controls (1,446 genes over-expressed overall). The authors of that study, and of an earlier foreskin study, read it as a possible compensatory response to prior androgen deprivation (SIDE-009, LIT-005). That the change is epigenetically locked is Traish's model (PFS-001), not something the expression data shows, and SIDE-009's unchanged activity markers point the other way."
+   }
+  },
+  {
+   "catalog_number": 121,
+   "key": "GL-dutch-test",
+   "changed_fields": {
+    "definition": "Dried Urine Test for Comprehensive Hormones: a urine panel mapping steroid metabolites and their excretion. In the library it comes up in connection with an untested idea of a glucuronidation or excretion defect in these syndromes (MECH-11).",
+    "powers_note": null,
+    "used_in": []
+   }
+  },
+  {
+   "catalog_number": 122,
+   "key": "GL-androstanediol-glucuronide",
+   "changed_fields": {
+    "definition": "A glucuronic-acid-conjugated DHT metabolite measurable in blood, used as a marker of androgen metabolism and excretion.",
+    "powers_note": null,
+    "used_in": [
+     "DS-005"
+    ]
+   }
+  },
+  {
+   "catalog_number": 123,
+   "key": "GL-csf-analysis",
+   "changed_fields": {
+    "definition": "Cerebrospinal fluid sampling (via lumbar puncture) to measure brain neurosteroid levels directly. Melcangi's CSF studies provided the first biochemical evidence of persistent neurosteroid disruption in PFS.",
+    "used_in": [
+     "PFS-004",
+     "PFS-005"
+    ]
+   }
+  },
+  {
+   "catalog_number": 124,
+   "key": "GL-mass-spectrometry",
+   "changed_fields": {
+    "powers_note": null,
+    "used_in": [
+     "PFS-004"
+    ]
+   }
+  },
+  {
+   "catalog_number": 126,
+   "key": "GL-anhedonia",
+   "changed_fields": {
+    "definition": "The inability to feel pleasure. An unpublished clinical hypothesis treats it as marking a low-libido, anhedonic subtype of PFS and PSSD, separate from a subtype with loss of androgen signaling, and attributes it to neurosteroid excess (MECH-02).",
+    "used_in": []
+   }
+  },
+  {
+   "catalog_number": 127,
+   "key": "GL-genital-anesthesia",
+   "changed_fields": {
+    "definition": "Loss or severe reduction of genital sensation; a hallmark PSSD symptom also reported in PFS. Healy's diagnostic criteria treat enduring genital sensory change as a necessary criterion.",
+    "used_in": [
+     "PSSD-001",
+     "PSSD-006",
+     "CROSS-002"
+    ]
+   }
+  },
+  {
+   "catalog_number": 128,
+   "key": "GL-hpg-axis",
+   "changed_fields": {
+    "powers_note": null,
+    "used_in": []
+   }
+  },
+  {
+   "catalog_number": 129,
+   "key": "GL-hpta-axis-hpta-shutdown",
+   "changed_fields": {
+    "used_in": []
+   }
+  },
+  {
+   "catalog_number": 130,
+   "key": "GL-castration-trial",
+   "changed_fields": {
+    "definition": "Library-specific usage: a temporary period of chemical androgen deprivation, proposed as a diagnostic probe of whether androgen signaling recovers after being interrupted. It is meant to tell suggested PFS subtypes apart. The idea is an unpublished clinical hypothesis with no controlled data (see open question OQ-005). Not a standard medical term in this sense.",
+    "used_in": []
+   }
+  },
+  {
+   "catalog_number": 131,
+   "key": "GL-post-drug-syndrome",
+   "changed_fields": {
+    "used_in": [
+     "CROSS-001",
+     "CROSS-002"
+    ]
+   }
+  },
+  {
+   "catalog_number": 132,
+   "key": "GL-intracrine-signaling",
+   "changed_fields": {
+    "definition": "Hormone action that occurs locally within the cell where the hormone is made or metabolized, invisible to blood tests. An unpublished clinical hypothesis proposes that weak androgen metabolites crowd the androgen receptor inside cells in PFS, silencing signaling while serum labs look normal; no study in the library has tested it.",
+    "used_in": []
+   }
+  },
+  {
+   "catalog_number": 133,
+   "key": "GL-window-and-crash",
+   "changed_fields": {
+    "definition": "Library-specific patient jargon: a transient period of full symptom remission (the 'window', e.g., ~2 weeks after testosterone reintroduction) followed by relapse (the 'crash'). An unpublished clinical hypothesis reinterprets crashes as withdrawal-like effects from a shifting ratio of potent to weak androgens.",
+    "used_in": []
+   }
+  },
+  {
+   "catalog_number": 135,
+   "key": "GL-calcium-d-glucarate",
+   "changed_fields": {
+    "definition": "A calcium salt of D-glucaric acid sold as a dietary supplement; it yields D-glucaro-1,4-lactone, which inhibits beta-glucuronidase, the enzyme that frees glucuronidated compounds for reabsorption. The Walaszek group tested dietary calcium D-glucarate for cancer prevention in animals (MECH-018), and in mice given a lung carcinogen it lowered serum IL-6 and TNF-α (CUR-099). An unpublished clinical hypothesis proposes using it to support glucuronidation and lower neurosteroid load in PFS; no study in the library has given it to people with PFS or PSSD and measured the result (IVN-001).",
+    "used_in": [
+     "MECH-018",
+     "CUR-099"
+    ]
+   }
+  },
+  {
+   "catalog_number": 136,
+   "key": "GL-indomethacin",
+   "changed_fields": {
+    "definition": "A nonsteroidal anti-inflammatory drug (NSAID), proposed as a partner to calcium D-glucarate for lowering neurosteroid load in PFS. That proposal is an unpublished clinical hypothesis; no study in the library has given indomethacin to people with PFS, PSSD or post-retinoid dysfunction (IVN-002).",
+    "used_in": []
+   }
+  },
+  {
+   "catalog_number": 137,
+   "key": "GL-doxycycline",
+   "changed_fields": {
+    "definition": "A tetracycline antibiotic, raised as a possible non-hormonal trigger of a post-drug syndrome acting through gut flora and the gut-steroid axis. That route is an unpublished clinical hypothesis; the wider gut-brain-steroid idea is mechanism row MECH-08.",
+    "used_in": []
+   }
+  },
+  {
+   "catalog_number": 184,
+   "key": "MECH-01",
+   "changed_fields": {
+    "corpus_refs": [
+     "PFS-004",
+     "PFS-005",
+     "DISC-013",
+     "PFS-011",
+     "PSSD-003",
+     "PSSD-009",
+     "RES-003",
+     "LIT-052",
+     "CUR-032"
+    ]
+   }
+  },
+  {
+   "catalog_number": 185,
+   "key": "MECH-02",
+   "changed_fields": {
+    "mechanism": "Neurosteroid excess / GABA-A overactivation",
+    "pfs_evidence": "No published measurement in the library shows an excess of GABA-A-active neurosteroids in PFS. The Milan CSF study found lower 5α-reduced progesterone metabolites, the depletion pattern of MECH-01, though 3α-diol was higher (PFS-005). An unpublished clinical hypothesis proposes that such an excess (THDOC, androsterone) drives an anhedonia/low-libido subtype through network remodeling.",
+    "pssd_evidence": "No PSSD study in the library measures neurosteroid excess. Xie 2026 maintains the depletion model for PSSD (PSSD-003). An unpublished clinical hypothesis extends the excess model to an anhedonic PSSD subtype through a shared GABAergic mechanism.",
+    "evidence_notes": "Unpublished and untested, with no human measurement of neurosteroid excess in these syndromes. Flagged as speculation and kept as the excess alternative to the depletion model of MECH-01 (see OQ-001).",
+    "corpus_refs": [
+     "PFS-004",
+     "PFS-005",
+     "PSSD-003"
+    ]
+   }
+  },
+  {
+   "catalog_number": 186,
+   "key": "MECH-03",
+   "changed_fields": {
+    "pfs_evidence": "A case-control study of penile skin from 26 men with PFS and 26 controls found significant AR overexpression among 3,700+ differentially expressed genes (SIDE-009, J Sex Med 2021); more receptor-stained cells were found in foreskin in a smaller study (LIT-005); Traish 2020 proposes AR upregulation as part of the epigenetic model.",
+    "evidence_notes": "The PFS rating rests on one peer-reviewed case-control study of 26 men (SIDE-009), with a smaller immunohistochemistry study pointing the same way (LIT-005). A review model (Traish 2020) proposes the same direction, but it is not independent evidence.",
+    "corpus_refs": [
+     "PFS-001",
+     "SIDE-009",
+     "PFS-003",
+     "YT-CZATt5AoQjw",
+     "LIT-005"
+    ]
+   }
+  },
+  {
+   "catalog_number": 188,
+   "key": "MECH-05",
+   "changed_fields": {
+    "pfs_evidence": "Traish 2018/2020 drug-induced epigenetics model; Melcangi-team CSF gene-promoter methylation finding, a pilot of 16 patients and 13 controls (DISC-025).",
+    "corpus_refs": [
+     "PFS-001",
+     "PFS-002",
+     "PSSD-003",
+     "PSSD-005",
+     "PSSD-012",
+     "YT-CZATt5AoQjw",
+     "DISC-025"
+    ]
+   }
+  },
+  {
+   "catalog_number": 191,
+   "key": "MECH-08",
+   "changed_fields": {
+    "evidence_notes": "Convergent but early: one small human pilot and review-level claims for PFS, one preclinical study for PSSD, with rat work on finasteride withdrawal, gut inflammation and allopregnanolone alongside (DISC-009, DISC-010, LIT-049)."
+   }
+  },
+  {
+   "catalog_number": 193,
+   "key": "MECH-10",
+   "changed_fields": {
+    "pfs_evidence": "Testosterone and DHT were normal in 25 men with persistent symptoms in a three-group study, which found no explanatory AR or SRD5A variants either (SIDE-010), while 13% of 24 men in an earlier series had confirmed low testosterone and DHT (SIDE-008). The gonadotropins have been measured: LH and FSH did not differ among the three groups and were in the normal range for young men (SIDE-010), and a six-month series measured them at baseline and at 1, 3 and 6 months (LIT-006).",
+    "corpus_refs": [
+     "YT-CZATt5AoQjw",
+     "SIDE-010",
+     "SIDE-008",
+     "LIT-006"
+    ]
+   }
+  },
+  {
+   "catalog_number": 194,
+   "key": "MECH-11",
+   "changed_fields": {
+    "pfs_evidence": "No published study in the library has examined UGT or ABCC variants, or urinary androgen glucuronides, in people with PFS; this is an unpublished clinical hypothesis. Related published work is indirect: a review describes UGT2B15 and UGT2B17 converting DHT metabolites into excretable glucuronides (DISC-003), and in penile-skin work serum 3α-androstanediol glucuronide did not differ between men with PFS and controls (SIDE-009).",
+    "pssd_evidence": "No PSSD-specific data in the library.",
+    "evidence_notes": "The newest and least-tested mechanism in the matrix: no human data in these syndromes support it yet. Treat as hypothesis.",
+    "mechanism": "Glucuronidation / excretion defects (UGT enzymes, urinary steroid metabolites)",
+    "corpus_refs": []
+   }
+  },
+  {
+   "catalog_number": 196,
+   "key": "OQ-001",
+   "changed_fields": {
+    "evidence_needed": "Direct measurement of neurosteroid concentrations in CSF of symptomatic vs recovered vs never-affected individuals; longitudinal sampling before, during, and after drug exposure",
+    "status": "Unresolved: the deficiency and excess models predict opposite directions of effect",
+    "corpus_refs": [
+     "PFS-004",
+     "PFS-005",
+     "DISC-013",
+     "PSSD-003"
+    ]
+   }
+  },
+  {
+   "catalog_number": 200,
+   "key": "OQ-005",
+   "changed_fields": {
+    "status": "Unpublished clinical hypothesis; no controlled data",
+    "corpus_refs": []
+   }
+  },
+  {
+   "catalog_number": 201,
+   "key": "OQ-006",
+   "changed_fields": {
+    "corpus_refs": [
+     "PFS-004",
+     "PFS-005"
+    ]
+   }
+  },
+  {
+   "catalog_number": 204,
+   "key": "OQ-009",
+   "changed_fields": {
+    "corpus_refs": [
+     "PFS-003",
+     "PSSD-011"
+    ]
+   }
+  },
+  {
+   "catalog_number": 210,
+   "key": "GENE-AR",
+   "changed_fields": {
+    "corpus_relevance": "Central to the library on two peer-reviewed lines, with a third study against both. Cauci et al. 2017 (PFS-007) associated AR CAG/GGN repeat-length variants with different PFS symptom patterns in 66 patients, and the Baylor gene-expression study (SIDE-009, J Sex Med 2021) found AR overexpression in PFS penile skin. Qualifying both, a three-group study of 25 men with persistent symptoms found no explanatory AR or SRD5A variants and no group difference in the expression of AR-dependent genes in skin (SIDE-010). An unpublished clinical hypothesis offers a further reading of apparent loss of androgenic signal, in which weak metabolites crowd the receptor inside cells (intracrine signaling), invisible to serum tests; the library's row on receptor upregulation and altered sensitivity is MECH-03. Attribution: clinical-human (preliminary).",
+    "corpus_refs": [
+     "PFS-007",
+     "SIDE-009",
+     "SIDE-010"
+    ]
+   }
+  },
+  {
+   "catalog_number": 212,
+   "key": "GENE-SRD5A2",
+   "changed_fields": {
+    "corpus_relevance": "The primary finasteride target and the most genetically studied gene in the library: a pilot study found differential SRD5A2 methylation in PFS cerebrospinal fluid versus controls (DISC-025; also DS-010 in the datasets guide), tying the drug's own target gene to epigenetic change, the core of Traish's drug-induced-epigenetics model (PFS-001, PFS-002). A three-group study found no explanatory SRD5A variants in 25 men with persistent symptoms (SIDE-010). Attribution: peer-reviewed (pilot human data, preliminary).",
+    "corpus_refs": [
+     "PFS-001",
+     "PFS-002",
+     "PFS-004",
+     "PFS-005",
+     "PFS-011",
+     "DS-010",
+     "DISC-025",
+     "SIDE-010"
+    ]
+   }
+  },
+  {
+   "catalog_number": 223,
+   "key": "GENE-MTHFR",
+   "changed_fields": {
+    "corpus_relevance": "The C677T variant has been linked to depression risk in a meta-analysis (MECH-041), and a narrative review of PSSD suggests that C677T and A1298C may raise the risk of PSSD, offered as a clinical impression with no data (PSSD-002). Through one-carbon metabolism the gene also touches the library's epigenetic theme, including DNA methylation (PFS-002). MTHFR biochemistry is established; its relevance to PFS is not, and no published study in the library tests methylated B vitamins in these syndromes.",
+    "evidence_tier": "theoretical-unpublished",
+    "corpus_refs": [
+     "PFS-002",
+     "PFS-011"
+    ]
+   }
+  },
+  {
+   "catalog_number": 224,
+   "key": "GENE-HSD3B1",
+   "changed_fields": {
+    "corpus_relevance": "Background-pathway gene: sits upstream of progesterone/allopregnanolone synthesis, the neurosteroid axis examined in the Melcangi group's CSF studies (PFS-004, PFS-005) and in the neurosteroid depletion row (MECH-01). Included to complete the steroidogenic pathway map; not directly implicated in any PFS/PSSD finding in the library."
+   }
+  },
+  {
+   "catalog_number": 227,
+   "key": "GENE-CYP19A1",
+   "changed_fields": {
+    "corpus_relevance": "Background-pathway gene: aromatization is the alternative fate of testosterone besides 5-alpha-reduction to DHT, so CYP19A1 activity shapes the androgen/estrogen balance (for example, estradiol was higher in the CSF of men with PFS, PFS-004). No direct PFS/PSSD implication in the library."
+   }
+  },
+  {
+   "catalog_number": 233,
+   "key": "GENE-CYP11A1",
+   "changed_fields": {
+    "corpus_relevance": "Adjacent gene (not PFS-specific): an unpublished clinical hypothesis treats disrupted CYP11A1 as a route to the same adrenal-insufficiency phenotype as 21-hydroxylase deficiency, on the view that anything disrupting adrenal cortisol synthesis can produce a similar picture. The library holds no study of CYP11A1 variants in these syndromes.",
+    "evidence_tier": "theoretical-unpublished",
+    "corpus_refs": []
+   }
+  },
+  {
+   "catalog_number": 252,
+   "item_id": "DISC-003",
+   "changed_fields": {
+    "relevance": "This review details how UGT2B17 clears androgenic steroids, grounding post-drug androgen-signaling and pharmacogenetic hypotheses, including the untested glucuronidation and excretion defect row (MECH-11).",
+    "library_context": "Other published work supports the review's core point: knocking down UGT2B15 and UGT2B17 in prostate cells markedly altered androgen inactivation (MECH-049), and UGT2B17 deletion has been linked to low or undetectable urinary testosterone and to raised prostate cancer risk (MECH-038). Two records complicate its use for the untested idea that a glucuronidation defect underlies PFS (MECH-11): deletion carriers' livers upregulated other routes, sending testosterone toward 5β metabolites cleared via UGT2B7 (MECH-014), and in young men lacking UGT2B17 copies, serum testosterone and estradiol were higher, a blood-level effect measured separately from urinary findings (DISC-026).",
+    "library_context_cites": {
+     "MECH-049": "supports",
+     "MECH-038": "supports",
+     "MECH-11": "context",
+     "MECH-014": "qualifies",
+     "DISC-026": "qualifies"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 253,
+   "item_id": "DISC-004",
+   "changed_fields": {
+    "library_context": "Animal and human records partly support the analogy. In rats, stopping dutasteride abruptly after eight weeks was followed by higher prostate androgen-receptor expression and a marked rebound (CUR-029), and cortical receptor upregulation persisted a month after finasteride (RES-003). Penile-skin cells from men with PFS showed raised receptor expression while two serum markers of receptor activity did not differ (SIDE-009), and foreskin from affected men had more receptor-stained nuclei, though that study did not measure receptor function (LIT-005). The direction also differs from an unpublished clinical hypothesis about the receptor finding: here upregulation brought hypersensitivity, whereas that idea holds that metabolite crowding blocks signaling despite it.",
+    "library_context_cites": {
+     "CUR-029": "supports",
+     "RES-003": "supports",
+     "SIDE-009": "supports",
+     "LIT-005": "qualifies"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 254,
+   "item_id": "DISC-005",
+   "changed_fields": {
+    "library_context": "A review of brain CYP2D supports the central role: CYP2D6 is the only CYP2D form expressed in human brain, converts tyramine to dopamine and carries 21-hydroxylase activity toward progesterone and allopregnanolone (DISC-023). The PSSD link is untested. In an escitalopram study, CYP2D6 variants showed no association with treatment-emergent sexual dysfunction, though CYP2C19 metabolizer status did (MECH-035), and other studies tie SSRI sexual side effects during treatment to HTR2A and ABCB1 variants (MECH-037, MECH-036).",
+    "library_context_cites": {
+     "DISC-023": "supports",
+     "MECH-035": "qualifies",
+     "MECH-037": "context",
+     "MECH-036": "context"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 255,
+   "item_id": "DISC-006",
+   "changed_fields": {
+    "relevance": "Genital anesthesia is a hallmark PFS/PSSD symptom framed here as peripheral nerve damage; tracks a potential repurposed therapy and a patient survey data source."
+   }
+  },
+  {
+   "catalog_number": 258,
+   "item_id": "DISC-009",
+   "changed_fields": {
+    "library_context": "The same withdrawal model has produced lasting changes elsewhere: a month after stopping, rats showed depressive-like behavior, reactive astrocytes in the dentate gyrus and an altered gut microbiota (LIT-049), and the group's 2025 follow-up extended the inflammation to the hypothalamus and blood–brain barrier, where allopregnanolone again rescued markers only partly (DISC-010). In people, a pilot study found lower microbial richness in 21 men with PFS than in 10 controls from an earlier study, with no significant link to clinical features (DISC-008). For context, germ-free mice show that gut microbes shape brain neuroactive-steroid levels (MECH-022). Whether persistent symptoms are driven by neurosteroid deficiency or neurosteroid excess remains unresolved (OQ-001).",
+    "library_context_cites": {
+     "LIT-049": "supports",
+     "DISC-010": "supports",
+     "DISC-008": "supports",
+     "MECH-022": "context",
+     "OQ-001": "context"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 262,
+   "item_id": "DISC-013",
+   "changed_fields": {
+    "library_context": "The two earlier Milan CSF studies support the core finding of lower DHT and progesterone metabolites with higher testosterone (PFS-004, PFS-005), though the 2015 study found CSF pregnenolone higher rather than lower and the 2013 study found estradiol higher. A three-group study with asymptomatic former users, the comparison the authors called for, found normal serum testosterone and DHT in symptomatic men (SIDE-010), a different compartment from CSF. On neuropathy, corneal microscopy suggested peripheral neuropathy in two of three men with post-drug sexual dysfunction (LIT-040), while pudendal evoked potentials were normal in eight of nine PSSD patients (CUR-003).",
+    "library_context_cites": {
+     "PFS-004": "supports",
+     "PFS-005": "supports",
+     "SIDE-010": "qualifies",
+     "LIT-040": "supports",
+     "CUR-003": "qualifies"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 266,
+   "item_id": "DISC-017",
+   "changed_fields": {
+    "library_context": "No study in the library tests fasting, and published data suggest full recovery is uncommon: in a prospective reassessment, 96% of men still had symptoms about 14 months later (PFS-010), and in an online survey of 827 people with post-drug syndromes about 2% per group saw sexual dysfunction resolve fully after stopping (CUR-030). Another long-time forum member attributes his recovery to a gut intervention instead, an uncontrolled single case (DISC-V01).",
+    "library_context_cites": {
+     "PFS-010": "qualifies",
+     "CUR-030": "qualifies",
+     "DISC-V01": "context"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 267,
+   "item_id": "DISC-018",
+   "changed_fields": {
+    "relevance": "Mechanistic pharmacology context: indomethacin has off-target receptor activity beyond COX inhibition, relevant to PSSD/PFS discussions where indomethacin appears (for example, an unpublished clinical hypothesis about lowering neurosteroid load, IVN-002; the drug also inhibits AKR1C3, CUR-164). Cautions against assuming simple COX-mediated mechanisms.",
+    "library_context": "The library's indomethacin intervention entry (IVN-002) traces to an unpublished clinical hypothesis about lowering neurosteroid load, and this receptor finding means the drug's effects need not all run through COX. Indomethacin also inhibits AKR1C3: in prostate cancer cells engineered to overexpress that enzyme, it cut finasteride-driven testosterone formation back to the level in unaltered cells (CUR-164). Other records on the drug report raised plasma homovanillic acid after one dose (DISC-019), a 1989 case of indomethacin-associated sexual dysfunction (DISC-022), and NSAID use among the predictors of persistent erectile dysfunction after 5α-reductase inhibitors (LIT-002).",
+    "library_context_cites": {
+     "IVN-002": "context",
+     "CUR-164": "context",
+     "DISC-019": "context",
+     "DISC-022": "context",
+     "LIT-002": "context"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 268,
+   "item_id": "DISC-019",
+   "changed_fields": {
+    "library_context": "This is the library's only human study of indomethacin and dopamine. It bears on dopamine accounts of PSSD, in which paroxetine lowered nucleus accumbens dopamine in rats for a month after stopping (DISC-015) and suppressed dopamine is among proposed mechanisms of antidepressant sexual dysfunction (CUR-020), though no record tests indomethacin in people with PSSD or PFS. Qualifying a prostaglandin-only reading, indomethacin also activates the CRTH2 receptor, which other NSAIDs did not (DISC-018), and a 1989 case report links it to sexual dysfunction (DISC-022).",
+    "library_context_cites": {
+     "DISC-015": "context",
+     "CUR-020": "context",
+     "DISC-018": "qualifies",
+     "DISC-022": "context"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 269,
+   "item_id": "DISC-020",
+   "changed_fields": {
+    "library_context": "Other rat work supports the premise: acute stress raises brain THDOC and allopregnanolone (MECH-002), and under immobilization stress finasteride measurably depleted multiple brain neurosteroids (LIT-052). A review argues that THDOC is a genuine stress signal whose dysregulation may contribute to epilepsy, PTSD and depression (MECH-001). The finding is acute and on-drug. Whether persistent symptoms reflect too little neurosteroid or too much remains unresolved (OQ-001), and the Milan spinal-fluid study of PFS patients did not report THDOC among its eleven steroids (DISC-013).",
+    "library_context_cites": {
+     "MECH-002": "supports",
+     "LIT-052": "supports",
+     "MECH-001": "supports",
+     "OQ-001": "context",
+     "DISC-013": "context"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 271,
+   "item_id": "DISC-022",
+   "changed_fields": {
+    "library_context": "Nothing in the record shows the dysfunction outlasted the drug, the defining feature in the consensus criteria for post-drug sexual dysfunction (CROSS-002), so it reads as an on-treatment side effect. Indomethacin is an NSAID, and NSAID use as a class was among the predictors of persistent erectile dysfunction after 5α-reductase inhibitors, a finding that does not isolate this drug (LIT-002).",
+    "library_context_cites": {
+     "CROSS-002": "qualifies",
+     "LIT-002": "context"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 272,
+   "item_id": "DISC-023",
+   "changed_fields": {
+    "library_context": "A transgenic mouse study supports a brain role: human CYP2D6 expressed in brain altered serotonin levels and anxiety-related behavior (DISC-005). No record tests CYP2D in people with PFS or PSSD. An unpublished clinical hypothesis holds that slow CYP2D6 variants raise PSSD risk by amplifying SSRI exposure. Counter-evidence qualifies the exposure route: in 178 adults on escitalopram, some with aripiprazole added, CYP2D6 variants showed no significant association with treatment-emergent sexual dysfunction (MECH-035), and in a PSSD survey dose did not predict severity (PSSD-006).",
+    "library_context_cites": {
+     "DISC-005": "supports",
+     "MECH-035": "contradicts",
+     "PSSD-006": "qualifies"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 273,
+   "item_id": "DISC-024",
+   "changed_fields": {
+    "library_context": "As the paper is retracted, its induction finding carries no weight, and no other record in the library tests whether corticosteroids alter CYP2D6. The CYP2D6 records beside it do not depend on it: in transgenic mice, human CYP2D6 in the brain altered serotonin levels and anxiety-related behavior (DISC-005), and a review reports that CYP2D6 converts tyramine to dopamine and, in the brain, acts on progesterone and allopregnanolone (DISC-023), both context. Qualifying its relevance to antidepressant side effects, CYP2D6 variants showed no significant association with treatment-emergent sexual dysfunction in 178 adults on escitalopram (MECH-035).",
+    "library_context_cites": {
+     "DISC-005": "context",
+     "DISC-023": "context",
+     "MECH-035": "qualifies"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 275,
+   "item_id": "DISC-026",
+   "changed_fields": {
+    "relevance": "Directly on point for the library: this paper found UGT2B17 copy-number variation associated with systemic testosterone and estradiol levels, a steroid-hormone clearance route that an unpublished clinical hypothesis implicates in PFS (MECH-11). Here men lacking UGT2B17 copies had higher serum testosterone, whereas men with persistent post-finasteride symptoms in one study had normal levels (SIDE-010).",
+    "library_context": "Other studies support a link between UGT2B17 copy number and androgen handling: the deletion has been associated with low or undetectable urinary testosterone and with prostate cancer risk (MECH-038), and knocking down UGT2B15 and UGT2B17 in an androgen-dependent cell line markedly altered androgen inactivation (MECH-049). Livers of deletion carriers upregulated alternative routes to inactive 5β metabolites (MECH-014), which qualifies how far one deletion shifts the balance. In PFS, glucuronidation defects are listed only as a suggested mechanism (MECH-11), and men with persistent post-finasteride symptoms in one study had normal serum testosterone (SIDE-010), not the higher levels found here. No published study in the library has examined UGT2B17 in people with post-drug syndromes.",
+    "library_context_cites": {
+     "MECH-038": "supports",
+     "MECH-049": "supports",
+     "MECH-014": "qualifies",
+     "MECH-11": "context",
+     "SIDE-010": "qualifies"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 277,
+   "item_id": "DISC-V01",
+   "changed_fields": {
+    "library_context": "The library's measured gut data in PFS do not directly test his account: a pilot study of 21 patients found lower richness on two diversity measures, but the genera it names (Faecalibacterium, Ruminococcaceae, Alloprevotella, Odoribacter) are not those he describes, and it found no significant link between bacteria and clinical characteristics (DISC-008). In rats, finasteride altered gut microbiota alongside depressive-like behavior a month after withdrawal (LIT-049), supporting a gut component. Another forum recovery story credits fasting instead (DISC-017), and a US adverse-event analysis offers the nocebo reading he argues against (CUR-015).",
+    "library_context_cites": {
+     "DISC-008": "qualifies",
+     "LIT-049": "supports",
+     "DISC-017": "context",
+     "CUR-015": "contradicts"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 278,
+   "item_id": "DISC-V02",
+   "changed_fields": {
+    "relevance": "Mainstream documentary on prolonged androgen deprivation producing sexual and psychological effects during treatment, the clinical real-world parallel to temporary androgen deprivation proposed as a probe in an unpublished clinical hypothesis (OQ-005). The informed-consent/recognition-gap theme mirrors the PFS/PSSD clinician-dismissal literature (PSSD-008). Useful comparator: androgen-signaling loss with known cause and no expectation of nocebo.",
+    "library_context": "Published work on androgen deprivation supports the mood and cognitive side of these accounts: a review links it to reduced white-matter integrity and impaired hypothalamic function (MECH-027), an exploratory imaging study found smaller frontal gray-matter volumes (MECH-028), and a claims cohort tied GnRH-agonist monotherapy to higher neurodegenerative risk (MECH-026). None of these tests whether effects outlast treatment; after nine months of adjuvant deprivation, most men's testosterone was normal within a year of stopping (MECH-029), which qualifies any comparison with symptoms persisting after a drug. The consent gap echoes PSSD patients' accounts of being dismissed (PSSD-008).",
+    "library_context_cites": {
+     "MECH-027": "supports",
+     "MECH-028": "supports",
+     "MECH-026": "supports",
+     "MECH-029": "qualifies",
+     "PSSD-008": "context"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 363,
+   "item_id": "LIT-043",
+   "changed_fields": {
+    "library_context": "The case series it relies on is in the library: 54 of 300 enduring cases followed isotretinoin, with genital anesthesia, weak orgasm, low libido and impotence across all three drug groups (CROSS-001), and later consensus criteria include post-retinoid sexual dysfunction (CROSS-002); both support its argument. Two reviews contradict its confidence, finding the evidence conflicting and of low quality (LIT-037) or very weak, with more than half of human studies reporting beneficial or neutral effects (LIT-038). A Danish study qualifies the proposed anti-androgenic mechanism: isotretinoin use went with lower FSH and higher estradiol, exposed testis tissue secreted more testosterone, and RAR-alpha signaling was inhibited (LIT-041).",
+    "library_context_cites": {
+     "CROSS-001": "supports",
+     "CROSS-002": "supports",
+     "LIT-037": "contradicts",
+     "LIT-038": "contradicts",
+     "LIT-041": "qualifies"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 374,
+   "item_id": "LIT-054",
+   "changed_fields": {
+    "library_context": "Later work supports the link it draws: finasteride depleted brain neurosteroids in rats (LIT-052), and its depression-like effects in a rat prostate model went with lower serum allopregnanolone (CUR-023). A 2026 review refines the enzyme step, assigning baseline allopregnanolone synthesis to 5α-reductase type 1 and its stress-driven rise in the male prefrontal cortex to type 2 (CUR-009). In patients, a Milan CSF study found lower progesterone and dihydroprogesterone after finasteride, though without pre-treatment measurements (DISC-013). An unpublished clinical hypothesis of neurosteroid excess disputes a general depletion (MECH-02), and a meta-analysis found no significant association between these drugs and neuropsychiatric events (PFS-012).",
+    "library_context_cites": {
+     "LIT-052": "supports",
+     "CUR-023": "supports",
+     "CUR-009": "qualifies",
+     "DISC-013": "supports",
+     "MECH-02": "qualifies",
+     "PFS-012": "qualifies"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 375,
+   "item_id": "LIT-055",
+   "changed_fields": {
+    "library_context": "Rat experiments support the receptor-level account: repeated allopregnanolone produced tolerance to its memory-impairing effect, with lower GABA-A α4-subunit mRNA in the thalamus, though the tolerance lasted about a day (MECH-004, MECH-005), and in pubertal female mice upregulated α4β2δ receptors made allopregnanolone increase anxiety (MECH-003). These concern raised, not depleted, neurosteroid exposure. For finasteride, rats showed reduced cortical GABA-A α4 and β3 mRNA a month after withdrawal (RES-003), the nearest evidence of lasting receptor change. An unpublished clinical hypothesis, set out in the neurosteroid-excess row of the mechanism matrix, proposes that too much GABA-A-active steroid remodels brain networks in one symptom subtype (MECH-02).",
+    "library_context_cites": {
+     "MECH-004": "supports",
+     "MECH-005": "supports",
+     "MECH-003": "supports",
+     "RES-003": "supports",
+     "MECH-02": "context"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 406,
+   "item_id": "EPI-009",
+   "changed_fields": {
+    "relevance": "Directly connects the epigenetic mechanism to PFS (dopaminergic pathways, relevant to persisting anhedonia and motivation symptoms). Bridges the epigenetics axis to the neuropsychiatric symptom cluster."
+   }
+  },
+  {
+   "catalog_number": 409,
+   "item_id": "EPI-012",
+   "changed_fields": {
+    "library_context": "No record in the library measures histone marks in people with PFS or PSSD, so the link rests on adjacent work. In support, a review argues that neurosteroids take part in the epigenetic control of memory, which runs through DNA methylation and histone modification (LIT-059), and, for context, histone demethylation by LSD1 directly controls androgen-receptor-dependent transcription (MECH-044). Traish proposes histone modification among the lasting changes finasteride triggers (PFS-001, context). That epigenetic marks may fail to clear after stopping is also an unpublished clinical hypothesis, and the matching open question still finds human proof of lasting change incomplete (OQ-003). A 2026 clinical framework qualifies all this, finding no settled PSSD mechanism (CUR-012).",
+    "library_context_cites": {
+     "LIT-059": "supports",
+     "MECH-044": "context",
+     "PFS-001": "context",
+     "OQ-003": "context",
+     "CUR-012": "qualifies"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 411,
+   "item_id": "EPI-014",
+   "changed_fields": {
+    "library_context": "No other record tests trazodone, so the claim stands alone. It builds on the drug-induced epigenetics model of PFS, which remains a proposal (PFS-002, context), and the only epigenetic measurement in men with PFS could not show whether the methylation it found predated finasteride (DISC-025), which qualifies any account of reversal. A 2025 urology case study described the post-drug syndrome as having no effective treatment (LIT-040, qualifies).",
+    "library_context_cites": {
+     "PFS-002": "context",
+     "DISC-025": "qualifies",
+     "LIT-040": "qualifies"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 421,
+   "item_id": "SIDE-009",
+   "changed_fields": {
+    "library_context": "Smaller studies support it: foreskin from eight men with persistent symptoms had more androgen-receptor-stained nuclei than unexposed controls, though receptor function was not measured (LIT-005), and rats kept cortical androgen-receptor upregulation a month after stopping finasteride (RES-003). The normal-blood-levels point is echoed in 24 affected men whose average testosterone and DHT were normal, leading the author to conclude serum androgens alone do not fully explain the symptoms (SIDE-008). Against this, a randomized trial's 20-year follow-up found no excess of proposed PFS conditions, though in older men on the prostate dose (CUR-010). The mechanism matrix rates androgen-receptor change as supported in PFS, resting mainly on this study, and notes that theoretical agreement is not independent evidence (MECH-03).",
+    "library_context_cites": {
+     "LIT-005": "supports",
+     "RES-003": "supports",
+     "SIDE-008": "supports",
+     "CUR-010": "contradicts",
+     "MECH-03": "context"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 424,
+   "item_id": "MECH-001",
+   "changed_fields": {
+    "justification": "This review sets out that THDOC reaches physiologically active levels during stress and modulates the HPA circuits implicated in post-drug depressive phenotypes. It also documents that 5α-reductase inhibition blocks the DOC-to-THDOC conversion, an enzymatic step at issue in the question of neurosteroid depletion versus excess.",
+    "library_context": "Other records support its premises and link them to the post-drug syndromes, as context rather than evidence about patients. Swim stress raised GABA-A-active steroids, THDOC among them, in rat brain (MECH-002), and finasteride reversed the stress-induced rise in seizure threshold by blocking THDOC synthesis (DISC-020), so 5α-reductase inhibitors reach this pathway. On antidepressants, SSRIs made a human enzyme that forms allopregnanolone more efficient in a test tube (CUR-032), but paroxetine left neurosteroid-synthesis genes reduced in female rats a month after withdrawal (DISC-016), which qualifies a simple normalizing effect. No study in the library has measured THDOC in post-drug patients, and its place in a proposed neurosteroid excess remains an unpublished clinical hypothesis (MECH-02).",
+    "library_context_cites": {
+     "MECH-002": "supports",
+     "DISC-020": "supports",
+     "CUR-032": "supports",
+     "DISC-016": "qualifies",
+     "MECH-02": "context"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 425,
+   "item_id": "MECH-002",
+   "changed_fields": {
+    "justification": "This study provides the empirical basis for the link between stress and THDOC. Later work (Reddy 2003; Cadeddu 2025) builds on it, and it describes the normal physiology against which the neurosteroid-excess hypothesis (MECH-02) is measured."
+   }
+  },
+  {
+   "catalog_number": 426,
+   "item_id": "MECH-003",
+   "changed_fields": {
+    "justification": "A neurosteroid-excess account (MECH-02), as opposed to a deficiency account, needs a mechanism by which more GABAergic neurosteroid produces worse outcomes. This paper describes one: a sign-flip at α4β2δ receptors driven by subunit composition, which shows how elevated allopregnanolone/THDOC could be anxiogenic rather than calming, in line with anxiety phenotypes in PFS/PSSD. It also implicates receptor plasticity as a candidate mechanism for persistence after drug withdrawal.",
+    "library_context": "Much of the library treats allopregnanolone as a calming GABA-A modulator whose depletion under 5α-reductase inhibition is linked to anxiety and depression (PFS-011), and allopregnanolone-based treatment has reached postpartum depression (LIT-056); this mouse study qualifies that reading by showing the direction of effect depends on receptor make-up. That is context for rat work in which finasteride altered GABA-A subunits, with cortical α4 and β3 mRNA reduced a month after withdrawal (RES-003), and a review supports the wider point that subunit changes alter neurosteroid sensitivity (LIT-055). An unpublished, untested hypothesis that an excess of GABA-active steroids underlies one PFS/PSSD subtype (MECH-02) also departs from the deficit reading; none of this is evidence about patients.",
+    "library_context_cites": {
+     "PFS-011": "context",
+     "LIT-056": "context",
+     "RES-003": "context",
+     "LIT-055": "supports",
+     "MECH-02": "context"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 427,
+   "item_id": "MECH-004",
+   "changed_fields": {
+    "library_context": "A companion study from the same authors supports the receptor finding, reporting α4 subunit protein and mRNA falling in thalamic relay nuclei as tolerance developed (MECH-005), and a review describes such subunit adaptation as the GABA-A receptor's general response to changing allopregnanolone exposure (LIT-055). For the post-drug syndromes it is context only: an unpublished hypothesis proposes that in one subtype an excess of GABA-active neurosteroids remodels neural networks (MECH-02), and finasteride also altered rat GABA-A subunits, with cortical α4 and β3 mRNA reduced a month after withdrawal (RES-003). Tolerance lasting about a day is far from sexual symptoms persisting a mean of 40 months after stopping in one series (PFS-009).",
+    "library_context_cites": {
+     "MECH-005": "supports",
+     "LIT-055": "supports",
+     "MECH-02": "context",
+     "RES-003": "context",
+     "PFS-009": "qualifies"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 428,
+   "item_id": "MECH-005",
+   "changed_fields": {
+    "justification": "This paper describes the molecular basis of neurosteroid tolerance (downregulated α4 subunits), a kind of receptor remodeling relevant to the neurosteroid-excess hypothesis (MECH-02). If chronic excess remodels GABA-A composition, then removing the drug might not at once restore the original circuit, a possible persistence mechanism, though the tolerance in the companion study lasted about a day (MECH-004). It is a preclinical example relevant to \"the system does not reset.\"",
+    "library_context": "The behavioral companion study qualifies its persistence reading: the tolerance it measured lasted about a day after induction (MECH-004), so neither paper shows a receptor change that sustains itself long after exposure ends. A review supports the general point that GABA-A receptors adapt their subunits to changing allopregnanolone exposure (LIT-055), and α4-containing receptors matter because at puberty they turned allopregnanolone anxiogenic in mice (MECH-003). The nearest post-drug finding is a rat study in which cortical α4 and β3 mRNA were reduced a month after finasteride was stopped (RES-003). An unpublished, untested hypothesis proposes that in one subtype of these syndromes an excess of GABA-active steroids remodels neural networks (MECH-02).",
+    "library_context_cites": {
+     "MECH-004": "qualifies",
+     "LIT-055": "supports",
+     "MECH-003": "context",
+     "RES-003": "context",
+     "MECH-02": "context"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 429,
+   "item_id": "MECH-006",
+   "changed_fields": {
+    "library_context": "In the library this is background to the excess-neurosteroid strand rather than to PFS or PSSD directly. An unpublished hypothesis proposes that in an anhedonic subtype an excess, not a deficit, of GABA-A-positive neurosteroids remodels neural networks (MECH-02), a model to which receptor-level opposition of neurosteroids is mechanistically relevant; no record tests UC1011 or its successors in post-drug syndromes. The same authors' later studies examined how rats become tolerant to allopregnanolone's impairment of spatial memory (MECH-004, MECH-005). The opposite approach, allopregnanolone-based treatment, reached postpartum depression (LIT-056), and isoallopregnanolone itself occurs naturally, its brain levels shifting in germ-free mice (MECH-022).",
+    "library_context_cites": {
+     "MECH-02": "context",
+     "MECH-004": "context",
+     "MECH-005": "context",
+     "LIT-056": "context",
+     "MECH-022": "context"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 430,
+   "item_id": "MECH-007",
+   "changed_fields": {
+    "justification": "The Melcangi group's CSF findings turn on where neurosteroids are made. This study shows the brain has the enzymes to synthesize allopregnanolone and THDOC locally via 5α-reductase type I, independent of gonads or adrenals, which means finasteride's CNS effects cannot be dismissed as secondary to peripheral DHT loss and bears on an unpublished clinical hypothesis that neurosteroid disruption could survive castration. Its type I anatomical map is background for the isoenzyme division of labor shown in MECH-008."
+   }
+  },
+  {
+   "catalog_number": 432,
+   "item_id": "MECH-009",
+   "changed_fields": {
+    "justification": "Post-drug syndromes present with prominent depressive and anhedonic features, and this review presents a framework linking those symptoms to GABAergic and neurosteroid dysfunction rather than monoamine deficiency. It supports looking for a causal pathway in GABA-A plasticity and neurosteroid tone rather than in serotonin. The neurosteroid-excess hypothesis (MECH-02) also places the disturbance in GABAergic signaling, although this review argues for a deficit."
+   }
+  },
+  {
+   "catalog_number": 433,
+   "item_id": "MECH-010",
+   "changed_fields": {
+    "justification": "This is a human-focused counterpart to the rodent THDOC literature: it documents that allopregnanolone/allo-THDOC normally brake the HPA axis and that chronic stress degrades this brake, a feedback loop relevant to hypotheses about persistent neurosteroid disturbance. Human regulatory physiology is useful alongside rodent studies, since the picture of these conditions is built partly on patient-reported phenotypes. It ties neurosteroid dysregulation to the mood-disorder outcomes the library tracks.",
+    "library_context": "Other records support its central claim: stress-induced THDOC helps restrain stress-hormone activity (MECH-001), and two days of finasteride exaggerated the hormonal stress response in male rats, an effect that needed 5α-reduction of testosterone in the brain (MECH-025). Its survey of human measurement is background for the Milan studies of men after finasteride, where plasma and CSF disagreed, DHT being lower in CSF but unchanged in plasma (PFS-005), and where there were no before-treatment measurements or finasteride-exposed controls (DISC-013). Any steroid level reflects clearance as well as synthesis, another limit on reading single measurements.",
+    "library_context_cites": {
+     "MECH-001": "supports",
+     "MECH-025": "supports",
+     "PFS-005": "context",
+     "DISC-013": "context"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 434,
+   "item_id": "MECH-011",
+   "changed_fields": {
+    "justification": "Community members inject DHB, and an unpublished clinical hypothesis holds that it stacks as glucuronidated metabolites when the function of UGT2B-family genes such as UGT2B17 is defective. This paper is the library's only controlled pharmacology of the parent compound (potency, tissue effects, hepatic activity, AR agonism without metabolic activation). It also establishes DHB as a powerful non-aromatizing androgen, relevant to androgen-trapping hypotheses.",
+    "library_context": "Nothing in the library studies this compound in post-drug syndromes, so it bears on them only through the androgen-load thread. The clearance side of that thread is published: UGT2B15 and UGT2B17 conjugate dihydrotestosterone, 3α-diol and androsterone to terminate local androgen action (MECH-049), and those glucuronides leave liver, intestine and kidney mainly through MRP2 and MRP3 (MECH-013). Neither of those clearance records tests this compound.",
+    "library_context_cites": {
+     "MECH-049": "context",
+     "MECH-013": "context"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 435,
+   "item_id": "MECH-012",
+   "changed_fields": {
+    "abstract_or_summary": "A human metabolism study of boldenone: using GC/MS, the authors identified the urinary metabolites of boldenone administration, quantified excretion rates, and characterized the 5α- and 5β-reduced metabolites, the pathways through which dihydroboldenone arises and is cleared as conjugates. It establishes that boldenone-series steroids undergo extensive reductive metabolism with urinary excretion as conjugated metabolites. In the library's reading, this documents the relevant metabolic plumbing: DHB is cleared not as parent drug but as reduced, conjugated metabolites, the pool that the glucuronidation and excretion defect hypothesis (MECH-11) concerns.",
+    "justification": "Hypotheses about glucuronidation and excretion defects (MECH-11) concern metabolite clearance: a pileup of metabolites is plausible only if reductive metabolism plus conjugation is the clearance route, and this study shows that reductive metabolism plus conjugation is the clearance route for the boldenone series in humans. It identifies which reduced metabolites form and how they are excreted, giving the library a concrete metabolic map against which claims about deletion of UGT2B-family genes such as UGT2B17 can be evaluated. It is the metabolic companion to Friedel 2006's pharmacology.",
+    "library_context": "The library's interest here is the urinary end of androgen clearance rather than the drug. In women, androsterone glucuronide and 3α-diol glucuronide, the obligatory end-products of androgen elimination, showed no correlation with serum testosterone (MECH-050), and those glucuronides are moved out of liver, intestine and kidney mainly by MRP2 and MRP3 (MECH-013): context for reading conjugated metabolites rather than parent steroid. Urinary metabolomics after a year of finasteride found shifts across steroid biosynthesis beyond DHT suppression (LIT-016). A mismatch between normal serum testosterone and very low urinary testosterone figures in an unpublished clinical hypothesis; this study does not test it.",
+    "library_context_cites": {
+     "MECH-050": "context",
+     "MECH-013": "context",
+     "LIT-016": "context"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 436,
+   "item_id": "MECH-013",
+   "changed_fields": {
+    "justification": "The glucuronidation and excretion defect hypothesis (MECH-11) hinges on how much androgen is actually eliminated versus trapped or recycled, yet clearance is usually discussed only at the UGT-conjugation step. This study addresses the next step, the transporters that move androgen glucuronides into bile, which is the direct precondition for gut deconjugation and reabsorption. It links glucuronidation to enterohepatic androgen recycling.",
+    "library_context": "The gut half of this loop is documented elsewhere in the library. Purified bacterial beta-glucuronidases and human fecal extracts deconjugated testosterone glucuronide back to active testosterone, readily but variably (MECH-014), and a review of microbial testosterone metabolism argues only liver and intestine meaningfully contribute to reabsorption (MECH-015); the conjugates themselves are made by UGT2B15 and UGT2B17, which terminate local androgen action (MECH-049). For post-drug syndromes this is context, not evidence about patients: no study here measures these transporters in affected people, though variants in transporter genes such as ABCC2 to ABCC4 and SLCO have been raised as clearance defects in an unpublished clinical hypothesis.",
+    "library_context_cites": {
+     "MECH-014": "supports",
+     "MECH-015": "supports",
+     "MECH-049": "context"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 437,
+   "item_id": "MECH-014",
+   "changed_fields": {
+    "justification": "This study bears on the glucuronidation and excretion defect hypothesis (MECH-11) and on whether genes such as UGT2B17 act as a risk modifier: it asks what the body does differently when UGT2B17 is absent and finds a metabolic rerouting strategy rather than collapse. The same study then shows the gut microbiome can undo that clearance by regenerating testosterone from its glucuronide. It therefore bears on both the genetic side and the gut-deconjugation side of that question.",
+    "library_context": "The deletion's consequences appear in the library with opposite signs: one case-control study ties it to low or undetectable urinary testosterone and to raised prostate cancer risk (MECH-038), while a copy-number study found men lacking UGT2B17 copies had significantly higher serum testosterone and estradiol (DISC-026). UGT2B15 and UGT2B17 are major determinants of androgen inactivation (MECH-049), and the parallel reactivation of estrogen conjugates by gut bacteria is established at enzyme level (MECH-016). An unpublished clinical hypothesis treats defective UGT2B17 as a contributor to PFS; the compensatory routes found here qualify any reading that its loss leaves testosterone no other exit.",
+    "library_context_cites": {
+     "MECH-038": "qualifies",
+     "DISC-026": "qualifies",
+     "MECH-049": "supports",
+     "MECH-016": "supports"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 438,
+   "item_id": "MECH-015",
+   "changed_fields": {
+    "justification": "The library has the estrobolome concept for estrogens; this 2026 review is the androgen-side counterpart and therefore the more relevant term for PFS, which centers on androgen signaling. It gives a single citable source for \"gut microbes recycle testosterone,\" a step that a metabolite pileup account within the glucuronidation and excretion defect hypothesis (MECH-11) would implicitly require."
+   }
+  },
+  {
+   "catalog_number": 439,
+   "item_id": "MECH-016",
+   "changed_fields": {
+    "justification": "This is the primary-data paper behind the estrobolome claim that the library's reviews cite. It is a concrete experimental demonstration, at the enzyme level and for estrogen glucuronides, that gut bacterial enzymes can undo hormone clearance. It provides the enzyme-level mechanism behind the library's enterohepatic-recycling claims."
+   }
+  },
+  {
+   "catalog_number": 441,
+   "item_id": "MECH-018",
+   "changed_fields": {
+    "justification": "Calcium-D-glucarate is a treatment candidate in an unpublished clinical hypothesis about beta-glucuronidase: block the enzyme, and glucuronidated steroids get excreted instead of deconjugated and reabsorbed. This review gives a peer-reviewed summary of that mechanism, including the animal evidence that glucarate administration lowers circulating estradiol and androgen-derived steroid precursors. Recorded here strictly as a mechanistic research record, not a recommendation.",
+    "library_context": "The enzyme the active metabolite inhibits is characterized elsewhere in the library: human gut bacterial glucuronidases cleave estrogen conjugates back to free estrone and estradiol (MECH-016), and the same reaction returns testosterone glucuronide to active testosterone in fecal extracts (MECH-014), with biliary efflux through MRP2 and MRP3 delivering the conjugates to the gut (MECH-013). That pathway also carries androsterone, itself a positive allosteric modulator of GABA-A receptors (MECH-048), which is why the library tracks it. Beyond the animal work reviewed here the library holds no test of the idea in these syndromes, and an unpublished clinical hypothesis that stopping the inhibitor is followed by rebound is likewise untested.",
+    "library_context_cites": {
+     "MECH-016": "supports",
+     "MECH-014": "supports",
+     "MECH-013": "context",
+     "MECH-048": "context"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 442,
+   "item_id": "MECH-019",
+   "changed_fields": {
+    "justification": "The glucuronidation and excretion defect hypothesis (MECH-11) centers on UGT enzymes, but sulfation (SULT2A1) is the parallel clearance route for androgens, and it too varies by gene copy number. This human in-vivo study is a counterpart of the UGT2B17-deletion logic in the library: clearance genotype predicts how fast steroid metabolites leave the body. It matters because a complete causal-pathway map must include both conjugation systems, and it surfaces another genetically variable clearance node.",
+    "library_context": "Within the library this is the sulfation counterpart to the glucuronidation records. A genome-wide meta-analysis found eight common variants associated with serum DHEAS, SULT2A1 among the loci implicated (MECH-040), supporting the idea that variation in these genes shapes sulfated steroid levels; the parallel in the other route is UGT2B17 deletion, linked to low or undetectable urinary testosterone (MECH-038), with alternative dehydrogenase pathways upregulated in deletion carriers (MECH-014). An unpublished clinical hypothesis holds that weak SULT2A1 variants could amplify a glucuronidation defect, and asks whether sulfation takes over when glucuronidation fails; neither is tested here. Healthy volunteers given testosterone, not patients.",
+    "library_context_cites": {
+     "MECH-040": "supports",
+     "MECH-038": "context",
+     "MECH-014": "context"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 444,
+   "item_id": "MECH-021",
+   "changed_fields": {
+    "justification": "The library's transit-time review (SIDE-005) concerns the gut microbiota; this 1997 human intervention tests the link between transit time and steroid exposure directly, making it experimental rather than theoretical. It shows that a mundane gut parameter (transit speed) measurably changes circulating steroid levels, exactly the kind of individually variable exposure factor the causal-pathway search needs."
+   }
+  },
+  {
+   "catalog_number": 446,
+   "item_id": "MECH-025",
+   "changed_fields": {
+    "justification": "This paper offers a direct mechanistic bridge between finasteride and HPA-axis dysregulation: central 5α-reductase blockade is sufficient to disinhibit the stress axis in a mammalian brain. It provides a published mechanism for how 5AR inhibition can leave a lasting neuroendocrine scar, the kind of axis-level injury consistent with Melcangi-group reports of persistent neurosteroid disruption after drug withdrawal and with an unpublished clinical hypothesis of HPA-axis shutdown. It also explains why restoring circulating testosterone alone might not normalize a stress axis whose central DHT-dependent brake has been altered."
+   }
+  },
+  {
+   "catalog_number": 447,
+   "item_id": "MECH-026",
+   "changed_fields": {
+    "justification": "This published cohort analysis argues that GnRH analogs act directly in the brain via GnRH/LH receptor signaling, with neurological consequences beyond testosterone suppression. It is a peer-reviewed analog to an unpublished clinical hypothesis that manipulating the HPG axis is itself a neurological intervention. If the argument holds, restoring androgenic signaling may not rescue symptoms where disrupted GnRH/LH signaling is a separate pathogenic axis. It bears on the open question of whether temporary androgen deprivation is a legitimate probe or too risky (OQ-005).",
+    "library_context": "This belongs to the library's androgen-deprivation strand, background rather than evidence about post-drug patients. Other records there describe reduced frontal and prefrontal gray matter with slower response times (MECH-028), reduced white-matter integrity and more than 30 genes shared with Alzheimer's patients (MECH-027), and sex-steroid receptors dense in memory-relevant regions such as hippocampus and cortex (MECH-030). Restarting the axis is slow: only about a third of men had normal testosterone three months after nine months of deprivation (MECH-029). It also bears on temporary castration trials, proposed in an unpublished clinical hypothesis, because its authors argue that disrupting GnRH signaling itself may affect the brain, although the cohort studied cancer treatment with GnRH agonists, not short trials.",
+    "library_context_cites": {
+     "MECH-028": "supports",
+     "MECH-027": "supports",
+     "MECH-030": "context",
+     "MECH-029": "context"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 450,
+   "item_id": "MECH-029",
+   "changed_fields": {
+    "justification": "This is a quantitative record of HPG-axis restart kinetics after medical castration: even with only 9 months of ADT, a meaningful fraction of men took a full year to normalize testosterone. It sets the recovery timeline against which post-drug-syndrome persistence can be judged: symptoms that outlast this restart window point to something beyond simple testosterone recovery, which is the logic of an unpublished clinical hypothesis that persistent central symptoms survive restored peripheral androgen signaling. It also documents baseline testosterone as a recovery predictor, relevant to any treatment-candidate protocol that involves HPG-axis restart.",
+    "library_context": "This is the library's only published account of how long testosterone takes to recover after medical castration, giving context for temporary castration trials proposed in an unpublished clinical hypothesis; the course studied here lasted nine months, so shorter courses may not follow the same timeline. In rats, prostate recovery after dutasteride depended on treatment length and how the drug was stopped (CUR-029), and with testosterone therapy androgen-receptor CAG length conditioned how far sexual function recovered (LIT-060). Men with persistent symptoms after finasteride have had normal testosterone (SIDE-010).",
+    "library_context_cites": {
+     "CUR-029": "context",
+     "LIT-060": "context",
+     "SIDE-010": "context"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 452,
+   "item_id": "MECH-031",
+   "changed_fields": {
+    "library_context": "No record in the library examines glymphatic flow in post-drug syndromes, so this paper is background. Because it shows cerebrospinal fluid exchanging with the brain's interstitial fluid, it bears on the library's CSF evidence: the Milan group's steroid measurements after finasteride include CSF (PFS-005, DISC-013). Its dependence on astrocytes touches the rat finasteride-withdrawal studies, which found more reactive astrocytes in the dentate gyrus (LIT-049) and hypothalamic neuroinflammation with blood-brain-barrier changes (DISC-010).",
+    "library_context_cites": {
+     "PFS-005": "context",
+     "DISC-013": "context",
+     "LIT-049": "context",
+     "DISC-010": "context"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 454,
+   "item_id": "MECH-033",
+   "changed_fields": {
+    "justification": "This paper describes a persistence mechanism: a self-sustaining neuroinflammation-glymphatic loop that can keep running after the triggering drug is long gone, producing the chronic central symptoms (brain fog, anhedonia) that outlast hormonal recovery. It dovetails with an unpublished clinical hypothesis that persistent central symptoms require a central explanation beyond circulating hormone levels, and with the Melcangi-group theme of chronic neuroinflammation as a PFS/PSSD feature. The emphasis on AQP4 polarization as reversible also leaves a therapeutic door open (research-only) for clearance-restoring interventions.",
+    "library_context": "The library's animal work on finasteride withdrawal reaches the inflammatory side of this cycle without measuring glymphatic flow. A month after stopping, rats showed hypothalamic neuroinflammation and blood-brain-barrier changes that allopregnanolone partly reversed (DISC-010), and more reactive astrocytes in the dentate gyrus alongside depressive-like behavior (LIT-049). A review supports a neurosteroid role in such loops, arguing that locally made neurosteroids decide whether glial inflammation resolves or becomes self-perpetuating, and that restoring their synthesis dampens chronic neuroinflammation in several models (LIT-063).",
+    "library_context_cites": {
+     "DISC-010": "context",
+     "LIT-049": "context",
+     "LIT-063": "supports"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 456,
+   "item_id": "MECH-035",
+   "changed_fields": {
+    "library_context": "This study concerns sexual dysfunction during treatment, not after stopping, so it bears on post-drug syndromes only as context for genetic susceptibility, which a review lists among presumed PSSD risk factors (PSSD-002). Its null ABCB1 result sits against a larger Dutch study in which two ABCB1 variants predicted SSRI side effects, sexual ones included (MECH-036), and a smaller study implicated a serotonin 2A receptor variant instead (MECH-037). Its null CYP2D6 result bears on, without testing, an unpublished clinical hypothesis that slow CYP2D6 metabolizers face amplified SSRI exposure as one PSSD risk factor. In a PSSD survey, dose did not predict severity, which the library reads as pointing to individual susceptibility rather than exposure (PSSD-006).",
+    "library_context_cites": {
+     "PSSD-002": "context",
+     "MECH-036": "contradicts",
+     "MECH-037": "context",
+     "PSSD-006": "context"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 457,
+   "item_id": "MECH-036",
+   "changed_fields": {
+    "justification": "ABCB1 fits an unpublished clinical hypothesis that differences in drug clearance shape susceptibility: a transporter variant that changes brain exposure to an SSRI is a mechanistically credible susceptibility factor for who develops severe or persistent serotonergic side effects, sexual effects included. It extends the library's pharmacogenomic coverage beyond metabolizing enzymes (CYPs) to the blood-brain-barrier efflux step, and pairs with MECH-035, which tested the same gene in the same phenotype.",
+    "library_context": "Like the library's other pharmacogenetic records, it concerns side effects during treatment, not persisting after stopping, and no study here has genotyped people with PSSD for ABCB1. A Canadian escitalopram study found no association between ABCB1 variants and sexual function (MECH-035), against the result here, while another study points to a serotonin-receptor variant (MECH-037). A review lists genetic predisposition among presumed PSSD risk factors (PSSD-002). An unpublished clinical hypothesis also treats transporter defects as a susceptibility route; this study shows a transporter shaping SSRI side effects but says nothing about persistence.",
+    "library_context_cites": {
+     "MECH-035": "contradicts",
+     "MECH-037": "context",
+     "PSSD-002": "context"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 459,
+   "item_id": "MECH-038",
+   "changed_fields": {
+    "justification": "UGT2B17 is a candidate gene in the glucuronidation-defect idea (MECH-11), and this is human association data showing that its deletion changes androgen handling inside a steroid target tissue and tracks with an androgen-driven disease outcome. It is a companion to the library's Yang 2008 (UGT2B17 copy number and circulating testosterone/estradiol) and is relevant to any causal-pathway diagram of how impaired steroid clearance could leave a vulnerable endocrine milieu after 5-ARI exposure.",
+    "library_context": "The library holds this paper mainly as background to a proposed glucuronidation defect in PFS that rests on unpublished data; its note that the deletion had been linked to low or undetectable urinary testosterone gives low urinary testosterone a published basis in the general population, not in patients. Other records support the gene's role in local androgen inactivation (MECH-049, DISC-003). Two qualify a simple loss-of-clearance picture: deletion carriers' livers upregulated alternative detoxification routes (MECH-014), and men lacking the gene had higher serum testosterone and estradiol (DISC-026). No published study in the library has tested UGT2B17 in people with post-drug syndromes.",
+    "library_context_cites": {
+     "MECH-049": "supports",
+     "DISC-003": "supports",
+     "MECH-014": "qualifies",
+     "DISC-026": "qualifies"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 461,
+   "item_id": "MECH-040",
+   "changed_fields": {
+    "justification": "DHEA/DHEAS sits at the top of the neurosteroid cascade that the Melcangi group places at the center of PFS pathophysiology, and this GWAS pins two relevant genes, SULT2A1 (the sulfotransferase that sulfates DHEA) and CYP2C9 (a drug/xenobiotic-metabolizing CYP), to circulating DHEAS in humans at genome-wide significance. It provides genome-wide (hypothesis-free) evidence for the sulfation axis and adds CYP2C9, relevant to retinoid and drug metabolism, to the marker list.",
+    "library_context": "Its strongest locus is SULT2A1. Published support for that gene's role in steroid clearance comes from healthy volunteers, in whom SULT2A1 copy number tracked urinary excretion of sulfated androgens and DHEA sulfate (MECH-019). In post-drug syndromes, one CSF study found DHEA raised in men after finasteride (DISC-013), but the library holds no published DHEAS measurements in patients, and its published PFS genetics examine candidate genes such as the androgen receptor (SIDE-011, SIDE-010), not genome-wide association.",
+    "library_context_cites": {
+     "MECH-019": "supports",
+     "DISC-013": "context",
+     "SIDE-011": "context",
+     "SIDE-010": "context"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 462,
+   "item_id": "MECH-041",
+   "changed_fields": {
+    "justification": "MTHFR and one-carbon metabolism feature in an unpublished clinical hypothesis about persistent neuropsychiatric symptoms; this meta-analysis supplies the human association data, modest but real, that a susceptibility model needs. It also motivates the treatment-candidate side of the search: if impaired folate-pathway function raises depression risk, then folate-pathway interventions (e.g., the L-methylfolate augmentation RCT of Papakostas et al. 2012) become testable candidates rather than speculation.",
+    "library_context": "This meta-analysis bears on post-drug syndromes only indirectly, through depression: in an online survey 90.7% of the antidepressant group reported depression or anxiety before starting (CUR-030), and a systematic review notes that persisting sexual dysfunction may be linked to relapse of depression or anxiety (LIT-025), while a PSSD survey found genital anesthesia independent of depression and anxiety (PSSD-006). No study here has genotyped MTHFR in affected people.",
+    "library_context_cites": {
+     "CUR-030": "context",
+     "LIT-025": "context",
+     "PSSD-006": "context"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 465,
+   "item_id": "MECH-044",
+   "changed_fields": {
+    "library_context": "No record examines LSD1 or histone marks at androgen-responsive genes in people with post-drug syndromes, so this is mechanistic context. A review proposes that finasteride triggers lasting epigenetic changes, including histone modification and androgen-receptor upregulation (PFS-001), and penile skin from men with PFS showed higher androgen-receptor expression while two serum markers of receptor activity did not differ (SIDE-009); this paper shows one way histone state can gate androgen-receptor output, but no study links the two. Antidepressants are likewise held to act partly through histone modifications in mood circuitry (EPI-011).",
+    "library_context_cites": {
+     "PFS-001": "context",
+     "SIDE-009": "context",
+     "EPI-011": "context"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 466,
+   "item_id": "MECH-045",
+   "changed_fields": {
+    "justification": "Alongside the library's PSSD-recognition records (EMA 2019, FDA labeling, class-wide signal reviews), this paper supplies a historical precedent: the SSRI class has already had a member pulled from the market for severe post-marketing harms. A peer-reviewed history of Zelmid's rise and fall documents how early post-marketing neurological toxicity was handled by the manufacturer and regulators, giving readers a baseline for judging whether PSSD recognition has been proportionate."
+   }
+  },
+  {
+   "catalog_number": 469,
+   "item_id": "MECH-048",
+   "changed_fields": {
+    "justification": "This peer-reviewed paper shows that androsterone is a GABA-A positive allosteric modulator with demonstrated anticonvulsant activity, so it is pharmacologically meaningful rather than inert waste, and its accumulation or depletion has plausible neuropsychiatric consequences. That makes androsterone a candidate mediator in the search for causal pathways, including the neurosteroid-excess idea (MECH-02), rather than a clearance-pathway footnote, and links the steroid-clearance axis (MECH-049) to functional CNS effects.",
+    "relevance": "establishes androsterone's own GABA-A bioactivity, a mechanistic basis for counting it in the neurosteroid-excess idea (MECH-02)",
+    "library_context": "No record measures androsterone in the brain or CSF of people with post-drug syndromes, so this is context, not evidence, for an unpublished clinical hypothesis that an excess of GABA-A-active neurosteroids drives some persistent symptoms; whether deficiency or excess is responsible remains open. In test tubes, paroxetine made the step from 3α-androstanediol to androsterone about 12 times more efficient (CUR-032), and UGT2B15 and UGT2B17 glucuronidate androsterone (MECH-049). Rat tolerance to allopregnanolone, another GABA-A modulator, lasted about a day (MECH-004), which qualifies any assumption of lasting adaptation.",
+    "library_context_cites": {
+     "CUR-032": "context",
+     "MECH-049": "context",
+     "MECH-004": "qualifies"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 470,
+   "item_id": "MECH-049",
+   "changed_fields": {
+    "justification": "This paper identifies the exact enzymes (UGT2B15/UGT2B17) that terminate androsterone signaling by glucuronidation, the pathway at issue in the glucuronidation-defect idea (MECH-11). It makes explicit the mechanistic chain such a defect would follow (defective UGT2B17 → reduced androsterone glucuronidation → androsterone accumulation) and gives the treatment-candidate search a concrete enzymatic target. It concerns the termination of signaling through steroid clearance and glucuronidation, not systemic hormone levels.",
+    "relevance": "names the enzymes whose deficiency would reduce androsterone clearance under the glucuronidation-defect idea (MECH-11)",
+    "library_context": "A later review supports the finding, describing how UGT2B15 and UGT2B17 turn 3α-diol and androsterone into inactive, excretable glucuronides and shape androgen-receptor signaling in prostate tissue (DISC-003). Population work bears on losing UGT2B17: the deletion has been linked to low or undetectable urinary testosterone and to far lower prostate expression (MECH-038), and men lacking the gene had higher serum testosterone and estradiol (DISC-026). Liver proteomics found deletion carriers compensating through 5β metabolites glucuronidated by UGT2B7 (MECH-014), which qualifies any picture of no back-up. A glucuronidation defect has been proposed in PFS on unpublished data; no study here tests these enzymes in patients.",
+    "library_context_cites": {
+     "DISC-003": "supports",
+     "MECH-038": "context",
+     "DISC-026": "context",
+     "MECH-014": "qualifies"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 471,
+   "item_id": "MECH-050",
+   "changed_fields": {
+    "justification": "This paper reframes androsterone glucuronide from waste product to a window on total androgen exposure, a reading that matters for the proposed glucuronidation defect (MECH-11). It supplies biomarker logic: if UGT-mediated clearance is defective, ADT-G dynamics are where the lesion shows up, and serum testosterone will miss it. It also connects the library's hormonal-axes records to measurable clinical chemistry (LC-MS/MS ADT-G), which a future treatment-candidate evaluation would need to monitor.",
+    "relevance": "proposes ADT-G as a marker of total androgen activity, a reading that assumes glucuronidation is intact; if clearance were defective (MECH-11), low glucuronides could instead signal failed clearance",
+    "library_context": "The clearance records qualify how these markers can be read in post-drug syndromes: UGT2B15 and UGT2B17 form the androsterone and 3α-diol glucuronides (MECH-049), and UGT2B17 deletion has been linked to low or undetectable urinary testosterone (MECH-038), so glucuronide output may reflect conjugation capacity as well as androgen made. Low urinary androgen metabolites have been read as a clearance defect in PFS on unpublished data, a use this study of healthy women does not test. For context, after a year of finasteride men's urinary androgens and estrogens shifted beyond the expected fall in DHT (LIT-016).",
+    "library_context_cites": {
+     "MECH-049": "qualifies",
+     "MECH-038": "qualifies",
+     "LIT-016": "context"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 523,
+   "key": "GL-binary-alignment-map",
+   "changed_fields": {
+    "used_in": []
+   }
+  },
+  {
+   "catalog_number": 524,
+   "key": "GL-deletion",
+   "changed_fields": {
+    "related_terms": [
+     "Binary Alignment Map (BAM)"
+    ],
+    "used_in": [
+     "MECH-012",
+     "MECH-014",
+     "MECH-019",
+     "MECH-038",
+     "MECH-049"
+    ]
+   }
+  },
+  {
+   "catalog_number": 526,
+   "key": "GL-pharmcat",
+   "changed_fields": {
+    "related_terms": [
+     "Variant Call Format (VCF)"
+    ]
+   }
+  },
+  {
+   "catalog_number": 530,
+   "key": "GL-variant-call-format",
+   "changed_fields": {
+    "used_in": []
+   }
+  },
+  {
+   "catalog_number": 577,
+   "item_id": "CUR-024",
+   "changed_fields": {
+    "relevance": "Background on impaired neurosteroid synthesis as a measurable, possibly cross-diagnostic trait, the idea behind neurosteroid accounts of PFS (MECH-01); cf. LIT-056 on allopregnanolone. Not about post-drug syndromes."
+   }
+  },
+  {
+   "catalog_number": 582,
+   "item_id": "CUR-029",
+   "changed_fields": {
+    "library_context": "The androgen-receptor rise after abrupt withdrawal echoes findings after finasteride, in other tissues: foreskin from eight men with persistent symptoms had more androgen-receptor-stained nuclei than unexposed controls (LIT-005), and rats kept cortical androgen-receptor upregulation a month after stopping (RES-003). Another rat study found brain 5α-reductase type 2 still suppressed four weeks after finasteride was stopped (CUR-011), context for how withdrawal effects differ by tissue and enzyme.",
+    "library_context_cites": {
+     "LIT-005": "supports",
+     "RES-003": "supports",
+     "CUR-011": "context"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 585,
+   "item_id": "CUR-032",
+   "changed_fields": {
+    "relevance": "A candidate mechanistic link between SSRIs and finasteride: finasteride blocks 5α-reduction (testosterone to DHT, progesterone to DHP) and SSRIs speed the very next step, 3α-reduction to 3α-androstanediol and allopregnanolone, and paroxetine also the brain enzyme's 17β-HSD step from 3α-androstanediol to androsterone, so both drugs act on the same GABA-A-active steroids (cf. the open question of neurosteroid deficiency or excess, OQ-001). It pairs with a rat study in which two weeks of paroxetine left 3α-HSD expression lower in females a month after withdrawal (DISC-016; PSSD-009 found altered neurosteroid synthesis after paroxetine withdrawal in males): an acute boost followed by adaptation would fit both, though no study has tested that. Test-tube kinetics only: the drugs were used at 50 μM, the concentration of maximal effect, which the paper sets against about 10 μM in the human brain on 50 mg of fluoxetine a day; nothing was measured in people.",
+    "library_context": "The closest later work in the library tested paroxetine in rats rather than enzymes in a test tube. In males, treatment and withdrawal altered neurosteroid-synthesis pathways in ways that did not simply reverse, supporting a direct SSRI action on this machinery (PSSD-009). Two records qualify any reading of a lasting boost: in female rats 3α-HSOR expression was lower at treatment end and a month after withdrawal (DISC-016), and a 2026 review lists allopregnanolone depletion among proposed PSSD mechanisms (PSSD-003). For context, androsterone is itself a GABA-A positive allosteric modulator (MECH-048), and paroxetine sped the enzyme step that forms it in this paper's test-tube work.",
+    "library_context_cites": {
+     "PSSD-009": "supports",
+     "DISC-016": "qualifies",
+     "PSSD-003": "qualifies",
+     "MECH-048": "context"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 587,
+   "key": "GL-urinary-testosterone",
+   "changed_fields": {
+    "source_note": "Added in v1.28: a general definition.",
+    "powers_note": null,
+    "used_in": [],
+    "related_terms": [
+     "DUTCH test",
+     "UGT (UDP-glucuronosyltransferase)",
+     "Glucuronidation"
+    ]
+   }
+  },
+  {
+   "catalog_number": 588,
+   "key": "GL-etiocholanolone",
+   "changed_fields": {
+    "source_note": "Added in v1.28: a general definition.",
+    "powers_note": null,
+    "used_in": [],
+    "related_terms": [
+     "Androsterone",
+     "5-beta-reductase",
+     "Total 17-ketosteroids"
+    ]
+   }
+  },
+  {
+   "catalog_number": 589,
+   "key": "GL-5beta-5alpha-metabolite-ratio",
+   "changed_fields": {
+    "source_note": "Added in v1.28: a general definition.",
+    "powers_note": null,
+    "used_in": [],
+    "related_terms": [
+     "5-beta-reductase",
+     "5-alpha-reductase (5AR)",
+     "Etiocholanolone"
+    ]
+   }
+  },
+  {
+   "catalog_number": 590,
+   "key": "GL-estrogen-ratio",
+   "changed_fields": {
+    "source_note": "Added in v1.28: a general definition.",
+    "powers_note": null,
+    "used_in": [],
+    "related_terms": [
+     "Aromatase",
+     "Catechol and methoxy estrogens"
+    ]
+   }
+  },
+  {
+   "catalog_number": 591,
+   "key": "GL-cortisol-and-cortisone-metabolites",
+   "changed_fields": {
+    "source_note": "Added in v1.28: a general definition.",
+    "powers_note": null,
+    "used_in": [],
+    "related_terms": [
+     "DUTCH test"
+    ]
+   }
+  },
+  {
+   "catalog_number": 592,
+   "key": "GL-total-17-ketosteroids",
+   "changed_fields": {
+    "source_note": "Added in v1.28: a general definition.",
+    "powers_note": null,
+    "used_in": [],
+    "related_terms": [
+     "Androsterone",
+     "Etiocholanolone"
+    ]
+   }
+  },
+  {
+   "catalog_number": 593,
+   "key": "GL-shbg-and-free-testosterone",
+   "changed_fields": {
+    "source_note": "Added in v1.28: a general definition.",
+    "powers_note": null,
+    "used_in": [],
+    "related_terms": [
+     "HPG axis"
+    ]
+   }
+  },
+  {
+   "catalog_number": 594,
+   "key": "GL-dihydrotestosterone",
+   "changed_fields": {
+    "source_note": "Added in v1.28: a general definition.",
+    "powers_note": null,
+    "used_in": [],
+    "related_terms": [
+     "5-alpha-reductase (5AR)",
+     "Androstanediol glucuronide (3-alpha-ADG)"
+    ]
+   }
+  },
+  {
+   "catalog_number": 595,
+   "key": "GL-dhea-and-dhea-s",
+   "changed_fields": {
+    "source_note": "Added in v1.28: a general definition.",
+    "powers_note": null,
+    "used_in": []
+   }
+  },
+  {
+   "catalog_number": 596,
+   "key": "GL-17-hydroxyprogesterone",
+   "changed_fields": {
+    "source_note": "Added in v1.28: a general definition.",
+    "powers_note": null,
+    "used_in": [],
+    "related_terms": [
+     "Progesterone"
+    ]
+   }
+  },
+  {
+   "catalog_number": 597,
+   "key": "GL-pregnenolone-and-pregnenolone-sulfate",
+   "changed_fields": {
+    "source_note": "Added in v1.28: a general definition.",
+    "powers_note": null,
+    "used_in": [],
+    "related_terms": [
+     "Allopregnanolone",
+     "DHEA and DHEA-S"
+    ]
+   }
+  },
+  {
+   "catalog_number": 598,
+   "key": "GL-progesterone",
+   "changed_fields": {
+    "source_note": "Added in v1.28: a general definition.",
+    "powers_note": null,
+    "used_in": []
+   }
+  },
+  {
+   "catalog_number": 599,
+   "key": "GL-bilirubin-and-gilbert-syndrome",
+   "changed_fields": {
+    "source_note": "Added in v1.28 as a general definition.",
+    "powers_note": null,
+    "used_in": [],
+    "related_terms": [
+     "Glucuronidation",
+     "UGT (UDP-glucuronosyltransferase)"
+    ]
+   }
+  },
+  {
+   "catalog_number": 600,
+   "key": "GL-liver-and-biliary-enzymes",
+   "changed_fields": {
+    "source_note": "Added in v1.28 as a general definition.",
+    "powers_note": null,
+    "used_in": [],
+    "related_terms": [
+     "Bile acids and urobilinogen"
+    ]
+   }
+  },
+  {
+   "catalog_number": 601,
+   "key": "GL-bile-acids-and-urobilinogen",
+   "changed_fields": {
+    "source_note": "Added in v1.28 as a general definition.",
+    "powers_note": null,
+    "used_in": [],
+    "related_terms": [
+     "Beta-glucuronidase",
+     "Liver and biliary enzymes"
+    ]
+   }
+  },
+  {
+   "catalog_number": 602,
+   "key": "GL-cystatin-c",
+   "changed_fields": {
+    "source_note": "Added in v1.28 as a general definition.",
+    "powers_note": null,
+    "used_in": []
+   }
+  },
+  {
+   "catalog_number": 603,
+   "key": "GL-sulfation",
+   "changed_fields": {
+    "source_note": "Added in v1.28 as a general definition.",
+    "powers_note": null,
+    "used_in": [],
+    "related_terms": [
+     "Glucuronidation",
+     "DHEA and DHEA-S"
+    ]
+   }
+  },
+  {
+   "catalog_number": 604,
+   "key": "GL-methylation-markers",
+   "changed_fields": {
+    "source_note": "Added in v1.28 as a general definition.",
+    "powers_note": null,
+    "used_in": []
+   }
+  },
+  {
+   "catalog_number": 605,
+   "key": "GL-catechol-and-methoxy-estrogens",
+   "changed_fields": {
+    "source_note": "Added in v1.28 as a general definition.",
+    "powers_note": null,
+    "used_in": []
+   }
+  },
+  {
+   "catalog_number": 606,
+   "key": "GL-11-oxygenated-androgens",
+   "changed_fields": {
+    "source_note": "Added in v1.28 as a general definition.",
+    "powers_note": null,
+    "used_in": []
+   }
+  },
+  {
+   "catalog_number": 607,
+   "key": "GL-oxidative-stress-markers",
+   "changed_fields": {
+    "source_note": "Added in v1.28 as a general definition.",
+    "powers_note": null,
+    "used_in": []
+   }
+  },
+  {
+   "catalog_number": 608,
+   "key": "GL-whole-genome-sequencing",
+   "changed_fields": {
+    "source_note": "Added in v1.28 as a general definition.",
+    "powers_note": null,
+    "used_in": []
+   }
+  },
+  {
+   "catalog_number": 628,
+   "item_id": "CUR-041",
+   "changed_fields": {
+    "library_context": "A PFS-like picture after an extract that only partly inhibits 5α-reductase fits a review arguing that these inhibitors act on isoenzymes in many organs, including the brain, and suppress neurosteroids (LIT-008), and a urology case study groups saw palmetto with finasteride, SSRIs and retinoids as one post-drug syndrome (LIT-040); both support it. Against this, 20 years of randomized-trial follow-up in older men found no excess of 22 proposed PFS conditions on finasteride (CUR-010, contradicts), and a forum-recruited survey qualifies what such samples can show: what affected people report, not how common it is or what causes it (CUR-030).",
+    "library_context_cites": {
+     "LIT-008": "supports",
+     "LIT-040": "supports",
+     "CUR-010": "contradicts",
+     "CUR-030": "qualifies"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 634,
+   "item_id": "CUR-047",
+   "changed_fields": {
+    "library_context": "A review places brain 5α-reductase at the head of allopregnanolone synthesis and offers this as a framework for finasteride's neuropsychiatric effects (CUR-009, context), and rat work showing that finasteride depletes brain neurosteroids (LIT-052) supports reading alcohol as a second, non-drug route to a similar deficit. Other mouse work shows neurosteroid effects are not uniformly calming: at puberty, allopregnanolone increased anxiety instead of reducing it (MECH-003, context).",
+    "library_context_cites": {
+     "CUR-009": "context",
+     "LIT-052": "supports",
+     "MECH-003": "context"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 639,
+   "key": "GL-testosterone",
+   "changed_fields": {
+    "used_in": [
+     "SIDE-008",
+     "DISC-026",
+     "LIT-043",
+     "LIT-061",
+     "MECH-015",
+     "MECH-025",
+     "MECH-029",
+     "PFS-004",
+     "PFS-005",
+     "DISC-013",
+     "DISC-V02",
+     "LIT-011",
+     "LIT-041",
+     "LIT-060",
+     "SIDE-010",
+     "MECH-011",
+     "MECH-013"
+    ]
+   }
+  },
+  {
+   "catalog_number": 643,
+   "key": "GL-estrogen",
+   "changed_fields": {
+    "used_in": [
+     "MECH-016",
+     "MECH-021",
+     "LIT-016",
+     "MECH-017",
+     "LIT-064",
+     "EPI-010",
+     "MECH-030",
+     "RES-003"
+    ]
+   }
+  },
+  {
+   "catalog_number": 650,
+   "key": "GL-luteinizing-hormone",
+   "changed_fields": {
+    "used_in": [
+     "MECH-026"
+    ]
+   }
+  },
+  {
+   "catalog_number": 651,
+   "key": "GL-follicle-stimulating-hormone",
+   "changed_fields": {
+    "used_in": [
+     "LIT-041",
+     "SIDE-006"
+    ]
+   }
+  },
+  {
+   "catalog_number": 655,
+   "key": "GL-gaba",
+   "changed_fields": {
+    "used_in": [
+     "MECH-009",
+     "DISC-002",
+     "YT-17MNS2Z6kV0",
+     "MECH-010",
+     "PSSD-012",
+     "DISC-009",
+     "DISC-020",
+     "LIT-053",
+     "LIT-054",
+     "LIT-055",
+     "LIT-056",
+     "MECH-001",
+     "MECH-002",
+     "MECH-003",
+     "MECH-004",
+     "MECH-005",
+     "MECH-006",
+     "MECH-048",
+     "RES-003"
+    ]
+   }
+  },
+  {
+   "catalog_number": 672,
+   "key": "GL-positive-allosteric-modulator",
+   "changed_fields": {
+    "powers_note": null,
+    "used_in": [
+     "MECH-048",
+     "DISC-002",
+     "CUR-047",
+     "CUR-108",
+     "CUR-140"
+    ]
+   }
+  },
+  {
+   "catalog_number": 679,
+   "key": "GL-neurosteroids",
+   "changed_fields": {
+    "used_in": [
+     "PFS-004",
+     "PFS-005",
+     "YT-CZATt5AoQjw",
+     "YT-17MNS2Z6kV0",
+     "YT-ARd9fyGRyQs",
+     "DISC-002",
+     "DISC-012",
+     "DISC-013",
+     "DISC-020",
+     "DISC-023",
+     "DISC-025",
+     "LIT-001",
+     "LIT-008",
+     "LIT-013",
+     "LIT-014",
+     "LIT-027",
+     "LIT-051",
+     "LIT-052",
+     "LIT-053"
+    ]
+   }
+  },
+  {
+   "catalog_number": 718,
+   "key": "GL-low-libido",
+   "changed_fields": {
+    "powers_note": null,
+    "used_in": [
+     "LIT-039",
+     "CROSS-001",
+     "DISC-V02",
+     "LIT-038",
+     "CUR-016",
+     "CUR-043",
+     "DISC-017",
+     "LIT-028",
+     "LIT-065",
+     "CUR-001",
+     "CUR-010",
+     "CUR-019"
+    ]
+   }
+  },
+  {
+   "catalog_number": 725,
+   "key": "GL-androgen-deprivation-therapy",
+   "changed_fields": {
+    "used_in": [
+     "MECH-027",
+     "MECH-029",
+     "DISC-V02",
+     "MECH-026",
+     "MECH-028",
+     "CUR-004",
+     "MECH-050"
+    ]
+   }
+  },
+  {
+   "catalog_number": 733,
+   "key": "GL-post-accutane-syndrome",
+   "changed_fields": {
+    "used_in": [
+     "SIDE-002",
+     "EPI-003",
+     "LIT-040",
+     "EPI-004",
+     "CUR-033"
+    ]
+   }
+  },
+  {
+   "catalog_number": 750,
+   "key": "GL-bicalutamide",
+   "changed_fields": {
+    "used_in": [
+     "DISC-004"
+    ]
+   }
+  },
+  {
+   "catalog_number": 751,
+   "key": "GL-spironolactone",
+   "changed_fields": {
+    "definition": "A potassium-sparing diuretic that blocks the receptor for aldosterone, the hormone that makes the kidneys retain salt, and also weakly blocks the androgen receptor. It is approved for heart failure, high blood pressure, fluid retention and aldosterone excess; its antiandrogen effect underlies off-label use for acne and excess hair growth in women, and its label lists breast enlargement in men. In the library, CUR-040 reports NHS prescriptions in England rising from about 2.4 million in 2014 to 3.8 million in 2024, figures that cannot be split by indication.",
+    "used_in": [
+     "CUR-040"
+    ]
+   }
+  },
+  {
+   "catalog_number": 803,
+   "key": "GL-selection-bias",
+   "changed_fields": {
+    "used_in": [
+     "CUR-031"
+    ]
+   }
+  },
+  {
+   "catalog_number": 827,
+   "key": "GL-pharmacogenomics",
+   "changed_fields": {
+    "definition": "The study of how a person's genes affect their response to drugs, including how fast they break drugs down and how likely they are to have side effects. It covers variants in drug-metabolizing enzymes such as CYP2D6 and CYP2C19, in transporters such as P-glycoprotein (ABCB1) and in drug targets; pharmacogenetics, the older and often single-gene term, is now used almost interchangeably. In the library, MECH-035 and MECH-037 test gene variants against sexual side effects of SSRIs, and SIDE-011 surveys androgen receptor repeat lengths in men with long-term finasteride side effects.",
+    "used_in": [
+     "MECH-035",
+     "MECH-037",
+     "SIDE-011",
+     "DISC-003",
+     "DISC-005",
+     "DISC-026",
+     "LIT-060",
+     "MECH-043"
+    ]
+   }
+  },
+  {
+   "catalog_number": 829,
+   "key": "GL-epigenetics",
+   "changed_fields": {
+    "used_in": [
+     "DISC-025",
+     "YT-CZATt5AoQjw",
+     "LIT-058",
+     "LIT-059",
+     "LIT-075",
+     "EPI-001",
+     "EPI-003",
+     "EPI-004",
+     "EPI-007",
+     "EPI-008",
+     "EPI-009",
+     "EPI-010",
+     "EPI-011",
+     "EPI-013",
+     "EPI-014",
+     "EPI-015",
+     "SIDE-006",
+     "MECH-044",
+     "CUR-020"
+    ]
+   }
+  },
+  {
+   "catalog_number": 873,
+   "item_id": "CUR-086",
+   "changed_fields": {
+    "library_context": "The cell and animal counterpart sits beside it: allopregnanolone blocked TLR-MyD88 binding and MyD88-dependent TLR2, TLR4 and TLR7 signaling (CUR-085), and in rats it partly rescued the hypothalamic neuroinflammation of finasteride withdrawal (DISC-010). A review qualifies how far that carries: neurosteroid treatment succeeded in post-partum depression but failed in major depressive disorder, probably because likely responders could not be picked out (CUR-024). No record measures cytokines in people with PFS, PSSD or post-retinoid syndrome; the nearest is pathway analysis of penile skin from men with PFS, which pointed to altered inflammatory as well as steroid-related processes (SIDE-009).",
+    "library_context_cites": {
+     "CUR-085": "supports",
+     "DISC-010": "supports",
+     "CUR-024": "qualifies",
+     "SIDE-009": "context"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 886,
+   "item_id": "CUR-099",
+   "changed_fields": {
+    "relevance": "Added at the curator's request as research on calcium D-glucarate (CDG). An unpublished clinical hypothesis about PFS and PSSD holds that CDG, by inhibiting beta-glucuronidase, reduces the recycling of 3α-reduced neurosteroids; the enzyme inhibition itself, through D-glucaro-1,4-lactone, is described in the same research group's 1990 review (MECH-018). This paper tests neither steroids nor the enzyme: it is the library's only experimental study of CDG and inflammation, finding lower serum IL-6 and TNF-α in mice given a lung carcinogen. The library's finasteride-withdrawal rats showed raised colonic IL-1β and TNF-α (DISC-009), but no record tests CDG in these syndromes or their models.",
+    "library_context": "The published grounding for this compound in the library is the same group's review, in which D-glucaro-1,4-lactone inhibits β-glucuronidase and dietary glucarate lowered serum estradiol and 17-ketosteroid precursors in animals (MECH-018); that enzyme matters here because gut bacterial β-glucuronidases deconjugate testosterone glucuronide back to active testosterone (MECH-014) and regenerate free estrone and estradiol (MECH-016). None of that concerns cytokines. An unpublished clinical hypothesis holds that the compound acts in PFS and PSSD by reducing the recycling of 3α-reduced steroids that enhance GABA-A signaling, a step this study did not measure; the library's inflammatory findings come instead from finasteride-withdrawal rats, with raised colonic IL-1β and TNF-α (DISC-009).",
+    "library_context_cites": {
+     "MECH-018": "context",
+     "MECH-014": "context",
+     "MECH-016": "context",
+     "DISC-009": "context"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 897,
+   "item_id": "CUR-105",
+   "changed_fields": {
+    "relevance": "Direct human evidence that serum androgens do not report what is in the tissue: cutting serum testosterone by 94% still left about a fifth of the prostate's dihydrotestosterone in place, and the androgen-regulated proteins did not move. It gives a measured figure to a point the library has held only in general terms, that much androgen action is local and the blood draw misses it (MECH-050, CUR-005). That bears on two threads: records in which men with persistent symptoms had serum testosterone and DHT that were normal on average (SIDE-008, SIDE-010), and an unpublished clinical hypothesis that treats a mismatch between serum and urine results as the pattern to look for. Healthy men, prostate rather than genital tissue, 28 days and 13 participants, so it shows that tissue androgens persist under castration, not anything about post-drug syndromes.",
+    "library_context": "Cutting serum testosterone by 94% lowered prostate dihydrotestosterone by only 80%, so about a fifth of the tissue's androgen survived. The dutasteride study measured the same gap from the other side, with tissue testosterone rising roughly fiftyfold while serum barely moved (CUR-106). Together they support reading blood androgens as a poor guide to tissue, which the library has argued from the fact that much androgen is made locally (MECH-050). That bears on men with persistent symptoms whose serum testosterone and DHT were normal on average (SIDE-008), and on an unpublished clinical hypothesis that gives weight to a mismatch between serum and urine results. Healthy men and prostate tissue, so it shows the gap exists, not what causes symptoms.",
+    "library_context_cites": {
+     "CUR-106": "supports",
+     "MECH-050": "supports",
+     "SIDE-008": "context"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 898,
+   "item_id": "CUR-106",
+   "changed_fields": {
+    "relevance": "The clearest numbers in the library for what a 5α-reductase inhibitor does inside a tissue rather than in blood: testosterone backs up behind the blocked step, roughly fiftyfold in the prostate, while serum barely moves. That gives a measured basis for a point the library has carried only in general terms, that androgen action is local and the blood draw misses it (MECH-050, CUR-005), and it sits beside the finding that castration leaves most intraprostatic DHT in place (CUR-105). It also shows men differing widely in the gene response to an identical measured fall in tissue DHT, which is the shape any susceptibility account needs, including the untested idea that a difference in steroid clearance decides who is harmed (MECH-11). Prostate cancer patients, dutasteride rather than finasteride, weeks of exposure, and nothing here about persistence after stopping or about symptoms.",
+    "library_context": "In untreated prostate, testosterone averaged 0.07 ng/g against 3.33 ng/g of dihydrotestosterone; dutasteride reversed that, with tissue testosterone rising roughly fiftyfold while serum testosterone moved about a fifth. It is the measured form of the library's point that androgen action is local and blood misses it (MECH-050), and it matches the castration study in which most prostate DHT survived (CUR-105). Men also differed widely in gene response to an identical fall in tissue DHT, the shape a susceptibility account needs, including the untested idea that a difference in steroid clearance decides who is harmed (MECH-11). The only human tissue expression study in these syndromes looked at penile skin instead (SIDE-009).",
+    "library_context_cites": {
+     "MECH-050": "supports",
+     "CUR-105": "supports",
+     "MECH-11": "context",
+     "SIDE-009": "context"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 899,
+   "item_id": "CUR-107",
+   "changed_fields": {
+    "relevance": "A second population test of the UGT2B17 deletion, a gene that bears on the untested idea of a glucuronidation and excretion defect in these syndromes (MECH-11), and it disagrees with the library's existing record on the cancer question: a Swedish case-control study found the deletion associated with prostate cancer at an odds ratio of 2.07 (MECH-038), while this one found no prostate cancer association at all and instead an association with benign prostatic hyperplasia. Knock-down work established these enzymes as major determinants of local androgen inactivation in prostate cells (MECH-049, DISC-003), so a link to benign growth is mechanistically readable, but this is one study in one population, genotype association only, with no hormone measurements and nothing about post-drug syndromes.",
+    "library_context": "This Iranian study found no association between UGT2B17 copy number and prostate cancer, where a Swedish case-control study reported an odds ratio of 2.07 (MECH-038); the two disagree. It instead ties the gene to benign prostatic hyperplasia, at an odds ratio of 2.189. A local androgen effect is at least readable, since knock-down work established these enzymes as major determinants of androgen inactivation in prostate cells (MECH-049) and a review describes how they turn 3α-androstanediol and androsterone into excretable glucuronides (DISC-003). The idea that a glucuronidation defect plays a part in post-drug syndromes (MECH-11) remains untested, and nothing here genotypes anyone with such a syndrome.",
+    "library_context_cites": {
+     "MECH-038": "contradicts",
+     "MECH-049": "supports",
+     "DISC-003": "context",
+     "MECH-11": "context"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 901,
+   "item_id": "CUR-109",
+   "changed_fields": {
+    "relevance": "The library holds almost nothing on women's baseline androgen metabolism, and this gives a measured starting point: in polycystic ovary syndrome, the urinary ratios used to judge 5α-reductase activity run higher, androsterone among them. That matters because androsterone is a positive allosteric modulator of the GABA-A receptor (MECH-048) and is one of the steroids named in the untested neurosteroid excess idea (MECH-02). It also gives the library a second route to raised 5α-reduction in women alongside the gut-bacterial one (CUR-094). Indirect ratios in urine rather than enzyme measurements, five studies with wide disagreement on one of the two, women with a different condition, and nothing here about post-drug syndromes or about anyone who took a drug.",
+    "library_context": "Pooling five studies, women with polycystic ovary syndrome had higher urinary ratios of 5α-reduced to 5β-reduced steroids, the androsterone to etiocholanolone ratio among them. The library holds little on women's baseline androgen metabolism, and its other route to raised 5α-reduction in women is bacterial rather than inherited (CUR-094). Androsterone is itself a GABA-A positive allosteric modulator (MECH-048), and it is one of the steroids named in the untested neurosteroid excess idea (MECH-02). Indirect ratios, wide disagreement between the pooled studies, and none of these women had taken the drugs at issue.",
+    "library_context_cites": {
+     "CUR-094": "context",
+     "MECH-048": "context",
+     "MECH-02": "context"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 902,
+   "item_id": "CUR-110",
+   "changed_fields": {
+    "relevance": "Added for the 5β branch of steroid metabolism, which the library has only in passing: liver proteomics found men lacking UGT2B17 pushing testosterone down this route instead, toward 5β metabolites that a different enzyme conjugates (MECH-014). It also carries a point of care for the library. In its introduction the paper states, citing earlier work rather than measuring it here, that chenodeoxycholic and ursodeoxycholic acid are potent inhibitors of AKR1C2 at nanomolar concentrations; AKR1C2 is the enzyme that reduces DHT to 3α-androstanediol (CUR-004, CUR-032). What this paper measures is inhibition of AKR1D1 at micromolar concentrations, a thousandfold weaker. Anyone citing it for the AKR1C2 claim should cite the original source instead.",
+    "library_context": "A characterization of the enzyme that sends steroids down the 5β route instead of the 5α one. That route matters here because liver proteomics found men lacking UGT2B17 compensating through 5β metabolites conjugated by a different enzyme (MECH-014). The paper also states, without giving a reference, that ursodeoxycholic acid potently inhibits AKR1C2, the enzyme that reduces DHT to 3α-androstanediol (CUR-004); what it actually measures is far weaker inhibition of 5β-reductase, so the AKR1C2 figure cannot be traced from here.",
+    "library_context_cites": {
+     "MECH-014": "supports",
+     "CUR-004": "context"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 929,
+   "item_id": "IVN-001",
+   "changed_fields": {
+    "reported_use": "The library holds no collected outcome data on its use.",
+    "risks": "Sold as a supplement, so neither dose nor purity is standardized. Beta-glucuronidase inhibition is not selective for steroids, so clearance of any glucuronidated drug a person is taking may shift. It is proposed alongside an NSAID in an unpublished clinical hypothesis (IVN-002); the NSAID carries its own risks and its own sexual-dysfunction case report.",
+    "reported_outcome": "no-reports",
+    "reported_use_refs": [],
+    "corpus_refs": [
+     "CUR-127",
+     "MECH-018",
+     "CUR-099"
+    ]
+   }
+  },
+  {
+   "catalog_number": 930,
+   "item_id": "IVN-002",
+   "changed_fields": {
+    "proposed_mechanism": "Proposed, in an unpublished clinical hypothesis, as a companion to calcium D-glucarate (IVN-001) in an effort to lower neurosteroid load. Two mechanistic strands sit in the library rather than one argument: indomethacin acts as an agonist at the DP2 prostaglandin receptor (DISC-018), and it alters plasma homovanillic acid, a dopamine metabolite (DISC-019). Neither was shown in these syndromes, and the library does not record a worked chain from either to symptom change.",
+    "reported_use": "The library holds no collected reports of outcomes.",
+    "curator_note": "The clearest case in the seed for why the layer needs a counter_signals field. This intervention appears in the library only as a companion to calcium D-glucarate in an unpublished clinical hypothesis, while the one human record naming the drug and the symptom reports the drug causing the symptom.",
+    "mechanism_refs": [
+     "DISC-018",
+     "DISC-019",
+     "DISC-020"
+    ],
+    "reported_use_refs": [],
+    "corpus_refs": [
+     "DISC-018",
+     "DISC-019",
+     "DISC-020",
+     "DISC-022"
+    ]
+   }
+  },
+  {
+   "catalog_number": 936,
+   "item_id": "IVN-008",
+   "changed_fields": {
+    "reported_use": "The deficiency and excess models of neurosteroid disturbance point opposite ways on it (OQ-001). The library holds no collected report set.",
+    "counter_signals": [
+     "OQ-001"
+    ],
+    "proposed_mechanism": "The most directly studied PFS mechanism in the library is neurosteroid depletion, with CSF studies from one Milan group showing persistently decreased tetrahydroprogesterone and related neurosteroids after discontinuation. Replacing the depleted molecule, or its precursor, is the direct inference. The complication is that the deficiency and excess models point opposite ways (OQ-001), and the excess model implies this intervention would make the anhedonic subtype worse.",
+    "risks": "The central risk is subtype inversion: if the excess model holds for the anhedonic subtype, adding neurosteroid is the wrong direction for exactly the patients worst affected. The deficiency and excess models disagree on this point (OQ-001), which means no one can presently say which subtype a given patient is in. OQ-006 names theoretical harm in some subtypes as its opposing side.",
+    "reported_outcome": "no-reports",
+    "mechanism_refs": [
+     "PFS-004",
+     "PFS-005",
+     "LIT-056"
+    ],
+    "reported_use_refs": [],
+    "corpus_refs": [
+     "OQ-006",
+     "OQ-001",
+     "PFS-004",
+     "PFS-005",
+     "LIT-056"
+    ]
+   }
+  },
+  {
+   "catalog_number": 937,
+   "item_id": "IVN-009",
+   "changed_fields": {
+    "counter_signals": [
+     "OQ-001"
+    ],
+    "corpus_refs": [
+     "CUR-086",
+     "CUR-085",
+     "PFS-004",
+     "PFS-005",
+     "LIT-056",
+     "OQ-001",
+     "OQ-006"
+    ]
+   }
+  },
+  {
+   "catalog_number": 938,
+   "item_id": "IVN-010",
+   "changed_fields": {
+    "proposed_mechanism": "A temporary period of chemical androgen deprivation, proposed in an unpublished clinical hypothesis as a way to distinguish PFS subtypes, on the reasoning that interrupting the signal shows whether it recovers. The claimed restoration of androgenic signaling in the androgen-signal-loss subtype and not in the anhedonic one rests on uncontrolled clinical observation, with no controlled data (OQ-005).",
+    "population_evidence": "None. The library holds no controlled data on androgen deprivation in PFS or PSSD.",
+    "reported_use": "The library holds no collected outcome set.",
+    "reported_outcome": "no-reports",
+    "reported_use_scale": "none",
+    "reported_use_private": false,
+    "population_evidence_class": "none",
+    "mechanism_refs": [
+     "OQ-005"
+    ],
+    "population_evidence_refs": [],
+    "reported_use_refs": [],
+    "corpus_refs": [
+     "OQ-005",
+     "MECH-026",
+     "MECH-027",
+     "MECH-028",
+     "MECH-029",
+     "LIT-005"
+    ]
+   }
+  },
+  {
+   "catalog_number": 944,
+   "item_id": "CUR-140",
+   "changed_fields": {
+    "relevance": "The library holds four records on acute stress raising neurosteroids, and every one of them is about the progesterone and deoxycorticosterone branch: THDOC and allopregnanolone in MECH-001, MECH-002 and DISC-020, and 5α-reductase type 2 recruited by acute stress in prefrontal cortex in MECH-008. None of them measures androsterone, the 5α-reduced androgen metabolite. This record fills that one gap, and it matters because MECH-048 is the library's basis for treating androsterone as a bioactive neurosteroid rather than an excretory byproduct, and because it is one of the steroids named in the untested neurosteroid excess idea (MECH-02). What this paper adds is that the same molecule moves acutely with stress, in serum as well as brain, and that an unstressed baseline is harder to obtain than it looks. It is therefore a measurement caution for any attempt to use a single serum androsterone as a diagnostic marker, not evidence about the post-drug syndromes themselves.",
+    "library_context": "Rats, not patients, and no drug anywhere in the design: what the library keeps it for is that androsterone itself moves with acute stress. The other stress records here are the progesterone branch, allopregnanolone and THDOC in MECH-002, with the enzyme recruited for it in MECH-008, while MECH-048 is why androsterone counts as bioactive rather than waste. Androsterone is also named in the untested neurosteroid excess idea (MECH-02). A steroid that rises after a foot shock, in animals whose controls the authors say were never truly basal, is a caution about when blood is drawn to measure it. MECH-025 is the same axis approached from the other side.",
+    "library_context_cites": {
+     "MECH-002": "supports",
+     "MECH-008": "supports",
+     "MECH-048": "supports",
+     "MECH-02": "context",
+     "MECH-025": "context"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 953,
+   "item_id": "CUR-164",
+   "changed_fields": {
+    "relevance": "Direct experimental evidence for one step in an unpublished clinical hypothesis: block 5-alpha-reductase and the backed-up substrate is rerouted by AKR1C3, with indomethacin closing that route. Until now the library held no experiment showing this diversion, and held indomethacin only through its other actions (DISC-018) and a case report of sexual dysfunction on it (DISC-022). It also meets the glucuronidation side of that hypothesis: the diverted androgen leaves as a glucuronide, and the authors find AKR1C3 can outrun that clearance, which cuts against a blocked-elimination reading (MECH-11); the compensatory routes found in UGT2B17 deletion carriers (MECH-014) point the same way. What it is not: prostate cancer cells engineered to overexpress one enzyme, carrying a mutated androgen receptor, measured over 48 hours of drug exposure. Nothing here involves a patient, a stopped drug or a symptom, and the question the syndromes pose, why anything persists after clearance, is not addressed.",
+    "library_context": "The enzymology under a proposed shunt that so far is an unpublished clinical hypothesis: with 5-alpha-reductase blocked, AKR1C3 takes the backed-up androstenedione and makes testosterone, and indomethacin closes that route. The library held indomethacin's other pharmacology (DISC-018) but no experiment showing the diversion itself. It cuts against a blocked-elimination reading of the glucuronidation idea (MECH-11), since the diverted androgen leaves as a glucuronide and these authors find AKR1C3 outrunning that clearance; the compensatory routes in UGT2B17 deletion carriers (MECH-014) point the same way. The cells are engineered prostate cancer cells with a mutated receptor, and nothing in them has stopped a drug.",
+    "library_context_cites": {
+     "DISC-018": "context",
+     "MECH-11": "context",
+     "MECH-014": "qualifies"
+    },
+    "library_context_written": "1.63"
+   }
+  },
+  {
+   "catalog_number": 1005,
+   "key": "GL-negative-allosteric-modulator",
+   "changed_fields": {
+    "used_in": [
+     "PSSD-009",
+     "PFS-004",
+     "PFS-005",
+     "DISC-013"
+    ]
+   }
+  }
+ ],
+ "removed": [],
+ "moved_to_supplement": [
+  {
+   "catalog_number": 29,
+   "record_type": "forum-post"
+  },
+  {
+   "catalog_number": 30,
+   "record_type": "forum-post"
+  },
+  {
+   "catalog_number": 31,
+   "record_type": "forum-post"
+  },
+  {
+   "catalog_number": 32,
+   "record_type": "video"
+  },
+  {
+   "catalog_number": 33,
+   "record_type": "forum-post"
+  },
+  {
+   "catalog_number": 34,
+   "record_type": "forum-post"
+  },
+  {
+   "catalog_number": 35,
+   "record_type": "forum-post"
+  },
+  {
+   "catalog_number": 36,
+   "record_type": "forum-post"
+  },
+  {
+   "catalog_number": 37,
+   "record_type": "forum-post"
+  },
+  {
+   "catalog_number": 38,
+   "record_type": "video"
+  },
+  {
+   "catalog_number": 39,
+   "record_type": "video"
+  },
+  {
+   "catalog_number": 40,
+   "record_type": "video"
+  },
+  {
+   "catalog_number": 41,
+   "record_type": "video"
+  },
+  {
+   "catalog_number": 42,
+   "record_type": "video"
+  },
+  {
+   "catalog_number": 43,
+   "record_type": "video"
+  },
+  {
+   "catalog_number": 44,
+   "record_type": "video"
+  },
+  {
+   "catalog_number": 45,
+   "record_type": "video"
+  },
+  {
+   "catalog_number": 46,
+   "record_type": "video"
+  },
+  {
+   "catalog_number": 47,
+   "record_type": "video"
+  },
+  {
+   "catalog_number": 120,
+   "record_type": "glossary-term"
+  },
+  {
+   "catalog_number": 162,
+   "record_type": "timeline-event"
+  },
+  {
+   "catalog_number": 163,
+   "record_type": "timeline-event"
+  },
+  {
+   "catalog_number": 168,
+   "record_type": "timeline-event"
+  },
+  {
+   "catalog_number": 170,
+   "record_type": "timeline-event"
+  },
+  {
+   "catalog_number": 178,
+   "record_type": "timeline-event"
+  },
+  {
+   "catalog_number": 179,
+   "record_type": "timeline-event"
+  },
+  {
+   "catalog_number": 180,
+   "record_type": "timeline-event"
+  },
+  {
+   "catalog_number": 181,
+   "record_type": "timeline-event"
+  },
+  {
+   "catalog_number": 182,
+   "record_type": "timeline-event"
+  },
+  {
+   "catalog_number": 206,
+   "record_type": "gene-card"
+  },
+  {
+   "catalog_number": 207,
+   "record_type": "gene-card"
+  },
+  {
+   "catalog_number": 208,
+   "record_type": "gene-card"
+  },
+  {
+   "catalog_number": 209,
+   "record_type": "gene-card"
+  },
+  {
+   "catalog_number": 214,
+   "record_type": "gene-card"
+  },
+  {
+   "catalog_number": 215,
+   "record_type": "gene-card"
+  },
+  {
+   "catalog_number": 216,
+   "record_type": "gene-card"
+  },
+  {
+   "catalog_number": 217,
+   "record_type": "gene-card"
+  },
+  {
+   "catalog_number": 218,
+   "record_type": "gene-card"
+  },
+  {
+   "catalog_number": 219,
+   "record_type": "gene-card"
+  },
+  {
+   "catalog_number": 220,
+   "record_type": "gene-card"
+  },
+  {
+   "catalog_number": 221,
+   "record_type": "gene-card"
+  },
+  {
+   "catalog_number": 222,
+   "record_type": "gene-card"
+  },
+  {
+   "catalog_number": 228,
+   "record_type": "gene-card"
+  },
+  {
+   "catalog_number": 229,
+   "record_type": "gene-card"
+  },
+  {
+   "catalog_number": 230,
+   "record_type": "gene-card"
+  },
+  {
+   "catalog_number": 231,
+   "record_type": "gene-card"
+  },
+  {
+   "catalog_number": 232,
+   "record_type": "gene-card"
+  },
+  {
+   "catalog_number": 234,
+   "record_type": "gene-claim"
+  },
+  {
+   "catalog_number": 235,
+   "record_type": "gene-claim"
+  },
+  {
+   "catalog_number": 236,
+   "record_type": "gene-claim"
+  },
+  {
+   "catalog_number": 237,
+   "record_type": "gene-claim"
+  },
+  {
+   "catalog_number": 238,
+   "record_type": "gene-claim"
+  },
+  {
+   "catalog_number": 239,
+   "record_type": "gene-claim"
+  },
+  {
+   "catalog_number": 240,
+   "record_type": "gene-claim"
+  },
+  {
+   "catalog_number": 241,
+   "record_type": "gene-claim"
+  },
+  {
+   "catalog_number": 242,
+   "record_type": "gene-claim"
+  },
+  {
+   "catalog_number": 243,
+   "record_type": "gene-claim"
+  },
+  {
+   "catalog_number": 244,
+   "record_type": "gene-claim"
+  },
+  {
+   "catalog_number": 245,
+   "record_type": "gene-claim"
+  },
+  {
+   "catalog_number": 246,
+   "record_type": "gene-claim"
+  },
+  {
+   "catalog_number": 247,
+   "record_type": "gene-claim"
+  },
+  {
+   "catalog_number": 248,
+   "record_type": "gene-claim"
+  },
+  {
+   "catalog_number": 249,
+   "record_type": "gene-claim"
+  },
+  {
+   "catalog_number": 250,
+   "record_type": "gene-claim"
+  },
+  {
+   "catalog_number": 279,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 280,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 281,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 282,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 283,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 284,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 285,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 286,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 287,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 288,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 289,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 290,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 291,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 292,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 293,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 294,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 295,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 296,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 297,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 298,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 299,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 300,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 301,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 302,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 303,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 304,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 305,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 306,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 307,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 308,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 309,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 310,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 311,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 312,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 313,
+   "record_type": "forum-post"
+  },
+  {
+   "catalog_number": 314,
+   "record_type": "forum-post"
+  },
+  {
+   "catalog_number": 315,
+   "record_type": "forum-post"
+  },
+  {
+   "catalog_number": 316,
+   "record_type": "forum-post"
+  },
+  {
+   "catalog_number": 317,
+   "record_type": "forum-post"
+  },
+  {
+   "catalog_number": 318,
+   "record_type": "forum-post"
+  },
+  {
+   "catalog_number": 319,
+   "record_type": "forum-post"
+  },
+  {
+   "catalog_number": 320,
+   "record_type": "forum-post"
+  },
+  {
+   "catalog_number": 413,
+   "record_type": "interview"
+  },
+  {
+   "catalog_number": 472,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 473,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 474,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 475,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 476,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 477,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 478,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 479,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 480,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 481,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 482,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 483,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 484,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 485,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 486,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 487,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 488,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 489,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 490,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 491,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 492,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 493,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 494,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 495,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 496,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 497,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 498,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 499,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 500,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 501,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 502,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 503,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 504,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 505,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 506,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 507,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 508,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 509,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 510,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 515,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 516,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 517,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 518,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 519,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 520,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 521,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 522,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 531,
+   "record_type": "glossary-term"
+  },
+  {
+   "catalog_number": 532,
+   "record_type": "glossary-term"
+  },
+  {
+   "catalog_number": 542,
+   "record_type": "forum-post"
+  },
+  {
+   "catalog_number": 543,
+   "record_type": "forum-post"
+  },
+  {
+   "catalog_number": 544,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 545,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 546,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 547,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 549,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 550,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 551,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 552,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 553,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 554,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 555,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 556,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 557,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 558,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 559,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 560,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 561,
+   "record_type": "forum-post"
+  },
+  {
+   "catalog_number": 586,
+   "record_type": "forum-post"
+  },
+  {
+   "catalog_number": 609,
+   "record_type": "glossary-term"
+  },
+  {
+   "catalog_number": 610,
+   "record_type": "glossary-term"
+  },
+  {
+   "catalog_number": 611,
+   "record_type": "glossary-term"
+  },
+  {
+   "catalog_number": 612,
+   "record_type": "glossary-term"
+  },
+  {
+   "catalog_number": 613,
+   "record_type": "glossary-term"
+  },
+  {
+   "catalog_number": 614,
+   "record_type": "glossary-term"
+  },
+  {
+   "catalog_number": 615,
+   "record_type": "glossary-term"
+  },
+  {
+   "catalog_number": 616,
+   "record_type": "glossary-term"
+  },
+  {
+   "catalog_number": 617,
+   "record_type": "glossary-term"
+  },
+  {
+   "catalog_number": 618,
+   "record_type": "glossary-term"
+  },
+  {
+   "catalog_number": 619,
+   "record_type": "glossary-term"
+  },
+  {
+   "catalog_number": 965,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 966,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 967,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 968,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 969,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 970,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 971,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 972,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 973,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 974,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 975,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 976,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 977,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 978,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 979,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 980,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 981,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 982,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 983,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 984,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 985,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 986,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 987,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 988,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 989,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 990,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 991,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 992,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 993,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 994,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 995,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 996,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 997,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 998,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 999,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 1000,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 1001,
+   "record_type": "forum-comment"
+  },
+  {
+   "catalog_number": 1002,
+   "record_type": "forum-post"
+  },
+  {
+   "catalog_number": 1003,
+   "record_type": "forum-post"
+  },
+  {
+   "catalog_number": 1004,
+   "record_type": "forum-post"
+  }
+ ]
+}

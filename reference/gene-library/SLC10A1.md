@@ -21,7 +21,7 @@ uniprot_retrieved: "2026-10-10"
 
 A protein-coding gene on chromosome 14 (drug and xenobiotic transporters). The protein encoded by this gene belongs to the sodium/bile acid cotransporter family, which are integral membrane glycoproteins that participate in the enterohepatic circulation of bile acids. Two homologous transporters are involved in the reabsorption of bile acids; the ileal sodium/bile acid cotransporter with an apical cell localization that absorbs bile acids from the intestinal lumen, bile duct and kidney, and the liver-specific sodium/bile acid cotransporter, represented by this protein, that is found in the basolateral membranes of hepatocytes.
 
-**Corpus relevance:** Transporters set systemic exposure to finasteride/SSRIs and clear conjugated steroid metabolites, directly relevant to both drug pharmacokinetics and Powers' clearance-centered PFS mechanism.
+**Corpus relevance:** Transporters set systemic exposure to finasteride/SSRIs and clear conjugated steroid metabolites, directly relevant to both drug pharmacokinetics and an unpublished, clearance-centered clinical hypothesis about PFS.
 
 **Protein (UniProt):** Hepatic sodium/bile acid cotransporter ([Q14973](https://www.uniprot.org/uniprotkb/Q14973/entry), reviewed)
 

@@ -18,7 +18,7 @@ ensembl_gene_id: ""
 
 A pseudogene on chromosome 12 (drug and xenobiotic transporters). Annotated as solute carrier organic anion transporter family member 1b7 (putative); non-functional in humans.
 
-**Corpus relevance:** Transporters set systemic exposure to finasteride/SSRIs and clear conjugated steroid metabolites, directly relevant to both drug pharmacokinetics and Powers' clearance-centered PFS mechanism.
+**Corpus relevance:** Transporters set systemic exposure to finasteride/SSRIs and clear conjugated steroid metabolites, directly relevant to both drug pharmacokinetics and an unpublished, clearance-centered clinical hypothesis about PFS.
 
 **External references:**
 - [NCBI Gene: 338821](https://www.ncbi.nlm.nih.gov/gene/338821)

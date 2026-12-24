@@ -21,7 +21,7 @@ uniprot_retrieved: "2026-10-10"
 
 A protein-coding gene on chromosome 15 (drug and xenobiotic transporters). Predicted to enable bile acid transmembrane transporter activity and protein heterodimerization activity. Involved in bile acid secretion.
 
-**Corpus relevance:** Transporters set systemic exposure to finasteride/SSRIs and clear conjugated steroid metabolites, directly relevant to both drug pharmacokinetics and Powers' clearance-centered PFS mechanism.
+**Corpus relevance:** Transporters set systemic exposure to finasteride/SSRIs and clear conjugated steroid metabolites, directly relevant to both drug pharmacokinetics and an unpublished, clearance-centered clinical hypothesis about PFS.
 
 **Protein (UniProt):** Organic solute transporter subunit beta ([Q86UW2](https://www.uniprot.org/uniprotkb/Q86UW2/entry), reviewed)
 

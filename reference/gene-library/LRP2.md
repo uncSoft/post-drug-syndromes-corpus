@@ -23,7 +23,7 @@ A protein-coding gene on chromosome 2 (lipid and cholesterol homeostasis). The p
 
 **Corpus relevance:** Cholesterol is the obligate precursor of all steroid hormones; lipid handling sets substrate supply for steroidogenesis and neurosteroid synthesis.
 
-**Powers note (his unpublished theorizing, research only, not medical advice):** Named by Powers (Reddit, 16 Oct 2026; PRH-1550), who says a large share of PFS patients carry major mutations in LRP2, though not all; no study in the library reports this.
+**Candidate gene note (unpublished clinician commentary, research only, not medical advice):** Named in unpublished clinician commentary (Reddit, 16 Oct 2026; PRH-1550), which says a large share of PFS patients carry major mutations in LRP2, though not all; no study in the library reports this.
 
 **Protein (UniProt):** Low-density lipoprotein receptor-related protein 2 ([P98164](https://www.uniprot.org/uniprotkb/P98164/entry), reviewed)
 
