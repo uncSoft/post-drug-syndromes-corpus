@@ -60,6 +60,30 @@ pages, the 10 topic summaries, the primer, and `related.json`, a similarity inde
 embeddings. These track the site rather than a frozen version, so they are not part of a release or of the
 Zenodo deposit. The gene pages quote UniProt (CC BY 4.0) and NCBI Gene, attributed on each page.
 
+## Using this with an AI assistant
+
+The site publishes a short guide for language models at
+[postdrugsyndrome.com/llms.txt](https://postdrugsyndrome.com/llms.txt): what the library is, which address to
+fetch for what, and how to cite a record. Pointing an assistant at that file is the quickest start.
+
+Which file to give it depends on how much it can read at once:
+
+| To do this | Give it |
+|---|---|
+| understand the fields and labels | the methodology and schema document, about 30 KB |
+| answer a question about a mechanism | a topic summary from `reference/topics/`, a few KB each, every claim cited |
+| look up one record | `https://postdrugsyndrome.com/research/summary/records/{id}.json` |
+| analyze everything with code | the JSON or the CSV, loaded by a script rather than pasted in |
+
+The Markdown edition is about 2.5 MB, which is more than most assistants can read in one piece.
+
+An instruction worth pasting in before you ask anything:
+
+> Cite records by their id. Say what kind of source each one is and what its verification status says was
+> checked. Keep the stance of every link between records (supports, qualifies, contradicts or context), and
+> do not merge evidence across the three syndromes unless a record does. Summaries are the curator's
+> paraphrase, not the source's words. This is a research library, not medical advice.
+
 ## Citing a release
 
 Releases are immutable and versioned. Cite the one you used:
