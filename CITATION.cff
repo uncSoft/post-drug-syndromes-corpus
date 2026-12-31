@@ -15,8 +15,8 @@ abstract: >-
   notes on how other records in the library bear on it. Releases are immutable
   and versioned. For research use only, not medical advice.
 type: dataset
-version: "1.65"
-date-released: "2026-12-30"
+version: "1.66"
+date-released: "2026-12-31"
 license: CC-BY-4.0
 url: "https://postdrugsyndrome.com/research/"
 repository-code: "https://github.com/uncSoft/post-drug-syndromes-corpus"
@@ -47,5 +47,5 @@ identifiers:
     value: "10.5281/zenodo.24142337"
     description: "Concept DOI: always resolves to the newest release"
   - type: doi
-    value: "10.5281/zenodo.25782626"
-    description: "This release (v1.65)"
+    value: "10.5281/zenodo.25845435"
+    description: "This release (v1.66)"

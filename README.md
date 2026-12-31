@@ -12,23 +12,23 @@ releases those pages are built from.
 
 ## What a release contains
 
-`releases/v1.65/` is the current release. Each one holds five files:
+`releases/v1.66/` is the current release. Each one holds five files:
 
 | File | What it is |
 |---|---|
-| `PFS-PSSD-Corpus-v1.65.json` | every record, with full structure |
-| `PFS-PSSD-Corpus-v1.65.csv` | the same records, flattened, one row each |
-| `PFS-PSSD-Post-Drug-Syndromes-Corpus-v1.65.md` | a readable edition |
-| `PFS-PSSD-Corpus-v1.65-changes.json` | what changed since the previous release |
-| `PFS-PSSD-Methodology-and-Schema-v1.65.md` | **read this first** |
+| `PFS-PSSD-Corpus-v1.66.json` | every record, with full structure |
+| `PFS-PSSD-Corpus-v1.66.csv` | the same records, flattened, one row each |
+| `PFS-PSSD-Post-Drug-Syndromes-Corpus-v1.66.md` | a readable edition |
+| `PFS-PSSD-Corpus-v1.66-changes.json` | what changed since the previous release |
+| `PFS-PSSD-Methodology-and-Schema-v1.66.md` | **read this first** |
 
 **Start with the methodology and schema document.** It is generated from the release itself, so it cannot
 drift from what the files hold. It covers the eight routes records entered the library by, what each
 verification status means, the claim graph and its four stances, all 175 fields with how many records carry
 each, and how to cite a single record.
 
-v1.65 holds **834 records**: peer-reviewed papers, preprints and conference abstracts, regulatory documents,
-videos and transcripts, patient-authored accounts, a 286-term glossary, a 57-event timeline, a mechanism
+v1.66 holds **870 records**: peer-reviewed papers, preprints and conference abstracts, regulatory documents,
+videos and transcripts, patient-authored accounts, a 286-term glossary, a 68-event timeline, a mechanism
 matrix rated separately for each syndrome, a body-systems review, medication and ICD-code tables, dataset and
 registry listings, and a list of open questions.
 
@@ -39,15 +39,15 @@ lists what moved. v1.62 was cut but never deposited, so it has no folder here.
 
 ## The claim graph
 
-The part that makes this a library rather than a bibliography is `library_context_cites`: **1,872
-hand-written links across 402 records**, each saying how one record bears on another.
+The part that makes this a library rather than a bibliography is `library_context_cites`: **1,966
+hand-written links across 427 records**, each saying how one record bears on another.
 
 | Stance | Links | Means |
 |---|---:|---|
-| `supports` | 719 | reports evidence consistent with the claim |
-| `context` | 642 | background or precedent, not evidence either way |
-| `qualifies` | 400 | narrows or complicates the claim without overturning it |
-| `contradicts` | 111 | reports evidence against the claim |
+| `supports` | 738 | reports evidence consistent with the claim |
+| `context` | 699 | background or precedent, not evidence either way |
+| `qualifies` | 414 | narrows or complicates the claim without overturning it |
+| `contradicts` | 115 | reports evidence against the claim |
 
 Each is a judgment written as a record's "In the library" note is written, which is why the definitions are
 published with every release and mapped onto the
@@ -89,7 +89,7 @@ An instruction worth pasting in before you ask anything:
 Releases are immutable and versioned. Cite the one you used:
 
 > Taverna, J. (2026). *Post-Drug Syndromes Research Library: a curated corpus on PFS, PSSD and post-retinoid
-> syndrome (v1.65)* (Version 1.65) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.25782626
+> syndrome (v1.66)* (Version 1.66) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.25845435
 
 `10.5281/zenodo.24142337` is the concept DOI and always resolves to the newest release, so cite it when the
 version does not matter. Records keep their identifier across releases, so a single record can be cited as
